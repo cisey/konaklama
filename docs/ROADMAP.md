@@ -14,3 +14,5 @@
 - [x] Mobil listeyi 20'şer kart halinde göster; harita tüm filtrelenmiş kayıtları kapsasın.
 - [x] Pilot OSM adlarında açık tesis türlerini ayrı kategorilere ayır; belirsiz ve karma durumlarda kaynağı koru.
 - [x] Pilot için OSM yıldız etiketi aday yenilemesi ve sınırlı filtre: 9 kaynak kaydı; diğer bilgiler bilinmiyor. Resmî teyit ayrı bir tamamlanmamış iş.
+- [x] Pilot derslerini [otomasyon sözleşmesine](AUTOMATION.md) ve tekrar çalıştırılabilir kalite raporuna dönüştür; yeni iller öncesi kimlik değişimi/yayın denetimi.
+- [ ] İl tanımından UI seçici ve bölgesel PBF'den ilk çıkarım; yalnız pilot onayından sonra kontrollü il grubu.

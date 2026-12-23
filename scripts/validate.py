@@ -18,7 +18,7 @@ def validate(path,kind,code,seen):
         assert (r['lat'] is None)==(r['lon'] is None),ident
         if r['lat'] is not None:
             assert all(type(v) in (int,float) and math.isfinite(v) for v in [r['lat'],r['lon']]),ident
-            assert 39.5<=r['lat']<=42 and 28.5<=r['lon']<=32,ident
+            assert 35<=r['lat']<=43 and 25<=r['lon']<=46,ident  # coarse Türkiye sanity check; district polygon checked below
             assert r['location_status']!='unknown',ident
         else: assert r['location_status']=='unknown',ident
         if kind=='osm':

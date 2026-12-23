@@ -29,3 +29,8 @@
 
 ### Yıldız adayları — 23.12.2026
 - [PBF aday yenilemesi #15](https://github.com/cisey/konaklama/actions/runs/51303225063), artefakt 17649274760: 170/170 kimlik, ad ve tür eşleşti. SHA256 8fbc488f712800225210c275ac5521d2d3e7aaef764c009d7643758b2f1eb496 doğrulandı. 9 kayıt stars etiketi içeriyor (Kocaeli 7, Sakarya 2; 5 yıldız 4, 4 yıldız 3, 3 ve 2 yıldız birer). Yalnız yıldız alanları değişti; eski kimlikler, iletişim, koordinatlar korunuyor. Kaynak anlık görüntüsü 2026-12-23T03:02:50Z. Resmî belge teyidi yok; kartlar OSM/teyitsiz etiketi taşır, diğer yıldızlar null kalır.
+
+## Yayılım otomasyonu hazırlığı
+- Ağsız kalite raporu (`scripts/audit.py`): 170 kayıt, 6 ilçe inceleme adayı, 5 aynı ad/ilçe çifti (10 kayıt); önceki dört grup ifadesi yerine güncel ölçüm beş gruptur. Silinen kimlik, boş il veya temel kimlik alanı değişimi aday yayını için inceleme gerektirir. Hiçbir kayıt birleştirilmedi/silinmedi.
+- GitHub Actions kalite raporu artefaktı ve aday/baz karşılaştırması eklendi; veri şeması denetimi Türkiye geneli kaba koordinat sınırını ve ilçe poligonunu ayrı denetler. Overpass kaynak zaman damgası yoksa aday alımı durur.
+- [Otomasyon sözleşmesi](AUTOMATION.md): bölgesel PBF ilk çıkarım, il seçici/genel konfigürasyon ve onaylı bölgesel yayılım planı. Yeni il çekilmedi, ana dala/Türkiye Atlası'na dokunulmadı.

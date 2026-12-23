@@ -13,3 +13,6 @@ Türkiye'nin konaklama tesislerini ücretsiz ve rezervasyonsuz keşfetme rehberi
 `python scripts/validate.py` ve `node --check app.js`. PR denetimi ayrıca Chromium ile arayüzü sınar. OSM aktarımı yalnız pilot illeri için `python scripts/import_osm.py`; sonuçları ve riskleri incelemeden repoya aktarma. Gerçek ve demo verileri ayrı dizinlerdedir. Resmî kaynaklar sadece bağlantı olarak sunulur. Google verisi kullanılmaz.
 
 [Resmî konaklama kaynakları dizini](https://cisey.github.io/konaklama/resmi-konaklama.html): Kurumların izinli bağlantıları; tesis bazlı resmî katalog yol haritasındadır.
+
+## Yayılım otomasyonu
+[81 il otomasyon sözleşmesi](docs/AUTOMATION.md) · Ağsız kalite raporu: `python scripts/audit.py`. GitHub Actions aday verisini yayınlamaz; mevcut baz ile karşılaştırır ve rapor artefaktı üretir.

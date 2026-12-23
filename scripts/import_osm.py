@@ -26,7 +26,9 @@ def main():
         if not records: raise RuntimeError(f'{code}: empty extraction; review boundary query')
         records.sort(key=lambda x:x['id'])
         annotate_duplicates(records)
-        doc=dict(schema_version=1,province_code=code,province=p['name'],dataset='osm',district_source=source(code),retrieved_at=raw.get('osm3s',{}).get('timestamp_osm_base') or datetime.datetime.now(datetime.timezone.utc).isoformat(),records=records)
+        snapshot=raw.get('osm3s',{}).get('timestamp_osm_base')
+        if not snapshot:raise RuntimeError(f'{code}: missing OSM source snapshot; no candidate published')
+        doc=dict(schema_version=1,province_code=code,province=p['name'],dataset='osm',district_source=source(code),retrieved_at=snapshot,records=records)
         (output/f'{code}.json').write_text(json.dumps(doc,ensure_ascii=False,indent=2)+'\n')
         duplicate=Counter((norm(x['name']),norm(x['district'] or '')) for x in records)
         summary[code]={'records':len(records),'missing':{k:sum(x[k] is None for x in records) for k in ['district','address','lat','phone','website','certificate_status','last_verified']},'same_name_district_groups':sum(n>1 for n in duplicate.values()),'types':dict(Counter(x['type'] for x in records)),'district_assignment':dict(Counter(x['district_assignment']['status'] for x in records)),'district_conflicts':sum(x['district_assignment']['conflict'] for x in records)}
