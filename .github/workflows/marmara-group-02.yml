@@ -89,3 +89,38 @@ jobs:
           path: candidates/group-02/
           retention-days: 14
           if-no-files-found: error
+  scale-ui:
+    if: github.event.head_commit.message == 'Verify Marmara group 02 candidate scale only'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v4
+        with:
+          name: marmara-group-02-candidates
+          run-id: 51415767010
+          github-token: ${{ github.token }}
+          path: candidates/group-02-scale
+      - name: Verify exact candidate and stage temporarily
+        run: |
+          set -euo pipefail
+          g=candidates/group-02-scale
+          python3 scripts/manage_provinces.py prepare --directory "$g/prepared" --manifest "$g/prepared/manifest.json" --provinces 10 17 22 34 39 --apply-approved
+          cmp data/provinces.json "$g/prepared/provinces.json"
+          cmp data/boundaries/LICENSE.txt "$g/prepared/LICENSE.txt"
+          cp "$g/prepared/regions.json" data/regions.json
+          python3 scripts/manage_provinces.py promote --directory "$g/records" --report "$g/records/quality-report.json" --approved-report-sha 24d245ee008d4be0d9d349dfb5f4a0550c71f1760239bdc662d2e15d7547ae1d --region marmara --provinces 10 17 22 34 39 --apply-approved
+      - run: npm install --no-save --no-package-lock playwright@1.51.1
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-1.51.1-${{ runner.os }}
+      - run: npx playwright install --with-deps chromium
+      - name: Istanbul candidate mobile viewport and map smoke
+        run: |
+          python3 -m http.server 8000 >/tmp/atlas-server.log 2>&1 &
+          for i in {1..20}; do curl -fs http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
+          node tests/scale-ui.cjs

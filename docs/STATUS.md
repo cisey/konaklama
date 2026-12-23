@@ -124,3 +124,17 @@ Kullanıcı 301 adayın yayınını onayladı. [Aday Actions koşusu](https://gi
 ### Marmara grup 02 — aday kapsamı
 
 Grup 01 yayın [0ba5d15](https://github.com/cisey/konaklama/commit/0ba5d15b5deaec53f6ffa18e6b7c538cde34d84a), [QA 51411107648](https://github.com/cisey/konaklama/actions/runs/51411107648) ve [Pages 51411104689](https://github.com/cisey/konaklama/actions/runs/51411104689) başarılı. Ağsız baz denetimi 469 ham, 468 görünür, 0 sert engel. Kullanıcı Marmara'nın kalan illerinin aday toplanmasını onayladı: Balıkesir (10), Çanakkale (17), Edirne (22), İstanbul (34), Kırklareli (39). Grup 01 pik RAM ölçümüne dayanarak bu defa bölgesel PBF doğrudan tags-filter ile işlenir; aradaki bbox PBF kesimi kaldırıldı, aynı Python seçili poligon kapısı ve SHA denetimi korunur. Gerçek süre/RAM ve aday kalite raporu bekleniyor; yeni iller yayınlanmadı.
+
+
+**Grup 02 sonuç:** [Actions 51415767010](https://github.com/cisey/konaklama/actions/runs/51415767010) başarılı; artefakt 17697693291, ZIP SHA-256 `6241fcacafc189d72e7ecab66bfb317028e3f1424a613e7bccbaac60f3380629`, rapor SHA-256 `24d245ee008d4be0d9d349dfb5f4a0550c71f1760239bdc662d2e15d7547ae1d`. Adaylar, altı baz ve çıkarım özeti hash'leri ve izole promote DRY RUN doğrulandı. Kaynak snapshot önceki grupla aynı (2026-12-23T03:02:50Z, PBF MD5 eb68cb09bee159e79f915ee033a907f1).
+
+| İl | Aday | İlçe uyarısı | Adres | Telefon | Web | Yıldız |
+|---|---:|---:|---:|---:|---:|---:|
+| Balıkesir | 283 | 8 | 103 | 91 | 79 | 7 |
+| Çanakkale | 336 | 13 | 36 | 72 | 48 | 5 |
+| Edirne | 78 | 0 | 23 | 33 | 24 | 0 |
+| İstanbul | 2108 | 23 | 1292 | 611 | 435 | 97 |
+| Kırklareli | 78 | 7 | 24 | 14 | 9 | 1 |
+| Toplam | 2883 | 51 | 1478 | 821 | 595 | 110 |
+
+248 olası mükerrer çift, bir yoğun küme, 51 ilçe bayrağı; 0 sert engel, 0 kayıp/taşınan ID ve 15 öğretmenevi kaynak adayı. Tesislerin açık olma, resmî belge/sivil kabul ve fiziksel doğrulaması yok. 20 kapsam dışı işaret tüm bölgesel kesitte elendi; yeni polisevi/askerî çalışma yok. PBF indirme 5,92 s, doğrudan tags-filter 12,96 s / 1.600.844 KiB, Python 1,155 s / 51.012 KiB, disk 168+3 MiB. Önceki 4.043.804 KiB pik RSS'ye göre yaklaşık %60 azalma; bbox extract kaldırıldı. Yerel Chromium çalıştırıcısı binary eksikliği nedeniyle açılamadı, ayrı tek seferlik scale-ui koşusu aynı aday artefaktını yeniden PBF indirmeden runner'da test eder. Mevcut altı il değişmedi. Yayın ayrı onay bekler.

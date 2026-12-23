@@ -61,3 +61,6 @@
 - [x] Grup 01 Pages ve otomatik CI: başarı.
 - [x] Grup 02 aday kapsam onayı (10/17/22/34/39).
 - [ ] Grup 02 aday kalite ve RAM/süre ölçümü, kullanıcı yayın onayı; sonra Marmara tamamlanması.
+
+- [x] Grup 02 aday çıkarımı ve kalite kapısı; 2883 aday, 0 sert engel, hash doğrulandı.
+- [ ] Büyük il aday harita/liste ölçek testi ve ayrı yayın onayı.
