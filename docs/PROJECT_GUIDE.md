@@ -118,3 +118,5 @@ Tesis olanağı seçicisi: Wi-Fi, genel internet (Wi-Fi dahil), tam/sınırlı s
 **Son bağımsız karar:** Carbon 6246dbf üzerinde 14/14 bulguyu kapattı; QA başarılı. İlk kontrollü yeni grup için hazır, ancak 77/11/16/59 önerisi henüz kullanıcı onaylı değil. Main'de workflow olmadığı için onay sonrası kontrollü tek seferlik pilot Actions veya yerel çıkarım gerekir. Türkçe ilçe sırası düzeltildi. Bkz. CARBON_REVIEW.md. Gerçek PBF ağ/süre/RAM ve saha doğrulaması açık.
 
 **Kapsam kararı:** Askerî konaklama tesisleri (açık askerî işaretli orduevi/misafirhane vb.) kamu rehberi dışında; ayrı kategori veya araştırma yok. Mevcut pilotta 2 kayıt kapsam dışına çıkarıldı; 168 ham/167 görünür aday. Sivil kabul ve belge bilinmiyorsa kart satırı gizli; şema ve alt kaynak açıklaması korunur.
+
+**İlk genişleme:** Kullanıcı 77/11/16/59 aday toplamasına onay verdi. Tek seferlik Marmara grup 01 workflow; il hazırlığı runner'da geçici, aday/kalite ve ölçüm artefaktı ayrı, yayın onayı hâlâ gerekli. Yeni polisevi ve askerî adaylar kapsam dışı. Diğer iller henüz onaylı değil.

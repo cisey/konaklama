@@ -26,3 +26,6 @@ class ScopeExclusion(unittest.TestCase):
             counts=Counter();rows=list(read_geometry(p,counts))
             self.assertEqual(counts['scope_excluded'],1)
             self.assertEqual([key for key,_,_ in rows],[('node',2)])
+            p.write_text(xml.replace('Ordu Otel','Örnek Polis Evi'))
+            counts=Counter();self.assertEqual(list(read_geometry(p,counts,exclude_police=True)),[])
+            self.assertEqual(counts['scope_excluded'],2)

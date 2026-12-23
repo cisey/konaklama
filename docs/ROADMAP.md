@@ -50,3 +50,6 @@
 - [ ] Kullanıcının ilk grup (öneri 77/11/16/59) onayı; ardından kontrollü PBF koşusu ve aday raporu. Main'de workflow yokken manuel dispatch yerine açık kapsamlı tek seferlik koşu veya yerel çıkarım.
 
 - [x] Askerî konaklamayı kapsam dışı bırak; mevcut pilotu ve otomasyon kapılarını güncelle. Sivil kabul/belge bilinmiyorsa kartta gereksiz satır yok. Yeni il çekimi onay bekliyor.
+
+- [x] İlk kontrollü grup aday toplama onayı: 77/11/16/59. Tek seferlik kontrollü Actions tanımı.
+- [ ] Aday kalite raporu, gerçek süre ve RAM ölçümü; ardından ayrı kullanıcı yayın onayı. Main ve Türkiye Atlası değişmez.
