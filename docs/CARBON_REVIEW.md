@@ -13,7 +13,7 @@ Taban: 96781db267d88ccea465c5c8766306b5a1a75c5d. Kaynak: kullanıcı tarafından
 | B-07 | manage_provinces.py hazırlanmış, varsayılan dry run. Pinned Topografya yerel dosyaları ve doğrulanmış blob manifesti gerekir; ağdan otomatik indirme henüz yok. Promote için bölge kapsamı, insan onaylı rapor SHA, aday/baz hash ve güncel audit eşleşmesi; otomatik push yok. |
 | B-08 | Açık yurt, sosyal tesis, apart/butik ve Türkçe/İngilizce ad kuralları; sınıflandırma kanıtı izinli etiketlerden; editoryal kimlik kaybı sert uyarı. Mevcut 3 sınıf düzeltildi; kimlik korunuyor. Sadece tourism etiketli adaylar kapsamda; salt dormitory binaları otomatik konaklama sayılmaz. |
 | B-09 | Git commit türü gerçek doğrulanır, il konfigürasyonu, tesis, sınır ve review dosyası byte-for-byte revizyona bağlanır; sentetik testte ayrı açık opt-out. |
-| B-10 | QA PR ve manuel çalıştırma; tek Chromium cache; eski temas zenginleştirmesi workflow'dan kaldırıldı, tarihsel script tutuluyor. Veri-özel QA atlama henüz yok. Veri çekimi yalnız manuel. |
+| B-10 | Pilot push QA, aynı dalın PR QA tekrarı atlanır; diğer PR ve manuel QA; Chromium cache; eski temas zenginleştirmesi workflow'dan kaldırıldı, tarihsel script tutuluyor. Veri-özel QA atlama henüz yok. Veri çekimi yalnız manuel. |
 | B-11 | Resort yıldızları, kablolu/karma internet etiketleri ve hariç tutulan kaydın yıldız filtresini açmaması. |
 | B-12 | Tablet/masaüstü akışkan filtre ızgarası. |
 | B-13 | Favori ham veri 100.000 karakter / 1.000 kayıt sınırı, yanlış veri silinmez. HTTPS Web Locks zorunluluğu korunur; LAN HTTP favori yazmaz. |

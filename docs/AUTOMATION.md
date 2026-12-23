@@ -66,7 +66,7 @@ Genişleme onayı sonrası: izinli idari sınırları, kaynak lisansını ve bö
 - Adres, telefon, web ve yıldız değeri değişiklikleri (eklendi/değişti/kayboldu) ID düzeyinde görünür. Bir dolu alanın kaybolması, kaynak anlık görüntüsünün gerilemesi veya aynı extract için uyumsuz PBF tarih/checksum kombinasyonu sert inceleme engelidir. Yeni/değişen değerler raporlanır; hiçbir kayıt otomatik yayınlanmaz.
 - OSM dosyalarında izinli PBF adresi, sağlayıcı/lisans ve zaman dilimli kaynak tarihi; PBF keşfinde checksum ve geometri yönteminin tutarlılığı; adres/telefon/site etiketlerinin izin listesi; OSM'nin doğrulamadığı sivil kabul, belge, fiziksel konum ve olanak iddiaları kontrol edilir. İleride doğrulanan resmî bilgiler ayrı izinli adaptör/katman gerektirir.
 - Aday üreticileri ve rapor yazımı üretim veri dizinine yazamaz; sembolik bağlantı üzerinden oraya yönlendirme de engellenir. Mevcut bazda yayınlı bir il dosyası eksikse karşılaştırma başarısız olur.
-- Actions kalite raporu artefaktında JSON + Markdown bulunur. QA PR ve manuel QA ile çalışır; ayrı push QA kaldırılmıştır, Chromium cache kullanılır. Veri-özel UI atlama henüz yapılmadı.
+- Actions kalite raporu artefaktında JSON + Markdown bulunur. QA pilot push ve manuel QA ile çalışır; aynı repo/pilot PR QA tekrarı engellenir, diğer PR QA sürer ve Chromium cache kullanılır. Veri-özel UI atlama henüz yapılmadı.
 - Gerçek eski aday dosyalar üzerinden ağsız ölçüm: 170 kimlik, 0 yeni/silinen, 0 adres/telefon/site/yıldız değer farkı, 14 yuvarlama, 6 ilçe ve 5 mükerrer çift; sert engel 0. 27 birim testi başarılı. Sıfır sert engel fiziksel doğrulama veya onay değildir.
 
 ### Carbon sonrası onaylı yönetim komutları

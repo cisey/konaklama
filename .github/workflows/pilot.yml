@@ -1,6 +1,8 @@
 name: Pilot QA
 on:
   pull_request:
+  push:
+    branches: [pilot-kocaeli-sakarya]
   workflow_dispatch:
     inputs:
       mode:
@@ -18,7 +20,7 @@ permissions:
   contents: read
 jobs:
   qa:
-    if: github.event_name == 'pull_request' || inputs.mode == 'qa'
+    if: github.event_name == 'push' || (github.event_name == 'pull_request' && (github.head_ref != 'pilot-kocaeli-sakarya' || github.event.pull_request.head.repo.full_name != github.repository)) || inputs.mode == 'qa'
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v5

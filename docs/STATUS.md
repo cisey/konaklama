@@ -82,3 +82,5 @@ Seçili ildeki mevcut OSM hizmet etiketlerinden kompakt tek seçici: Wi-Fi (wlan
 
 Denetim tabanı: [96781db](https://github.com/cisey/konaklama/commit/96781db267d88ccea465c5c8766306b5a1a75c5d). Ayrıntılı bulgu durumları: [CARBON_REVIEW.md](CARBON_REVIEW.md).
 Ağsız pilot: 170 ham kimlik, 169 görünür aday; 6 sınır incelemesi, 9 muhtemel mükerrer/ortak iletişim uyarısı (önceki 5 aynı-ad çiftine ek), 12 dağ evi içeren 1 yoğun küme; 0 sert engel. İki pansiyon öğrenci yurdu, bir otel apart olarak kaynak adıyla yeniden sınıflandırıldı, ID ve diğer kaynak verileri korundu. 39 Python testi (8 yeni hedefli regresyon), şema, JS sözdizimi başarılı. Yeni il, yeni ağ çekimi, polisevi araştırması, ana dal birleştirmesi veya diğer atlas değişikliği yok.
+
+Pilot Pages push ile tetiklendi. Aynı pilot PR + push çifte QA yerine pilot push QA tutuldu; diğer PR ve manuel QA kapsamda. Yerel Chromium paketindeki çalıştırılabilir dosya eksik olduğundan gerçek UI testleri Actions üzerinde doğrulanacak.
