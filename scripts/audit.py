@@ -1,12 +1,17 @@
 """Offline release-candidate report; never edits or publishes source data."""
-import argparse, json, math, pathlib
+import argparse, hashlib, json, math, pathlib
 from collections import Counter, defaultdict
 from adapters.osm import norm
-from validate import ROOT, P, validate
+from validate import ROOT, P, validate, timestamp
+from candidate_paths import outside_data
 
 MISSING=('district','address','lat','phone','website','hotel_stars','certificate_status','last_verified')
 
 ROUNDING_TOLERANCE_M=0.02
+TRACKED_FIELDS=('address','phone','website','hotel_stars')
+
+def source_date(doc):
+    return doc.get('contact_source',{}).get('snapshot',doc['retrieved_at'])
 
 def precise_distance_m(a,b):
     if any(r.get(k) is None for r in (a,b) for k in ('lat','lon')):
@@ -38,7 +43,7 @@ def audit_documents(docs, baseline=None):
         mismatched=[r['id'] for r in records if bool(r.get('duplicate_review'))!=(r['id'] in expected)]
         if mismatched: raise ValueError(f'{code}: duplicate flags do not match groups: {mismatched}')
         removed=sorted(old-ids)
-        changed=[];rounding=[]
+        changed=[];rounding=[];field_changes=[];losses=[]
         old_records={r['id']:r for r in previous}
         for r in records:
             if r['id'] in old_records:
@@ -48,13 +53,23 @@ def audit_documents(docs, baseline=None):
                 # if the rounded distance-to-border field is unchanged.
                 for k in ('status','conflict','osm_declared_district'):
                     if r['district_assignment'].get(k)!=old_r['district_assignment'].get(k):fields.append('district_assignment.'+k)
+                for field in TRACKED_FIELDS:
+                    if r.get(field)!=old_r.get(field):
+                        kind='added' if old_r.get(field) is None else 'lost' if r.get(field) is None else 'changed'
+                        item={'id':r['id'],'field':field,'change':kind}
+                        field_changes.append(item)
+                        if kind=='lost':losses.append(item)
                 move=precise_distance_m(r,old_r)
                 if fields and set(fields)<= {'lat','lon'} and move is not None and move<=ROUNDING_TOLERANCE_M:
                     rounding.append({'id':r['id'],'fields':fields,'distance_m':round(move,4)})
                 elif fields:changed.append({'id':r['id'],'fields':fields})
         review=[{'id':r['id'],'name':r['name'],'status':r['district_assignment']['status'],'distance_m':r['district_assignment']['boundary_distance_m']} for r in records if r['district_assignment']['status']!='polygon_match' or r['district_assignment']['conflict']]
         stats={'records':len(records),'missing':{k:sum(r.get(k) is None for r in records) for k in MISSING},'civilian_unknown':sum(r['civilian_access']=='unknown' for r in records),'types':dict(Counter(r['type'] for r in records)),'district_assignment':dict(Counter(r['district_assignment']['status'] for r in records)),'district_review':review,'same_name_district_groups':len(groups),'same_name_district_records':len(expected),'source_snapshot':doc.get('contact_source',{}).get('snapshot'),'retrieved_at':doc['retrieved_at'],'added_ids':sorted(ids-old) if has_baseline else [],'removed_ids':removed,'identity_field_changes':changed,'coordinate_rounding_only':rounding}
+        stats['field_changes']=field_changes
         report['provinces'][code]=stats
+        if losses:report['review_required'].append({'province':code,'reason':'source_field_loss','count':len(losses)})
+        if code in baseline and timestamp(source_date(doc))<timestamp(source_date(baseline[code])):
+            report['review_required'].append({'province':code,'reason':'source_snapshot_regressed'})
         # No automatic destructive publication; missing data and review flags are reported,
         # not treated as false facts. Empty datasets and lost identities require review.
         if not records:report['review_required'].append({'province':code,'reason':'empty_dataset'})
@@ -69,7 +84,17 @@ def audit_documents(docs, baseline=None):
                 same=ac==bc and a['district']==b['district']
                 if same or (dist is not None and dist<=250):
                     report['duplicate_candidates'].append({'ids':[a['id'],b['id']],'name':a['name'],'provinces':[ac,bc],'distance_m':dist,'reason':'same_name_district' if same else 'same_name_nearby'})
+    # A regional discovery batch cannot claim different snapshots/checksums for the same extract.
+    extracts=defaultdict(set)
+    for doc in docs.values():
+        if (meta:=doc.get('extraction_source')):
+            extracts[meta['url']].add((meta['snapshot'],meta['pbf_md5']))
+    for url,versions in extracts.items():
+        if len(versions)>1:report['review_required'].append({'reason':'inconsistent_regional_snapshot','source':url})
     report['summary']={'provinces':len(docs),'records':sum(p['records'] for p in report['provinces'].values()),'district_review':sum(len(p['district_review']) for p in report['provinces'].values()),'duplicate_pairs':len(report['duplicate_candidates']),'review_required':len(report['review_required']),'coordinate_rounding_only':sum(len(p['coordinate_rounding_only']) for p in report['provinces'].values())}
+    report['summary']['source_field_changes']=sum(len(p['field_changes']) for p in report['provinces'].values())
+    report['summary']['added_ids']=sum(len(p['added_ids']) for p in report['provinces'].values())
+    report['summary']['removed_ids']=sum(len(p['removed_ids']) for p in report['provinces'].values())
     return report
 
 def load_documents(directory,allow_missing=False,codes=None):
@@ -83,17 +108,41 @@ def load_documents(directory,allow_missing=False,codes=None):
     if not docs:raise ValueError(f'no configured province documents: {directory}')
     return docs
 
+def review_markdown(report):
+    lines=['# Konaklama Atlası — aday inceleme özeti','','Otomatik yayın izni değildir. Kaynak verisi fiziksel doğrulama anlamına gelmez.','','| İl | Kayıt | Yeni ID | Silinen ID | Kimlik farkı | Alan farkı | İlçe bayrağı |','|---|---:|---:|---:|---:|---:|---:|']
+    for code,p in report['provinces'].items():
+        lines.append(f"| {code} | {p['records']} | {len(p['added_ids'])} | {len(p['removed_ids'])} | {len(p['identity_field_changes'])} | {len(p['field_changes'])} | {len(p['district_review'])} |")
+    lines+=['',f"Muhtemel mükerrer çift: {report['summary']['duplicate_pairs']}; sert inceleme engeli: {len(report['review_required'])}.",'','## İnceleme engelleri']
+    lines += [f"- {x.get('province','Bölge')}: {x['reason']}" for x in report['review_required']] or ['- Yok; insan onayı yine gereklidir.']
+    lines+=['','## Aday dosya SHA-256']
+    lines += [f'- {c}.json: `{h}`' for c,h in report.get('candidate_sha256',{}).items()]
+    lines+=['','Kimlik/alan listesinin tamamı ve baz dosya SHA-256 değerleri eşlik eden JSON raporundadır.','']
+    return '\n'.join(lines)
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--input',type=pathlib.Path,default=ROOT/'data/osm')
     parser.add_argument('--baseline',type=pathlib.Path,default=None)
     parser.add_argument('--provinces',nargs='+',default=None)
+    parser.add_argument('--markdown',type=pathlib.Path,default=None,help='Compact human approval sheet')
     parser.add_argument('--output',type=pathlib.Path,default=ROOT/'candidates/quality-report.json')
     args=parser.parse_args()
     if args.provinces is not None and (len(set(args.provinces))!=len(args.provinces) or any(c not in P for c in args.provinces)):parser.error('unknown or duplicated province')
+    args.output=outside_data(args.output)
+    if args.markdown:args.markdown=outside_data(args.markdown)
+    targets=[p for p in (args.output,args.markdown) if p is not None]
+    if len(set(targets))!=len(targets) or any(p.name in {f'{code}.json' for code in P} and p.parent in {d.resolve() for d in (args.input,args.baseline) if d is not None} for p in targets):
+        parser.error('report cannot overwrite an input dataset or another report')
     docs=load_documents(args.input,codes=args.provinces)
-    baseline=load_documents(args.baseline,allow_missing=True) if args.baseline else None
+    baseline=load_documents(args.baseline) if args.baseline else None
     report=audit_documents(docs,baseline)
+    # Hash exact validated bytes to bind the review to these specific local files.
+    report['candidate_sha256']={code:hashlib.sha256((args.input/f'{code}.json').read_bytes()).hexdigest() for code in docs}
+    if baseline is not None:
+        report['baseline_sha256']={code:hashlib.sha256((args.baseline/f'{code}.json').read_bytes()).hexdigest() for code in baseline}
+    if args.markdown:
+        args.markdown.parent.mkdir(parents=True,exist_ok=True)
+        args.markdown.write_text(review_markdown(report))
     args.output.parent.mkdir(parents=True,exist_ok=True)
     args.output.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
     print(json.dumps(report['summary'],ensure_ascii=False))

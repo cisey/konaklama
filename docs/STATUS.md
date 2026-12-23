@@ -58,3 +58,7 @@
 - Tek/çok il keşfi ve kapsamlı baz kimlik kontrolü, aday dizini koruması, Python aşaması zaman/RSS ölçümü ve Actions çalışma modu ayrımı.
 - Yerel doğrulama: 20 birim testi, şema kontrolü ve önceki gerçek [Actions #24](https://github.com/cisey/konaklama/actions/runs/51313948071) artefaktı ile üç ağsız kalite raporu başarılı. 100/70 kayıt, 0 sert engel; 6 ilçe/5 mükerrer aday çifti değişmedi. Sentetik tek/çok il JSON eşitliği doğrulandı.
 - PBF yeniden indirilmedi; yeni workflow ile gerçek indirme/çıkarım, büyük ölçek performansı ve kullanıcı pilot genişleme onayı açık. Canlı JSON, UI, main ve diğer depolar değiştirilmedi. Polisevleri ayrı iş.
+
+## Yayın inceleme paketi — 23.12.2026
+
+Önceki [bölgesel QA](https://github.com/cisey/konaklama/actions/runs/51317878829) başarılı. Bu pakette kaynak alanı kaybı / eski anlık görüntü / karışık checksum kontrolleri, PBF metadata ve OSM etiket izin kontrolü, doğrulanmamış iddia koruması, üretim yollarına yazma engeli ve SHA-256 bağlı Markdown + JSON inceleme özeti eklendi. 27 yerel test ve önceki gerçek aday artefaktı ile ağsız şema/fark kontrolü başarılı: 170 kayıt, 0 kimlik ve iletişim/yıldız değeri farkı, 14 yuvarlama, 6 ilçe ve 5 tekrar adayı, 0 sert engel. Yeni indirme ve yayın yapılmadı; veri/UI değişmedi. İlk grup genişleme onayı ve büyük grup ölçümü açık. Polisevleri ayrı sonraki çalışma.

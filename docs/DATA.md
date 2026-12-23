@@ -20,3 +20,6 @@ Yıldız etiketi PBF anlık görüntüsünde 9 tesiste bulundu. `contact_source.
 
 ### İl dizini ve editoryal katman
 `data/provinces.json` il adı, ilçe, merkez ve `osm_available`, `demo_available`, `review_available` boolean alanlarını içerir. Ana ve resmî kaynak dizini bu konfigürasyondan il seçeneklerini üretir. `data/reviews/{code}.json` OSM verisi dışındaki editoryal kararlar içindir; kimlik, durum, olgu özeti, URL ve inceleme tarihi. `not_lodging` normal liste/haritadan ayırır; favori kimliği, OSM ham veri ve lisansı korunur. Ayrı kaynak katmanı hiçbir zaman OSM kaydına resmî tesis verisi kopyalamaz.
+
+### Aday yayın doğrulaması
+OSM katmanındaki sivil kabul, belge, fiziksel konum doğrulaması, son doğrulama tarihi ve olanak iddiası mevcut adaptörde bilinmiyor kalır; yeni doğrulanmış bilgi ayrı izinli kaynak modeli gerektirir. Metadata zaman dilimli kaynak tarihi ve onaylı bölgesel sağlayıcı/lisans/URL ile; etiket listeleri adaptör izin listesiyle uyumlu olmalıdır. Baz ve aday SHA-256 ile rapora bağlanır; alan kaybı ve kaynak tarihi gerilemesi inceleme engelidir.

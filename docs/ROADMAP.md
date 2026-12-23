@@ -26,3 +26,5 @@
 
 - [x] Marmara kaynak planı, tek/çok il kapsam kapısı, seçili aday + tüm baz kimlik denetimi ve çıkarım metrikleri; 20 yerel birim testi, önceki gerçek aday JSON ile 100 + 70 kapsam denetimi.
 - [ ] Yeni yapılandırma ile onaylı ilk büyük grubun gerçek PBF koşusu ve toplam ağ/disk/RAM/süre ölçümü (henüz yapılmadı).
+
+- [x] Aday onay özeti: kaynak/faydalı alan kaybı kapısı, izinli metadata/etiket denetimi, SHA-256, üretim dizini koruması ve Markdown+JSON artefaktı; önceki gerçek pilot ile ağsız doğrulandı.

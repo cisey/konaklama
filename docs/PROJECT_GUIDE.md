@@ -26,7 +26,7 @@ Türkiye'nin 81 ilinde ücretsiz, mobil öncelikli, güvenilir bir konaklama reh
 
 Kaynak işletme durumu, sivil kabul ve resmî belge bağımsız olarak doğrulanmadı. 5 çift (10 kayıt) potansiyel tekrar; otomatik birleştirilmedi. Kocaeli Polis Evi ayrı editoryal kayıtla konaklama dışı işaretlendi; normal listede Kocaeli 99, Sakarya 70, ham OSM toplamı 170. Harita koordinatları ve iletişim alanları kaynak bilgisi, fiziksel doğrulama değil. Bu tablo anlık ölçümdür, kalıcı gerçek kaynağı il JSON'ları ve otomatik rapordur.
 
-Son veri yenilemesi [PBF #15](https://github.com/cisey/konaklama/actions/runs/51303225063); son doğrulanmış otomasyon PR denetimi [#20](https://github.com/cisey/konaklama/actions/runs/51304729457) başarılı. Önceki commit [60d412e](https://github.com/cisey/konaklama/commit/60d412e396fd532159cddfb8018fa122a225ae19). Yeni işte en güncel CI'ı ayrıca kontrol et.
+Son veri yenilemesi [PBF #15](https://github.com/cisey/konaklama/actions/runs/51303225063); son önceki doğrulanmış bölgesel QA [bölgesel QA](https://github.com/cisey/konaklama/actions/runs/51317878829) başarılı. Önceki commit [60d412e](https://github.com/cisey/konaklama/commit/60d412e396fd532159cddfb8018fa122a225ae19). Yeni işte en güncel CI'ı ayrıca kontrol et.
 
 ## 3. Dosya rehberi
 
@@ -94,3 +94,7 @@ Arayüz önizlemesi: `python -m http.server 8000`; otomatik Chromium testi Actio
 ### Güncel devir notu — bölgesel grup altyapısı
 
 Bölge seçimi `data/regions.json`, plan ve kapsam kontrolü `scripts/regions.py`; yalnız Marmara 41/54. Aday keşfi, seçili il denetimi, baz çapraz kimlik kontrolü ve Linux çıkarım metrikleri hazır. Önceki gerçek artefaktla ağsız 100 + 70 kayıt denetimi, sentetik tek/çok il eşitliği ve 20 birim testi başarılı. Yeni PBF indirmesi yapılmadı. Sıradaki karar kullanıcıdan pilot ve ilk il grubu için açık onay; onaydan sonra sınır/kaynak doğrulaması ve gerçek grup koşusu. Polisevleri ayrı sonraki çalışma. Main ve Türkiye Atlası değişmez. Ayrıntılar [AUTOMATION.md](AUTOMATION.md).
+
+### Güncel devir notu — yayın incelemesi
+
+İl grubu için tek Markdown özeti ve JSON fark/ SHA-256 raporu; kaynak metadata, alan kaybı, eski/karışık snapshot ve üretim dizini koruması hazır. 27 yerel test, eski gerçek adayla 170 kayıt / 0 kimlik ve alan değeri farkı / 0 sert engel. Yeni il çekmeden önce açık kullanıcı onayı gerekli. Onay geldiğinde izinli sınır/kaynak doğrulama ve ilk grup aday koşusu. Ayrıntı [AUTOMATION.md](AUTOMATION.md).

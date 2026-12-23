@@ -57,3 +57,14 @@ Artefakt `osm-pbf-discovery-candidates`: il JSON'ları, `extraction-summary.json
 - 20 yerel birim testi başarılı. Sentetik geometride tek il ve iki il aday JSON çıktısı birebir aynı; 34 ve yapılandırılmamış bölge reddedildi. Önceki gerçek artefaktı tekrar indirmeden iki il birlikte veya ayrı kalite raporlandı: 100 + 70 kayıt, 0 sert inceleme engeli, 6 ilçe bayrağı ve 5 muhtemel mükerrer çift. Gerçek PBF'nin yeni yapılandırmayla yeniden çalıştırılması ve daha büyük grubun süre/disk/RAM ölçümü henüz yapılmadı.
 
 Genişleme onayı sonrası: izinli idari sınırları, kaynak lisansını ve bölgesel extract URL'sini bir kez doğrula; il tanımlarını ve kapsam listesini ekle; bir grup aday üret; yeni/silinen/değişen kimlikler, ilçe ve tekrar istisnalarını incele; kullanıcı onayı olmadan yayınlama. Polisevleri ayrı çalışma olarak bekler.
+
+## Yayın öncesi tek inceleme özeti
+
+`python scripts/audit.py --input candidates/discovery --baseline data/osm --provinces 41 54 --output candidates/quality-report.json --markdown candidates/quality-review.md`
+
+- JSON ayrıntılı kimlik ve alan değişikliklerini, aday ve tüm baz il dosyalarının SHA-256 değerlerini kaydeder. Markdown gruptaki illeri tek tabloda özetler; herhangi bir yayın komutu içermez. Onaydan sonra dosyaları kullanmadan önce hash yeniden karşılaştırılır (henüz otomatik yayın/uygulama mekanizması yok).
+- Adres, telefon, web ve yıldız değeri değişiklikleri (eklendi/değişti/kayboldu) ID düzeyinde görünür. Bir dolu alanın kaybolması, kaynak anlık görüntüsünün gerilemesi veya aynı extract için uyumsuz PBF tarih/checksum kombinasyonu sert inceleme engelidir. Yeni/değişen değerler raporlanır; hiçbir kayıt otomatik yayınlanmaz.
+- OSM dosyalarında izinli PBF adresi, sağlayıcı/lisans ve zaman dilimli kaynak tarihi; PBF keşfinde checksum ve geometri yönteminin tutarlılığı; adres/telefon/site etiketlerinin izin listesi; OSM'nin doğrulamadığı sivil kabul, belge, fiziksel konum ve olanak iddiaları kontrol edilir. İleride doğrulanan resmî bilgiler ayrı izinli adaptör/katman gerektirir.
+- Aday üreticileri ve rapor yazımı üretim veri dizinine yazamaz; sembolik bağlantı üzerinden oraya yönlendirme de engellenir. Mevcut bazda yayınlı bir il dosyası eksikse karşılaştırma başarısız olur.
+- Actions kalite raporu artefaktında JSON + Markdown bulunur. Sadece veri kontrolü değişen `data quality QA` push koşusu birim/şema/rapor/sözdizimini çalıştırır; gereksiz Chromium kurulumunu/arayüz testini tekrar etmez. Arayüz değişikliğinde normal QA uygulanır.
+- Gerçek eski aday dosyalar üzerinden ağsız ölçüm: 170 kimlik, 0 yeni/silinen, 0 adres/telefon/site/yıldız değer farkı, 14 yuvarlama, 6 ilçe ve 5 mükerrer çift; sert engel 0. 27 birim testi başarılı. Sıfır sert engel fiziksel doğrulama veya onay değildir.

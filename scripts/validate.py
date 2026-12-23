@@ -4,11 +4,37 @@ P=json.loads((ROOT/'data/provinces.json').read_text())
 from boundaries import DistrictIndex,source
 from adapters.osm import phone_value,website_value,TYPES,accommodation_type
 T=set(["otel","motel","apart","butik","tatil_koyu","pansiyon","hostel","yurt","ogretmenevi","polisevi","misafirhane","sosyal_tesis","bungalov","dag_evi","kamp","karavan","diger"])
+def timestamp(value):
+    assert isinstance(value,str) and 'T' in value,'missing source timestamp'
+    date=datetime.datetime.fromisoformat(value.replace('Z','+00:00'))
+    assert date.tzinfo is not None,'source timestamp must include timezone'
+    return date
+
+def validate_osm_metadata(d,code):
+    from regions import select_region
+    timestamp(d['retrieved_at'])
+    contact=d.get('contact_source')
+    extraction=d.get('extraction_source')
+    if contact is not None:
+        assert set(contact)=={'provider','url','license','snapshot'},code
+        cfg=json.loads((ROOT/'data/regions.json').read_text())
+        allowed=[select_region(key,[code],config=cfg) for key,spec in cfg['regions'].items() if code in spec['approved_provinces']]
+        assert any(contact['url']==p['source_url'] and contact['provider']==p['provider'] and contact['license']==p['license'] for p in allowed),code
+        timestamp(contact['snapshot'])
+    if extraction is not None:
+        assert contact is not None and set(extraction)==set(contact)|{'pbf_md5','geometry'},code
+        assert all(extraction[k]==v for k,v in contact.items()),code
+        assert re.fullmatch(r'[0-9a-f]{32}',extraction['pbf_md5']) and extraction['geometry']=='node_or_complete_bbox_center',code
+        assert timestamp(d['retrieved_at'])==timestamp(contact['snapshot']),code
+
+FIELD_TAGS={'address':{'addr:full','addr:neighbourhood','addr:suburb','addr:street','addr:place','addr:housenumber','addr:postcode'},'phone':{'contact:phone','phone'},'website':{'contact:website','website'}}
 def validate(path,kind,code,seen):
     d=json.loads(path.read_text()); assert d['schema_version']==1 and d['dataset']==kind and d['province_code']==code and d['province']==P[code]['name'],path
     names=set(); warnings=0
     index=DistrictIndex(code,P[code]["districts"]) if kind=="osm" else None
-    if index:assert d["district_source"]==source(code),path
+    if index:
+        assert d["district_source"]==source(code),path
+        validate_osm_metadata(d,code)
     for r in d['records']:
         required={'id','name','type','province','district','address','lat','lon','location_status','phone','website','certificate_type','certificate_status','civilian_access','features','source','last_verified'}
         assert required<=r.keys(),(path,r)
@@ -32,7 +58,12 @@ def validate(path,kind,code,seen):
             assert (r['district'],ds['status'],ds['boundary_distance_m'])==(district,status,dist),ident
             assert set(r['field_sources'])=={'address','phone','website'},ident
             for field in ['address','phone','website']:
-                assert bool(r[field])==bool(r['field_sources'][field]),ident
+                tags=r['field_sources'][field]
+                assert isinstance(tags,list) and len(tags)==len(set(tags)) and set(tags)<=FIELD_TAGS[field],ident
+                assert bool(r[field])==bool(tags),ident
+            assert r['location_status']!='verified' and r['civilian_access']=='unknown' and r['certificate_type'] is None and r['certificate_status'] is None and r['last_verified'] is None and all(v is None for v in r['features'].values()),ident
+            declared=ds['osm_declared_district'];assert declared is None or declared in P[code]['districts'],ident
+            assert type(ds['conflict']) is bool and ds['conflict']==bool(declared and district and declared!=district),ident
             assert r['phone'] is None or phone_value(r['phone'])==r['phone'],ident
             assert r['website'] is None or website_value(r['website'])==r['website'],ident
             assert not ({'rating','review_count','google_rating','google_reviews','place_id'} & r.keys()),ident

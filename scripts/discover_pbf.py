@@ -15,6 +15,7 @@ from boundaries import DistrictIndex, inside, source
 from validate import ROOT, P
 
 from regions import select_region
+from candidate_paths import candidate_directory, outside_data
 
 def province_indexes(plan):
     return {c:DistrictIndex(c,P[c]['districts']) for c in plan['province_codes']}
@@ -94,9 +95,7 @@ def discover(xml,state,checksum,output,plan=None):
     # Revalidate scope rather than trusting caller-provided plan data.
     plan=select_region(plan["region"],plan["province_codes"])
     codes=plan["province_codes"]
-    output=output.resolve()
-    # Avoid any accidental production output, including path traversal/symlink.
-    if output==ROOT.resolve() or ROOT/'data'==output or ROOT/'data' in output.parents:raise ValueError('candidate output must be outside production data')
+    output=candidate_directory(output)
     if not re.fullmatch(r'[0-9a-fA-F]{32}',checksum):raise ValueError('invalid PBF checksum')
     indexes=province_indexes(plan); stamp=snapshot(state)
     baseline={r['id']:c for c in codes if (ROOT/'data/osm'/f'{c}.json').is_file() for r in json.loads((ROOT/'data/osm'/f'{c}.json').read_text())['records']}
@@ -117,9 +116,9 @@ def discover(xml,state,checksum,output,plan=None):
         records.sort(key=lambda r:r['id']);annotate_duplicates(records)
         meta={'provider':plan['provider'],'url':plan['source_url'],'license':plan['license'],'snapshot':stamp}
         doc={'schema_version':1,'province_code':c,'province':P[c]['name'],'dataset':'osm','district_source':source(c),'retrieved_at':stamp,'contact_source':meta,'extraction_source':{**meta,'pbf_md5':checksum.lower(),'geometry':'node_or_complete_bbox_center'},'records':records}
-        (output/f'{c}.json').write_text(json.dumps(doc,ensure_ascii=False,indent=2)+'\n')
+        outside_data(output/f'{c}.json').write_text(json.dumps(doc,ensure_ascii=False,indent=2)+'\n')
     report={'snapshot':stamp,'pbf_md5':checksum.lower(),'region':plan['region'],'province_codes':codes,'counts':dict(counts),'candidate_counts':{c:len(v) for c,v in rows.items()},'unassigned_existing':unassigned_known,'performance':{'extract_seconds':round(time.perf_counter()-started,4),'peak_rss_kib_linux':resource.getrusage(resource.RUSAGE_SELF).ru_maxrss if resource and sys.platform.startswith("linux") else None}}
-    (output/'extraction-summary.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+    outside_data(output/'extraction-summary.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
     print(json.dumps(report,ensure_ascii=False))
 
 def main():
