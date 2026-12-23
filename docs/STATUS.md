@@ -119,3 +119,8 @@ PBF 175.225.166 bayt, indirme 5,43 s, osmium extract 11,22 s / 4.043.804 KiB pik
 ### İlk grup — onaylı yayın aktarımı
 
 Kullanıcı 301 adayın yayınını onayladı. [Aday Actions koşusu](https://github.com/cisey/konaklama/actions/runs/51408871839), artefakt 17695975396; onaylı rapor SHA-256 `7d45de172137de3a5ebd2763727c97cd9ebf3a650a826fcf045dd7142b27c06f`. Prepare/promote gerçek uygulaması ve aday/baz hash kontrolü başarılı. Dört il sınırları ve aday JSON dosyaları eklendi; eski iki ilin kaynak kayıtları değişmedi. 469 ham/468 görünür, 19 tekrar ve 15 ilçe inceleme uyarısı, 0 sert engel. 46 Python testi ve JS sözdizimi başarılı; yeni commit CI/Pages sonucu ayrı kontrol edilecek. Kocaeli açılış varsayılanı korundu; yeni il seçimi, kayıt sayısı ve Merkez menüsü UI regresyonuna eklendi. Fiziksel teyit yok, askerî kapsam dışı, polisevi askıda. Başka il çekilmedi; main ve Türkiye Atlası değişmedi.
+
+
+### Marmara grup 02 — aday kapsamı
+
+Grup 01 yayın [0ba5d15](https://github.com/cisey/konaklama/commit/0ba5d15b5deaec53f6ffa18e6b7c538cde34d84a), [QA 51411107648](https://github.com/cisey/konaklama/actions/runs/51411107648) ve [Pages 51411104689](https://github.com/cisey/konaklama/actions/runs/51411104689) başarılı. Ağsız baz denetimi 469 ham, 468 görünür, 0 sert engel. Kullanıcı Marmara'nın kalan illerinin aday toplanmasını onayladı: Balıkesir (10), Çanakkale (17), Edirne (22), İstanbul (34), Kırklareli (39). Grup 01 pik RAM ölçümüne dayanarak bu defa bölgesel PBF doğrudan tags-filter ile işlenir; aradaki bbox PBF kesimi kaldırıldı, aynı Python seçili poligon kapısı ve SHA denetimi korunur. Gerçek süre/RAM ve aday kalite raporu bekleniyor; yeni iller yayınlanmadı.

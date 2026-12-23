@@ -57,3 +57,7 @@
 - [x] Bir Marmara PBF'den 4 il / 301 aday çıkarımı, gerçek süre/RAM ve hash doğrulaması, promote dry run. [Actions 51408871839](https://github.com/cisey/konaklama/actions/runs/51408871839).
 - [x] Kullanıcı onayıyla dört ilin hash bağlı yayın aktarımı; 301 aday, altı il, 0 sert engel.
 - [ ] Yeni commit CI/Pages ve telefon kontrolü; sonraki onaylı il grubu. Main/Türkiye Atlası değişmez.
+
+- [x] Grup 01 Pages ve otomatik CI: başarı.
+- [x] Grup 02 aday kapsam onayı (10/17/22/34/39).
+- [ ] Grup 02 aday kalite ve RAM/süre ölçümü, kullanıcı yayın onayı; sonra Marmara tamamlanması.

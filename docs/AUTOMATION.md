@@ -91,3 +91,5 @@ Kapsam değişikliği yalnız kullanıcı onayı sonrası. Topografya `v2026.10.
 
 
 Grup 01 yayın dersi: onaylı rapor SHA-256 ile prepare/promote uygulandı, ham baz dosyaları değişmedi; tekrar PBF indirilmedi. Testlerde tarihsel iki il kesiti açık kapsamla, üretim denetimi ise bütün etkin illerle çalışır; prepare fixture izole dizinde olup yeni il eklenince test bozulmaz. Varsayılan açılış ili veri sözleşmesinden bağımsız olarak Kocaeli; il seçici Türkçe alfabetik. Her yeni grup için aynı onay zincirini kullan.
+
+Grup 02 denemesi: kalan beş Marmara ili için bölgesel PBF doğrudan osmium tags-filter (referans geometrisi korunur), ardından mevcut seçili il poligon eşlemesi. Bu, önceki 4 GiB pik RSS bbox osmium extract adımını atlar; tam bölge filtreleme belleği ve yeni aday sayısı ölçülmeden kazanım kesinleşmiş sayılmaz. Ham kaynak ve kapsam dışı kayıtlar yayınlanmaz; QA ve ayrı onay zinciri değişmez.

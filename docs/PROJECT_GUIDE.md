@@ -125,3 +125,5 @@ Tesis olanağı seçicisi: Wi-Fi, genel internet (Wi-Fi dahil), tam/sınırlı s
 
 
 **Güncel devir — grup 01 yayın aktarımı:** Kullanıcı onayıyla dört yeni ilin 301 adayı hash bağlı prepare/promote ile aktarıldı. Altı il 469 ham/468 görünür; Bilecik 17, Bursa 128, Tekirdağ 108, Yalova 48, Kocaeli 97 görünür, Sakarya 70. 0 sert engel; 19 mükerrer ve 15 ilçe inceleme uyarısı. Kocaeli açılış varsayılanı korundu; 46 yerel Python testi ve JS sözdizimi başarılı. CI/Pages yeni commit üzerinden kontrol edilmeli. Sonraki grup için ayrı kullanıcı onayı ve grup raporu; main/Türkiye Atlası değişmez.
+
+**Güncel sıradaki iş:** Grup 01 QA ve Pages başarılı. Kullanıcı kalan Marmara illerinde yalnız aday toplama (10/17/22/34/39) onayladı; tek seferlik grup 02 workflow. Üretim altı il olarak kalır. Onceki ölçüme göre doğrudan bölgesel tags-filter, seçili poligonla kesme; sonuç ölçülecek. Yayın için ayrı rapor onayı gerekir.
