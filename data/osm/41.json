@@ -10,7 +10,7 @@
       "name": "Emex Otel",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "İzmit",
       "address": null,
       "lat": 40.7474532,
       "lon": 29.9449622,
@@ -31,14 +31,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 244.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:10694848150",
       "name": "Volens Hotel",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Gebze",
       "address": null,
       "lat": 40.7981558,
       "lon": 29.4404749,
@@ -59,14 +70,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": true
+      "duplicate_review": true,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2682.1,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:10790320897",
       "name": "Karavan Park",
       "type": "karavan",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Kartepe",
       "address": null,
       "lat": 40.7331934,
       "lon": 30.1593606,
@@ -87,14 +109,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2151.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:10820177344",
       "name": "Gardenya Bungalov",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Kartepe",
       "address": null,
       "lat": 40.707364,
       "lon": 30.1329594,
@@ -115,14 +148,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1899.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:10822278594",
       "name": "Babil Bungalow Hotel",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Kartepe",
       "address": null,
       "lat": 40.6964217,
       "lon": 30.1360306,
@@ -143,14 +187,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1892.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:10823675491",
       "name": "Lilyum Bungalows",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Kartepe",
       "address": null,
       "lat": 40.698347,
       "lon": 30.1293821,
@@ -171,14 +226,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2313.6,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:10914321519",
       "name": "Volens hotel",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Gebze",
       "address": null,
       "lat": 40.7983054,
       "lon": 29.440418,
@@ -199,7 +265,18 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": true
+      "duplicate_review": true,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2689.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:11234424945",
@@ -227,14 +304,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "boundary_review",
+        "boundary_distance_m": 19.8,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:12015897819",
       "name": "Blue Pier Hotel",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Karamürsel",
       "address": null,
       "lat": 40.6887427,
       "lon": 29.5774523,
@@ -255,14 +343,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 55.1,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:12092289059",
       "name": "OTEL SANCAK",
       "type": "motel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Derince",
       "address": null,
       "lat": 40.75576,
       "lon": 29.8315693,
@@ -283,14 +382,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 623.7,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:12110477507",
       "name": "Ormanya",
       "type": "kamp",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Kartepe",
       "address": null,
       "lat": 40.7328027,
       "lon": 30.1625104,
@@ -311,14 +421,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2082.0,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:12189607827",
       "name": "Aziz Mahmud Hüdayi Vakfi Yükseköğreti̇m Erkek Öğrenci̇ Yurdu",
       "type": "hostel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Gebze",
       "address": null,
       "lat": 40.8054446,
       "lon": 29.3660041,
@@ -339,14 +460,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 144.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:12246717801",
       "name": "Azkoroz Otel",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "İzmit",
       "address": null,
       "lat": 40.7917309,
       "lon": 29.9787995,
@@ -367,14 +499,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 3462.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:12806059396",
       "name": "KYK Nilüfer Hatun",
       "type": "hostel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Gebze",
       "address": null,
       "lat": 40.8063709,
       "lon": 29.3635043,
@@ -395,14 +538,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 377.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:13002773469",
       "name": "Bağırganlı Kamp Alanı",
       "type": "kamp",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Kandıra",
       "address": null,
       "lat": 41.1326222,
       "lon": 30.0201203,
@@ -423,14 +577,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 228.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:13898817301",
       "name": "ZERAY ESİL  KARTEPE",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Kartepe",
       "address": null,
       "lat": 40.7406718,
       "lon": 30.0409058,
@@ -451,14 +616,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2996.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:13912032201",
       "name": "Yelkenkaya",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Darıca",
       "address": null,
       "lat": 40.7775604,
       "lon": 29.3528737,
@@ -479,14 +655,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 62.7,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:14074479656",
       "name": "Weshotel",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "İzmit",
       "address": null,
       "lat": 40.7629629,
       "lon": 29.9184203,
@@ -507,14 +694,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 240.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:14505643238",
       "name": "Karamanpark Karavan Parkı",
       "type": "karavan",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Gebze",
       "address": null,
       "lat": 40.831152,
       "lon": 29.5136709,
@@ -535,7 +733,18 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": true
+      "duplicate_review": true,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 653.8,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:2379571788",
@@ -563,7 +772,18 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2571.2,
+        "osm_declared_district": "Gebze",
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:2379571796",
@@ -591,7 +811,18 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2349.7,
+        "osm_declared_district": "Gebze",
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:2379571807",
@@ -619,14 +850,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1354.9,
+        "osm_declared_district": "Gebze",
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:2906431733",
       "name": "Sessiz Ev Çiftlik Otel",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Kartepe",
       "address": null,
       "lat": 40.6881255,
       "lon": 30.084957,
@@ -647,14 +889,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 6129.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:2912984096",
       "name": "Güner Hotel",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Kartepe",
       "address": null,
       "lat": 40.7039036,
       "lon": 30.0959498,
@@ -675,7 +928,18 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 5009.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:4365935000",
@@ -703,14 +967,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "boundary_review",
+        "boundary_distance_m": 13.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:4385564759",
       "name": "Kumcağız Apart Otel",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Kandıra",
       "address": null,
       "lat": 41.1638356,
       "lon": 30.2278934,
@@ -731,14 +1006,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 84.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:4387190656",
       "name": "Beyoğlu Belediyesi Kefken Kampı",
       "type": "kamp",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Kandıra",
       "address": null,
       "lat": 41.1659536,
       "lon": 30.2281069,
@@ -759,7 +1045,18 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 82.6,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:4388831195",
@@ -787,14 +1084,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "boundary_review",
+        "boundary_distance_m": 26.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:4680654390",
       "name": "doğa camping",
       "type": "kamp",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Kandıra",
       "address": null,
       "lat": 41.1555188,
       "lon": 30.1986243,
@@ -815,14 +1123,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 190.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:5030238621",
       "name": "Sardala",
       "type": "kamp",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Kandıra",
       "address": null,
       "lat": 41.1301919,
       "lon": 29.9617817,
@@ -843,14 +1162,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 811.8,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:5293735516",
       "name": "North Star",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Darıca",
       "address": null,
       "lat": 40.7873234,
       "lon": 29.3577507,
@@ -871,14 +1201,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 828.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:5293735517",
       "name": "ParLA VIENS",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Darıca",
       "address": null,
       "lat": 40.7864742,
       "lon": 29.3567217,
@@ -899,14 +1240,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 709.1,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:5293735518",
       "name": "Bayramoğlu Resort OTEL",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Darıca",
       "address": null,
       "lat": 40.7860217,
       "lon": 29.353425,
@@ -927,14 +1279,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 437.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:5293754895",
       "name": "Bayramoğlu Paradise İsland Resort",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Darıca",
       "address": null,
       "lat": 40.7885266,
       "lon": 29.3428606,
@@ -955,7 +1318,18 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 131.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:5293882354",
@@ -983,14 +1357,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "boundary_review",
+        "boundary_distance_m": 29.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:5293882356",
       "name": "Cuci Hotel di mare-Bayramoğlu",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Darıca",
       "address": null,
       "lat": 40.7892354,
       "lon": 29.3455722,
@@ -1011,14 +1396,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 91.7,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:5293882357",
       "name": "Hotel Hegsagone",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Darıca",
       "address": null,
       "lat": 40.7892783,
       "lon": 29.3462093,
@@ -1039,7 +1435,18 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 92.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:5861013386",
@@ -1067,14 +1474,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2086.5,
+        "osm_declared_district": "Kartepe",
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:6596338817",
       "name": "Hilton Garden Inn Kocaeli Sekerpinar",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Çayırova",
       "address": null,
       "lat": 40.8659638,
       "lon": 29.3777081,
@@ -1095,7 +1513,18 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 361.6,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:7073599834",
@@ -1123,14 +1552,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "boundary_review",
+        "boundary_distance_m": 29.7,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:7793720936",
       "name": "Kocaeli Polis Evi",
       "type": "pansiyon",
       "province": "Kocaeli",
-      "district": null,
+      "district": "İzmit",
       "address": null,
       "lat": 40.7624648,
       "lon": 29.9345267,
@@ -1151,14 +1591,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 585.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:8301120685",
       "name": "Eyuboglu Hiking",
       "type": "kamp",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Körfez",
       "address": null,
       "lat": 40.889028,
       "lon": 29.7940528,
@@ -1179,14 +1630,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2977.7,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:8509116118",
       "name": "City House Suit & Aparts",
       "type": "apart",
       "province": "Kocaeli",
-      "district": null,
+      "district": "İzmit",
       "address": null,
       "lat": 40.7635754,
       "lon": 29.9602403,
@@ -1207,14 +1669,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 555.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:8512174917",
       "name": "My Pasha Palas Hotel",
       "type": "apart",
       "province": "Kocaeli",
-      "district": null,
+      "district": "İzmit",
       "address": null,
       "lat": 40.7673633,
       "lon": 29.9531074,
@@ -1235,14 +1708,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1281.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:8512208617",
       "name": "Şirin Kız Öğrenci Yurdu",
       "type": "pansiyon",
       "province": "Kocaeli",
-      "district": null,
+      "district": "İzmit",
       "address": null,
       "lat": 40.7686459,
       "lon": 29.951687,
@@ -1263,14 +1747,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1457.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:8512211343",
       "name": "Özel Kocaeli Yüksek Öğrenim Erkek Öğrenci Yurdu",
       "type": "pansiyon",
       "province": "Kocaeli",
-      "district": null,
+      "district": "İzmit",
       "address": null,
       "lat": 40.7690961,
       "lon": 29.9515646,
@@ -1291,14 +1786,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1493.0,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:9610413561",
       "name": "Aileena Hotel",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Kartepe",
       "address": null,
       "lat": 40.6967253,
       "lon": 30.1124076,
@@ -1319,14 +1825,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 3738.1,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:9777844533",
       "name": "Otel Altınnal",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "İzmit",
       "address": null,
       "lat": 40.762767,
       "lon": 29.9285977,
@@ -1347,14 +1864,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 373.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:9987700429",
       "name": "Teona Otel",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "İzmit",
       "address": null,
       "lat": 40.7636182,
       "lon": 29.9565022,
@@ -1375,14 +1903,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 855.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:9993298516",
       "name": "Otel Efebey",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "İzmit",
       "address": null,
       "lat": 40.7624861,
       "lon": 29.9231662,
@@ -1403,14 +1942,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 266.0,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:node:9993304525",
       "name": "Özgür Otel",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "İzmit",
       "address": null,
       "lat": 40.7624274,
       "lon": 29.9235215,
@@ -1431,14 +1981,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 264.8,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:relation:13641972",
       "name": "Luxor Garden",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "İzmit",
       "address": null,
       "lat": 40.777494,
       "lon": 29.9716617,
@@ -1459,14 +2020,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1810.6,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:1028435683",
       "name": "Ramada Plaza by Wyndham Kocaeli",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "İzmit",
       "address": null,
       "lat": 40.7703489,
       "lon": 29.9700847,
@@ -1487,14 +2059,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1009.6,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:1051494188",
       "name": "Kavakçılık Misafirhanesi",
       "type": "pansiyon",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Başiskele",
       "address": null,
       "lat": 40.7597634,
       "lon": 29.9684955,
@@ -1515,14 +2098,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 165.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:1060106910",
       "name": "TRYP by Wyndam",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Başiskele",
       "address": null,
       "lat": 40.7147516,
       "lon": 29.9190373,
@@ -1543,14 +2137,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 114.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:1066707058",
       "name": "Hegsagone Hotel Marine Asia",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Darıca",
       "address": null,
       "lat": 40.7894532,
       "lon": 29.3478886,
@@ -1571,14 +2176,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 124.7,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:1066710128",
       "name": "Cuci Hotel di Mare",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Darıca",
       "address": null,
       "lat": 40.7888666,
       "lon": 29.3471705,
@@ -1599,7 +2215,18 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 148.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:1071068169",
@@ -1627,14 +2254,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 61.4,
+        "osm_declared_district": "Gölcük",
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:1073564253",
       "name": "Kocaeli Üniversitesi Konuk Evi",
       "type": "pansiyon",
       "province": "Kocaeli",
-      "district": null,
+      "district": "İzmit",
       "address": null,
       "lat": 40.7650593,
       "lon": 29.9397666,
@@ -1655,14 +2293,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1006.0,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:1090870769",
       "name": "Orduevi",
       "type": "pansiyon",
       "province": "Kocaeli",
-      "district": null,
+      "district": "İzmit",
       "address": null,
       "lat": 40.7644962,
       "lon": 29.9142169,
@@ -1683,14 +2332,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 387.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:1146824389",
       "name": "Askeri Misafirhane",
       "type": "pansiyon",
       "province": "Kocaeli",
-      "district": null,
+      "district": "İzmit",
       "address": null,
       "lat": 40.7672862,
       "lon": 29.90984,
@@ -1711,14 +2371,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 780.8,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:1161207808",
       "name": "Cevizdibi Butik Otel",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Kartepe",
       "address": null,
       "lat": 40.6973967,
       "lon": 30.1547294,
@@ -1739,14 +2410,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 465.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:1163452637",
       "name": "Elgarden Otel",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Kartepe",
       "address": null,
       "lat": 40.7000106,
       "lon": 30.1350822,
@@ -1767,14 +2449,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1798.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:1163661232",
       "name": "Kartepe Köşkü",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Kartepe",
       "address": null,
       "lat": 40.6992876,
       "lon": 30.1329179,
@@ -1795,14 +2488,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1997.6,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:1163798030",
       "name": "My Green Butik Otel",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Kartepe",
       "address": null,
       "lat": 40.6991265,
       "lon": 30.1309925,
@@ -1823,14 +2527,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2157.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:1163801701",
       "name": "Sardunya Villa",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Kartepe",
       "address": null,
       "lat": 40.6984103,
       "lon": 30.1302425,
@@ -1851,14 +2566,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2242.8,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:1163801731",
       "name": "Beyaz Ev Butik Otel",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Kartepe",
       "address": null,
       "lat": 40.698187,
       "lon": 30.1291095,
@@ -1879,14 +2605,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2341.1,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:1163801732",
       "name": "Bizim Ev Pansiyon",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Kartepe",
       "address": null,
       "lat": 40.6980224,
       "lon": 30.1289394,
@@ -1907,14 +2644,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2360.8,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:122006380",
       "name": "Otel Asya",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "İzmit",
       "address": null,
       "lat": 40.7618926,
       "lon": 29.9234078,
@@ -1935,14 +2683,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 204.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:1301288266",
       "name": "Tahtalı Göleti Karavan Park Restorant",
       "type": "dag_evi",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Derince",
       "address": null,
       "lat": 40.9086142,
       "lon": 29.9060032,
@@ -1963,14 +2722,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1855.7,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:1301288267",
       "name": "İshakçılar",
       "type": "dag_evi",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Derince",
       "address": null,
       "lat": 40.9084293,
       "lon": 29.9057953,
@@ -1991,14 +2761,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1872.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:1301288268",
       "name": "Kaşıkcı",
       "type": "dag_evi",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Derince",
       "address": null,
       "lat": 40.90836,
       "lon": 29.9057933,
@@ -2019,14 +2800,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1872.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:1301288269",
       "name": "Tahtalı",
       "type": "dag_evi",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Derince",
       "address": null,
       "lat": 40.9082663,
       "lon": 29.9058287,
@@ -2047,14 +2839,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1868.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:1301288270",
       "name": "Davulcular",
       "type": "dag_evi",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Derince",
       "address": null,
       "lat": 40.9080124,
       "lon": 29.9065288,
@@ -2075,14 +2878,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1809.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:1301288271",
       "name": "Karabey",
       "type": "dag_evi",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Derince",
       "address": null,
       "lat": 40.9080243,
       "lon": 29.9064386,
@@ -2103,14 +2917,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1817.1,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:1301288272",
       "name": "Çınarlı",
       "type": "dag_evi",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Derince",
       "address": null,
       "lat": 40.9080401,
       "lon": 29.9063558,
@@ -2131,14 +2956,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1824.1,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:1301288273",
       "name": "Toylar",
       "type": "dag_evi",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Derince",
       "address": null,
       "lat": 40.9082174,
       "lon": 29.9058912,
@@ -2159,14 +2995,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1863.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:1301288274",
       "name": "Karagöllü",
       "type": "dag_evi",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Derince",
       "address": null,
       "lat": 40.9080912,
       "lon": 29.9061296,
@@ -2187,14 +3034,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1843.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:1301288275",
       "name": "Geredeli",
       "type": "dag_evi",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Derince",
       "address": null,
       "lat": 40.9081195,
       "lon": 29.9060328,
@@ -2215,14 +3073,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1851.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:1301288276",
       "name": "Çavuşlu",
       "type": "dag_evi",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Derince",
       "address": null,
       "lat": 40.908151,
       "lon": 29.9059523,
@@ -2243,14 +3112,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1858.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:1301288277",
       "name": "Terziler",
       "type": "dag_evi",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Derince",
       "address": null,
       "lat": 40.9080643,
       "lon": 29.9062205,
@@ -2271,14 +3151,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1835.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:1311690393",
       "name": "Kocaeli B.B. Geçici Karavan Park Alanı",
       "type": "karavan",
       "province": "Kocaeli",
-      "district": null,
+      "district": "İzmit",
       "address": null,
       "lat": 40.7588799,
       "lon": 29.9284048,
@@ -2299,14 +3190,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 58.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:1315099851",
       "name": "Yakamoz Hotel",
       "type": "motel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Dilovası",
       "address": null,
       "lat": 40.7724374,
       "lon": 29.5862664,
@@ -2327,14 +3229,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 63.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:1374160150",
       "name": "Oxygen Bungalov Konaklama Tesisi",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Gebze",
       "address": null,
       "lat": 40.9678834,
       "lon": 29.5681576,
@@ -2355,14 +3268,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 3569.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:1595910260",
       "name": "Karamanpark Karavan Parkı",
       "type": "karavan",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Gebze",
       "address": null,
       "lat": 40.8316746,
       "lon": 29.5137004,
@@ -2383,14 +3307,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": true
+      "duplicate_review": true,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 638.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:205802683",
       "name": "Baltürk Hotel",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "İzmit",
       "address": null,
       "lat": 40.7742382,
       "lon": 29.9715889,
@@ -2411,14 +3346,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1455.7,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:288171561",
       "name": "Life Port Istanbul",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Gebze",
       "address": null,
       "lat": 40.884236,
       "lon": 29.4216541,
@@ -2439,14 +3385,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": true
+      "duplicate_review": true,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 666.7,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:288171562",
       "name": "Life Port Istanbul",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Gebze",
       "address": null,
       "lat": 40.8844068,
       "lon": 29.4214158,
@@ -2467,14 +3424,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": true
+      "duplicate_review": true,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 647.7,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:375754264",
       "name": "Hotel",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Kandıra",
       "address": null,
       "lat": 41.1576053,
       "lon": 30.1975839,
@@ -2495,14 +3463,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 145.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:386097284",
       "name": "Kandıra Öğretmenevi",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Kandıra",
       "address": null,
       "lat": 41.0701063,
       "lon": 30.1529442,
@@ -2523,14 +3502,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 7596.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:401553705",
       "name": "Kartepe Park Otel (Uygulama Oteli)",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Kartepe",
       "address": null,
       "lat": 40.7085787,
       "lon": 30.1014988,
@@ -2551,14 +3541,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 4554.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:457940150",
       "name": "Hisar Hotel",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Gebze",
       "address": null,
       "lat": 40.797857,
       "lon": 29.4354214,
@@ -2579,7 +3580,18 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2353.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:467841124",
@@ -2607,14 +3619,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 412.9,
+        "osm_declared_district": "Gölcük",
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:591895488",
       "name": "The NESS Hotel",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Başiskele",
       "address": null,
       "lat": 40.7025878,
       "lon": 29.8827312,
@@ -2635,7 +3658,18 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 414.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:602546494",
@@ -2663,14 +3697,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 3985.2,
+        "osm_declared_district": "Kartepe",
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:604316982",
       "name": "Hacının Mekanı",
       "type": "otel",
       "province": "Kocaeli",
-      "district": "Çayırova",
+      "district": null,
       "address": null,
       "lat": 40.8142486,
       "lon": 29.3718739,
@@ -2691,14 +3736,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "boundary_review",
+        "boundary_distance_m": 28.4,
+        "osm_declared_district": "Çayırova",
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:659500238",
       "name": "Somya Otel",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Gebze",
       "address": null,
       "lat": 40.8003216,
       "lon": 29.436226,
@@ -2719,7 +3775,18 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2602.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:846950535",
@@ -2747,14 +3814,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2548.0,
+        "osm_declared_district": "Gebze",
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:866045615",
       "name": "Hampton by Hilton Kocaeli Symbol",
       "type": "otel",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Başiskele",
       "address": null,
       "lat": 40.7570742,
       "lon": 29.9793423,
@@ -2775,14 +3853,25 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 288.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     },
     {
       "id": "osm:way:877590633",
       "name": "Hanibaba Semt Konağı",
       "type": "pansiyon",
       "province": "Kocaeli",
-      "district": null,
+      "district": "Dilovası",
       "address": null,
       "lat": 40.7842768,
       "lon": 29.5236832,
@@ -2803,7 +3892,24 @@
         "license": "ODbL-1.0"
       },
       "last_verified": null,
-      "duplicate_review": false
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 636.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      }
     }
-  ]
+  ],
+  "district_source": {
+    "provider": "topografya-osm",
+    "version": "v2026.10.0",
+    "license": "ODbL-1.0",
+    "url": "https://github.com/topografya/veri/blob/v2026.10.0/sinirlar/ilce/41.topo.json"
+  }
 }
