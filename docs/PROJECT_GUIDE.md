@@ -135,3 +135,5 @@ Tesis olanağı seçicisi: Wi-Fi, genel internet (Wi-Fi dahil), tam/sınırlı s
 **Güncel devir — Marmara yayını:** Kullanıcı yayın onayını verdi; grup 02 onaylı 2883 aday hash bağlı prepare/promote ile aktarıldı. 11 il, 3352 ham/3351 görünür; 267 olası mükerrer ve 66 ilçe inceleme uyarısı, 0 sert engel. 46 yerel Python testi başarılı. Önceki altı il aynı baytlarda korunur; CI/Pages sonucu yeni commit üzerinden doğrulanmalı. Sıradaki bölge Ege, yeni kapsam için ayrı kullanıcı onayı gerekli.
 
 **Marmara son durum:** [QA](https://github.com/cisey/konaklama/actions/runs/51417576019) ve [Pages](https://github.com/cisey/konaklama/actions/runs/51417572127) başarılı. 11 il yayında, 3351 görünür. Sıradaki öneri Ege Bölgesi (03/09/20/35/43/45/48/64); veri toplama için ayrıca kullanıcı kapsam onayı gerekir.
+
+**Güncel iş — Ege adayları:** Kullanıcı Ege'nin sekiz ilinde aday toplamayı onayladı; `aegean` OSM France kaynak adı doğrulandı. Marmara'nın 11 ili üretimde kalıyor. `aegean-group-01.yml` yalnız açık tek seferlik tetikte, runner içinde geçici il konfigürasyonu ve aday artefaktı üretir. Yayın için ayrı onay gerekir.

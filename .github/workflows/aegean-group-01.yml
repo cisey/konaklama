@@ -1,0 +1,92 @@
+name: Aegean group 01 candidate discovery
+on:
+  push:
+    branches: [pilot-kocaeli-sakarya]
+permissions:
+  contents: read
+jobs:
+  discover:
+    # Explicit one-shot human-approved scope. No ordinary push or automatic publication.
+    if: github.event.head_commit.message == 'Run approved Aegean group 01 candidates only'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      CODES: '03 09 20 35 43 45 48 64'
+    steps:
+      - uses: actions/checkout@v5
+      - name: Prepare only eight approved boundaries in ephemeral runner
+        run: |
+          set -euo pipefail
+          read -r -a codes <<< "$CODES"
+          mkdir -p candidates/aegean-01/records candidates/aegean-01/prepared /tmp/atlas-group
+          python3 scripts/manage_provinces.py fetch-boundaries --directory /tmp/atlas-group/boundaries --provinces "${codes[@]}" --approved-scope
+          python3 scripts/manage_provinces.py prepare --directory /tmp/atlas-group/boundaries --manifest /tmp/atlas-group/boundaries/manifest.json --provinces "${codes[@]}" --apply-approved
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path('data/regions.json');d=json.loads(p.read_text())
+          codes=['03','09','20','35','43','45','48','64'];cfg=json.loads(Path('data/provinces.json').read_text())
+          assert all(not cfg[c]['osm_available'] for c in codes)
+          assert set(cfg)=={'10','11','16','17','22','34','39','41','54','59','77',*codes}
+          assert 'aegean' not in d['regions']
+          d['regions']['aegean']={'provider':'osm-france-extract','label':'Ege','license':'ODbL-1.0','source_slug':'aegean','approved_provinces':codes}
+          p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+          PY
+          python3 scripts/discover_pbf.py plan --region=aegean --provinces "${codes[@]}" > /tmp/atlas-group/plan.json
+          cp data/provinces.json data/regions.json data/boundaries/LICENSE.txt /tmp/atlas-group/boundaries/manifest.json /tmp/atlas-group/plan.json candidates/aegean-01/prepared/
+          for c in "${codes[@]}"; do cp "data/boundaries/$c.topo.json" candidates/aegean-01/prepared/; done
+          cat /tmp/atlas-group/plan.json
+      - name: Install free osmium utility
+        run: sudo apt-get update && sudo apt-get install -y osmium-tool
+      - name: Download one Aegean snapshot and verify checksum
+        run: |
+          set -euo pipefail
+          cd /tmp/atlas-group
+          plan_value() { python3 -c 'import json,sys; print(json.load(open("plan.json"))[sys.argv[1]])' "$1"; }
+          curl -fsSL --max-time 45 "$(plan_value state_url)" -o state.txt
+          curl -fsSL --max-time 45 "$(plan_value checksum_url)" -o checksum.txt
+          /usr/bin/time -v -o download-time.txt curl -fsSL --max-time 300 "$(plan_value source_url)" -o region.osm.pbf
+          python3 -c 'import hashlib,pathlib; expected=pathlib.Path("checksum.txt").read_text().split()[0]; actual=hashlib.file_digest(open("region.osm.pbf","rb"),"md5").hexdigest(); assert actual==expected,"PBF checksum mismatch"'
+          curl -fsSL --max-time 45 "$(plan_value state_url)" -o state-after.txt
+          cmp state.txt state-after.txt
+          stat -c 'PBF bytes %s' region.osm.pbf | tee source-size.txt
+      - name: Extract selected provinces and measure
+        run: |
+          set -euo pipefail
+          plan_value() { python3 -c 'import json,sys; print(json.load(open("/tmp/atlas-group/plan.json"))[sys.argv[1]])' "$1"; }
+          read -r -a codes <<< "$CODES"
+          # Retain complete referenced geometry from the regional snapshot, then
+          # assign only selected province polygons in the existing Python adapter.
+          /usr/bin/time -v -o /tmp/atlas-group/osmium-filter-time.txt osmium tags-filter /tmp/atlas-group/region.osm.pbf "$(plan_value filter)" -o /tmp/atlas-group/group-filtered.osm
+          checksum=$(awk 'NR==1{print $1}' /tmp/atlas-group/checksum.txt)
+          /usr/bin/time -v -o /tmp/atlas-group/discover-time.txt python3 scripts/discover_pbf.py extract /tmp/atlas-group/group-filtered.osm /tmp/atlas-group/state.txt "$checksum" candidates/aegean-01/records --region=aegean --provinces "${codes[@]}" --exclude-police
+          mkdir -p candidates/aegean-01/metrics
+          cp /tmp/atlas-group/*-time.txt /tmp/atlas-group/source-size.txt candidates/aegean-01/metrics/
+          du -h /tmp/atlas-group/*.pbf /tmp/atlas-group/*.osm > candidates/aegean-01/metrics/disk.txt
+          for f in candidates/aegean-01/metrics/*time.txt; do echo "$f"; grep -E 'Elapsed|Maximum resident set size' "$f"; done
+      - name: Audit candidates without changing public datasets
+        run: |
+          set -euo pipefail
+          read -r -a codes <<< "$CODES"
+          set +e
+          python3 scripts/audit.py --input candidates/aegean-01/records --baseline data/osm --provinces "${codes[@]}" --output candidates/aegean-01/records/quality-report.json --markdown candidates/aegean-01/records/quality-review.md
+          result=$?
+          set -e
+          if [ "$result" != 0 ] && [ "$result" != 2 ]; then exit "$result"; fi
+          if [ "$result" = 2 ]; then echo '::warning::Candidate review blockers; no publication'; fi
+          cat candidates/aegean-01/records/quality-review.md
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          r=json.loads(Path('candidates/aegean-01/records/quality-report.json').read_text())
+          for c,p in r['provinces'].items():
+              print(c, json.dumps({'records':p['records'],'missing':p['missing'],'types':p['types'],'district_assignment':p['district_assignment'],'field_changes':len(p['field_changes'])},ensure_ascii=False))
+          PY
+          git diff --exit-code -- data/osm data/demo data/reviews
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: aegean-group-01-candidates
+          path: candidates/aegean-01/
+          retention-days: 14
+          if-no-files-found: error

@@ -67,3 +67,6 @@
 - [x] Grup 02 için ayrı yayın onayı ve hash bağlı aktarım (11 il).
 - [x] Marmara yayın commit QA/Pages (51417576019/51417572127) başarılı.
 - [ ] Gerçek telefon denemesi; yeni bölge Ege için ayrı kapsam onayı.
+
+- [x] Kullanıcı Ege (03/09/20/35/43/45/48/64) aday kapsamını onayladı; ayrı kontrollü koşu.
+- [ ] Ege aday çıkarımı, kalite ve kaynak kapsamı denetimi; ayrı yayın onayı.
