@@ -44,15 +44,16 @@
 - [x] Carbon B-01/B-02/B-03/B-04/B-05/B-08/B-09 kalite kapıları ve B-11..B-14 arayüz iyileştirmeleri; ayrıntı [CARBON_REVIEW.md](CARBON_REVIEW.md).
 - [x] B-06 bbox ön filtresi, B-07 dry-run il hazırlık/onaylı SHA aktarım aracı, B-10 tek QA ve Chromium cache.
 - [x] Topografya sabit commit ve hash manifesti, otomatik onaylı sınır edinimi/cache, tek geometri geçişli QA ve veri-özel UI atlama; pilot ağsız regresyonlar başarılı.
-- [ ] İlk gerçek yeni il grubu ile süre/RAM ölçümü; ancak kullanıcı onayından sonra genişleme. LAN HTTP favori yazımı bilinçli kapalı.
+- [x] İlk gerçek yeni il grubu ile süre/RAM ölçümü; kullanıcı onaylı kapsam. LAN HTTP favori yazımı bilinçli kapalı.
 
 - [x] Carbon son bağımsız yeniden denetimi: 14/14 bulgu kapalı, ilk kontrollü grup için hazır kararı; Türkçe ilçe menüsü sıralaması.
-- [ ] Kullanıcının ilk grup (öneri 77/11/16/59) onayı; ardından kontrollü PBF koşusu ve aday raporu. Main'de workflow yokken manuel dispatch yerine açık kapsamlı tek seferlik koşu veya yerel çıkarım.
+- [x] Kullanıcının ilk grup (77/11/16/59) onayı; kontrollü PBF koşusu ve aday raporu. Main'de workflow yokken manuel dispatch yerine açık kapsamlı tek seferlik koşu veya yerel çıkarım.
 
 - [x] Askerî konaklamayı kapsam dışı bırak; mevcut pilotu ve otomasyon kapılarını güncelle. Sivil kabul/belge bilinmiyorsa kartta gereksiz satır yok. Yeni il çekimi onay bekliyor.
 
 - [x] İlk kontrollü grup aday toplama onayı: 77/11/16/59. Tek seferlik kontrollü Actions tanımı.
-- [ ] Aday kalite raporu, gerçek süre ve RAM ölçümü; ardından ayrı kullanıcı yayın onayı. Main ve Türkiye Atlası değişmez.
+- [x] Aday kalite raporu, gerçek süre ve RAM ölçümü; ayrı kullanıcı yayın onayı. Main ve Türkiye Atlası değişmez.
 
 - [x] Bir Marmara PBF'den 4 il / 301 aday çıkarımı, gerçek süre/RAM ve hash doğrulaması, promote dry run. [Actions 51408871839](https://github.com/cisey/konaklama/actions/runs/51408871839).
-- [ ] Kullanıcı onayıyla dört ilin ayrı yayın aktarımı; diğer gruplar daha sonra, main/Türkiye Atlası değişmez.
+- [x] Kullanıcı onayıyla dört ilin hash bağlı yayın aktarımı; 301 aday, altı il, 0 sert engel.
+- [ ] Yeni commit CI/Pages ve telefon kontrolü; sonraki onaylı il grubu. Main/Türkiye Atlası değişmez.

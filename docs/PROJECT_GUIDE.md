@@ -6,12 +6,12 @@ Bu belge, sohbet geçmişini tekrar okumadan projenin güncel durumunu anlamak, 
 
 Türkiye'nin 81 ilinde ücretsiz, mobil öncelikli, güvenilir bir konaklama rehberi; rezervasyon platformu değil. Otel/motel/apart/butik, pansiyon/hostel/yurt, öğretmenevi/polisevi/misafirhane/sosyal tesis, bungalov/dağ evi, kamp/karavan vb. ayrı kategoriler. Gelecekte Türkiye Atlası Keşfet ve Yolculuk ile uyum; pilot onaylanmadan entegrasyon yok.
 
-- **Çalışma kapsamı:** Kocaeli (41) ve Sakarya (54). Dal: [pilot-kocaeli-sakarya](https://github.com/cisey/konaklama/tree/pilot-kocaeli-sakarya), [PR #1](https://github.com/cisey/konaklama/pull/1). Kullanıcı onayı olmadan diğer iller çekilmez, main ile birleştirilmez, diğer atlaslar değiştirilmez.
+- **Çalışma kapsamı:** Kocaeli (41), Sakarya (54), Bilecik (11), Bursa (16), Tekirdağ (59) ve Yalova (77). Dal: [pilot-kocaeli-sakarya](https://github.com/cisey/konaklama/tree/pilot-kocaeli-sakarya), [PR #1](https://github.com/cisey/konaklama/pull/1). Kullanıcı onayı olmadan diğer iller çekilmez, main ile birleştirilmez, diğer atlaslar değiştirilmez.
 - **Önizleme:** [index.html](https://cisey.github.io/konaklama/index.html), [resmî kaynaklar](https://cisey.github.io/konaklama/resmi-konaklama.html). Pages pilot dalını yayınlar; onaylı ana sürüm anlamına gelmez.
 - **Mimari:** statik HTML/CSS/JS ve yerel Leaflet; il bazlı JSON, tek il yükleme, 20 kart ve daha fazla göster, harita tüm eşleşmeleri içerir, kalıcı kaynak kimlikli favoriler.
 - **Lisans:** OSM/ODbL ayrı katman; izin belirsiz kamu verisi sadece kaynak bağlantısı, Google sadece arama URL'si. Tesis yıldızı kullanıcı puanı değildir. Veri için ücretli API/servis kullanılmaz.
 
-## 2. Bugünkü pilot durumu (23.12.2026)
+## 2. İlk pilot tarihsel ölçümü (23.12.2026, genişleme ve kapsam düzeltmelerinden önce)
 
 | Ölçü | Kocaeli | Sakarya | Toplam |
 |---|---:|---:|---:|
@@ -43,7 +43,7 @@ Son veri yenilemesi [PBF #15](https://github.com/cisey/konaklama/actions/runs/51
 | [scripts/boundaries.py](../scripts/boundaries.py) | Sabit sürümlü Topografya OSM ilçe poligonları |
 | [scripts/import_osm.py](../scripts/import_osm.py) / [enrich_pbf.py](../scripts/enrich_pbf.py) | Pilot aday çekimi / bilinen kimliklerin PBF zenginleştirmesi |
 | [pilot.yml](../.github/workflows/pilot.yml) | Actions QA ve aday veri işleri |
-| [data/provinces.json](../data/provinces.json) | İl/ilçe konfigürasyonu (şu an iki il) |
+| [data/provinces.json](../data/provinces.json) | İl/ilçe konfigürasyonu (şu an altı il) |
 | [index.html](../index.html), [app.js](../app.js), [style.css](../style.css) | Ana arayüz; her il için ortak |
 | [resmi-konaklama.html](../resmi-konaklama.html), [data/official-links.json](../data/official-links.json) | Kaynak bağlantı dizini; tesis bazlı resmî veri henüz yok |
 
@@ -122,3 +122,6 @@ Tesis olanağı seçicisi: Wi-Fi, genel internet (Wi-Fi dahil), tam/sınırlı s
 **İlk genişleme:** Kullanıcı 77/11/16/59 aday toplamasına onay verdi. Tek seferlik Marmara grup 01 workflow; il hazırlığı runner'da geçici, aday/kalite ve ölçüm artefaktı ayrı, yayın onayı hâlâ gerekli. Yeni polisevi ve askerî adaylar kapsam dışı. Diğer iller henüz onaylı değil.
 
 **Grup 01 ölçüm:** 77/11/16/59 aday koşusu başarılı, 301 aday, 9 ilçe incelemesi, 10 mükerrer uyarısı, 0 sert engel. ZIP/hash doğrulandı; izole promote dry run başarılı. [Actions 51408871839](https://github.com/cisey/konaklama/actions/runs/51408871839); rapor SHA ve gerçek performans STATUS.md'de. 301 aday henüz yayınlanmadı; kullanıcı aktarım onayı bekleniyor.
+
+
+**Güncel devir — grup 01 yayın aktarımı:** Kullanıcı onayıyla dört yeni ilin 301 adayı hash bağlı prepare/promote ile aktarıldı. Altı il 469 ham/468 görünür; Bilecik 17, Bursa 128, Tekirdağ 108, Yalova 48, Kocaeli 97 görünür, Sakarya 70. 0 sert engel; 19 mükerrer ve 15 ilçe inceleme uyarısı. Kocaeli açılış varsayılanı korundu; 46 yerel Python testi ve JS sözdizimi başarılı. CI/Pages yeni commit üzerinden kontrol edilmeli. Sonraki grup için ayrı kullanıcı onayı ve grup raporu; main/Türkiye Atlası değişmez.

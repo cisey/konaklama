@@ -50,5 +50,95 @@
     "osm_available": true,
     "demo_available": true,
     "review_available": false
+  },
+  "77": {
+    "name": "Yalova",
+    "districts": [
+      "Altınova",
+      "Armutlu",
+      "Merkez",
+      "Termal",
+      "Çiftlikköy",
+      "Çınarcık"
+    ],
+    "center": [
+      40.59964,
+      29.16897
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "11": {
+    "name": "Bilecik",
+    "districts": [
+      "Bozüyük",
+      "Gölpazarı",
+      "Merkez",
+      "Osmaneli",
+      "Pazaryeri",
+      "Söğüt",
+      "Yenipazar",
+      "İnhisar"
+    ],
+    "center": [
+      40.10562,
+      30.19215
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "16": {
+    "name": "Bursa",
+    "districts": [
+      "Büyükorhan",
+      "Gemlik",
+      "Gürsu",
+      "Harmancık",
+      "Karacabey",
+      "Keles",
+      "Kestel",
+      "Mudanya",
+      "Mustafakemalpaşa",
+      "Nilüfer",
+      "Orhaneli",
+      "Orhangazi",
+      "Osmangazi",
+      "Yenişehir",
+      "Yıldırım",
+      "İnegöl",
+      "İznik"
+    ],
+    "center": [
+      40.10396,
+      28.99886
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "59": {
+    "name": "Tekirdağ",
+    "districts": [
+      "Ergene",
+      "Hayrabolu",
+      "Kapaklı",
+      "Malkara",
+      "Marmaraereğlisi",
+      "Muratlı",
+      "Saray",
+      "Süleymanpaşa",
+      "Çerkezköy",
+      "Çorlu",
+      "Şarköy"
+    ],
+    "center": [
+      41.07729,
+      27.42439
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
   }
 }

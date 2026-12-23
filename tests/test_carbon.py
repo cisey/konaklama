@@ -57,9 +57,10 @@ class CarbonRegression(unittest.TestCase):
         with tempfile.TemporaryDirectory() as td:
             p=Path(td);report_path=p/'quality-report.json'
             for c,d in self.docs.items():(p/f'{c}.json').write_text(json.dumps(d))
-            report=audit_documents(self.docs,self.docs)
+            baseline=load_documents(ROOT/'data/osm')
+            report=audit_documents(self.docs,baseline)
             report['candidate_sha256']={c:hashlib.sha256((p/f'{c}.json').read_bytes()).hexdigest() for c in self.docs}
-            report['baseline_sha256']={c:hashlib.sha256((ROOT/'data/osm'/f'{c}.json').read_bytes()).hexdigest() for c in self.docs}
+            report['baseline_sha256']={c:hashlib.sha256((ROOT/'data/osm'/f'{c}.json').read_bytes()).hexdigest() for c in baseline}
             report_path.write_text(json.dumps(report));digest=hashlib.sha256(report_path.read_bytes()).hexdigest()
             changes=promote(p,report_path,['41','54'],'marmara',digest)
             self.assertEqual(len(changes),3)
@@ -73,7 +74,8 @@ class CarbonRegression(unittest.TestCase):
             for g in d['objects']['ilce']['geometries']:g['properties'].update(il_kodu='77',il_adi='Örnek')
             raw=json.dumps(d).encode();(p/'77.topo.json').write_bytes(raw)
             m=p/'manifest.json';m.write_text(json.dumps({'version':'v2026.10.0','commit':'51ae45cfd56a685cfb9661353b0e04e9e56bd5e3','blobs':{'77':blob(raw)}}))
-            with patch('manage_provinces.upstream_manifest',return_value={'files':{'77':{'blob':blob(raw),'size':len(raw)}}}):
+            fake=p/'fixture-root';(fake/'data/boundaries').mkdir(parents=True);(fake/'data/boundaries/LICENSE.txt').write_text('fixture\n')
+            with patch('manage_provinces.ROOT',fake),patch('manage_provinces.P',{}),patch('manage_provinces.upstream_manifest',return_value={'files':{'77':{'blob':blob(raw),'size':len(raw)}}}):
                 changes=prepare(p,m,['77'])
-            self.assertFalse(json.loads(changes[ROOT/'data/provinces.json'])['77']['osm_available'])
-            self.assertFalse((ROOT/'data/boundaries/77.topo.json').exists())
+            self.assertFalse(json.loads(changes[fake/'data/provinces.json'])['77']['osm_available'])
+            self.assertFalse((fake/'data/boundaries/77.topo.json').exists())

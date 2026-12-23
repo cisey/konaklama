@@ -7,7 +7,14 @@
       "label": "Marmara",
       "license": "ODbL-1.0",
       "source_slug": "marmara",
-      "approved_provinces": ["41", "54"]
+      "approved_provinces": [
+        "41",
+        "54",
+        "77",
+        "11",
+        "16",
+        "59"
+      ]
     }
   }
 }
