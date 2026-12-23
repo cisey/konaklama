@@ -53,3 +53,6 @@
 
 - [x] İlk kontrollü grup aday toplama onayı: 77/11/16/59. Tek seferlik kontrollü Actions tanımı.
 - [ ] Aday kalite raporu, gerçek süre ve RAM ölçümü; ardından ayrı kullanıcı yayın onayı. Main ve Türkiye Atlası değişmez.
+
+- [x] Bir Marmara PBF'den 4 il / 301 aday çıkarımı, gerçek süre/RAM ve hash doğrulaması, promote dry run. [Actions 51408871839](https://github.com/cisey/konaklama/actions/runs/51408871839).
+- [ ] Kullanıcı onayıyla dört ilin ayrı yayın aktarımı; diğer gruplar daha sonra, main/Türkiye Atlası değişmez.

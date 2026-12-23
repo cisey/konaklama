@@ -120,3 +120,5 @@ Tesis olanağı seçicisi: Wi-Fi, genel internet (Wi-Fi dahil), tam/sınırlı s
 **Kapsam kararı:** Askerî konaklama tesisleri (açık askerî işaretli orduevi/misafirhane vb.) kamu rehberi dışında; ayrı kategori veya araştırma yok. Mevcut pilotta 2 kayıt kapsam dışına çıkarıldı; 168 ham/167 görünür aday. Sivil kabul ve belge bilinmiyorsa kart satırı gizli; şema ve alt kaynak açıklaması korunur.
 
 **İlk genişleme:** Kullanıcı 77/11/16/59 aday toplamasına onay verdi. Tek seferlik Marmara grup 01 workflow; il hazırlığı runner'da geçici, aday/kalite ve ölçüm artefaktı ayrı, yayın onayı hâlâ gerekli. Yeni polisevi ve askerî adaylar kapsam dışı. Diğer iller henüz onaylı değil.
+
+**Grup 01 ölçüm:** 77/11/16/59 aday koşusu başarılı, 301 aday, 9 ilçe incelemesi, 10 mükerrer uyarısı, 0 sert engel. ZIP/hash doğrulandı; izole promote dry run başarılı. [Actions 51408871839](https://github.com/cisey/konaklama/actions/runs/51408871839); rapor SHA ve gerçek performans STATUS.md'de. 301 aday henüz yayınlanmadı; kullanıcı aktarım onayı bekleniyor.

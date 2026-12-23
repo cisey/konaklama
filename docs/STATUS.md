@@ -100,3 +100,17 @@ Askerî konaklama tesisleri ayrı kategori yerine public liste, harita, favori g
 ### İlk kontrollü Marmara grubu — 23.12.2026
 
 Kullanıcı ilk grup aday toplamasını onayladı: Yalova (77), Bilecik (11), Bursa (16), Tekirdağ (59). `.github/workflows/marmara-group-01.yml` tek seferlik açık commit koşusuyla runner içinde sabit sınırları hazırlayıp bir Marmara PBF indirir; dört ili aday dizininde denetler, SHA raporu ve süre/pik RSS/disk metriklerini artefakt olarak saklar. Geçici konfigürasyon yayın dalına aktarılmaz; üretim il JSON'ları değişmez. Askerî kapsam dışı ve ertelenen polisevi adayları filtrelenir. Sonuç ve kullanıcı yayın onayı bekleniyor.
+
+**Grup 01 sonucu:** [Actions 51408871839](https://github.com/cisey/konaklama/actions/runs/51408871839) başarılı; [aday artefaktı 17695975396](https://github.com/cisey/konaklama/actions/runs/51408871839/artifacts/17695975396), ZIP SHA-256 `dcde051a09509a16c1e9f00225796edd11e544ed9e2193d28f7bd677940d04db` yerelde doğrulandı. Onay raporu SHA-256 `7d45de172137de3a5ebd2763727c97cd9ebf3a650a826fcf045dd7142b27c06f`; dört aday ve mevcut iki baz dosya hash'i birebir. İzole kopyada promote DRY RUN başarılı ve hiçbir üretim dosyası yazılmadı. Kaynak snapshot 2026-12-23T03:02:50Z, PBF MD5 eb68cb09bee159e79f915ee033a907f1.
+
+| İl | Aday | İlçe incelemesi | Adres | Telefon | Web | Yıldız |
+|---|---:|---:|---:|---:|---:|---:|
+| Bilecik | 17 | 0 | 5 | 3 | 1 | 0 |
+| Bursa | 128 | 4 | 43 | 30 | 27 | 7 |
+| Tekirdağ | 108 | 2 | 31 | 26 | 21 | 6 |
+| Yalova | 48 | 3 | 14 | 14 | 15 | 5 |
+| Toplam | 301 | 9 | 93 | 73 | 64 | 18 |
+
+10 olası mükerrer uyarısı, 0 sert engel, 0 kayıp/taşınan kimlik. İlçe bilgisi 8 kayıtta belirsiz, bir ek çelişki inceleme bayraklı. Konumlar kaynak adayları, fiziksel doğrulama değil. 17 kapsam dışı işaretli aday çalışma kesitinde elendi (dört ile özgü sayı değildir); dış kapsamdan yeni kayıt aktarılmadı. Resmî belge ve sivil kabul teyidi yok. 6 öğretmenevi kaynak adayı, MEB tam kapsamı değil.
+
+PBF 175.225.166 bayt, indirme 5,43 s, osmium extract 11,22 s / 4.043.804 KiB pik RSS, tags-filter 4,38 s / 1.537.696 KiB, Python çıkarım 0,3265 s / 27.976 KiB. Disk yaklaşık 168+141+2,5 MiB. Grup job ~40 s; darboğaz Osmium kesimi, Python değil. Daha büyük bölgesel grupları bellek ölçümüyle seç; gerçek 81 il maliyetini varsayma. Aday artefaktı 14 günlük; yayın onayından önce süresini kontrol et. Mevcut 167 görünür pilot tesis ve il seçenekleri değişmedi. Bir sonraki adım kullanıcının 301 adayın aktarım onayı; ardından hash bağlı publish, ayrı QA.
