@@ -203,3 +203,7 @@ Tam [rapor](DOT_NATIONAL_AUDIT.md) ve [bakım planı](NATIONAL_MAINTENANCE.md) k
 
 ### Paket 3 — 24.12.2026
 Paket 2 [ulusal QA / UI 51437457698](https://github.com/cisey/konaklama/actions/runs/51437457698) başarılı. Onaylı Git revizyonu için dış repository variable, tam bölge yeni snapshot/fark/karar manifesti ve staging, kümülatif favori tombstone+isteğe bağlı doğrulanmış alias ve QA sonrası yalnız izinli Git dosyalarıyla Pages workflow eklendi. Kaynak verisi aynıdır; gerçek onay ve yeni PBF yoktur. Pages kaynağı/ortam/değişken yönetici ayarı doğrulanmadan eski dal yayını QA'ya bağlanmış sayılmaz. Yerel sentetik yeni snapshot, onaysız silme, onaylı tombstone, yanlış alias, kısmi bölge ve Pages allowlist testleri başarılı; yeni tam CI bekleniyor.
+
+
+### Pages kaynak geçişi — 24.12.2026
+Kullanıcının giriş onayından sonra yönetim ekranında `Source: GitHub Actions` kaydedildi; `KONAKLAMA_PAGES_ACTIONS_ENABLED=true` depo değişkeni doğrulandı. `github-pages` ortamı zaten yalnız `pilot-kocaeli-sakarya` dalına izin veriyordu, koruma değiştirilmedi. `KONAKLAMA_APPROVED_DATA_REVISION` tanımlanmadı; başlangıç kaynak kilidi korunuyor. [Önceki ulusal QA](https://github.com/cisey/konaklama/actions/runs/51438688137) başarılı; bu doküman commit'i yeni kontrollü deploy'u tetikler. Canlı release.json ve deploy sonucu ayrı doğrulanır.
