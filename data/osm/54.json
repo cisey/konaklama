@@ -49,7 +49,10 @@
       },
       "osm_tourism": "hotel",
       "hotel_stars": null,
-      "hotel_stars_source": null
+      "hotel_stars_source": null,
+      "osm_services": {
+        "internet_access": "wlan"
+      }
     },
     {
       "id": "osm:node:10802569485",
@@ -228,7 +231,11 @@
       },
       "osm_tourism": "hotel",
       "hotel_stars": null,
-      "hotel_stars_source": null
+      "hotel_stars_source": null,
+      "osm_services": {
+        "internet_access": "yes",
+        "wheelchair": "yes"
+      }
     },
     {
       "id": "osm:node:11780081745",
@@ -321,7 +328,10 @@
       },
       "osm_tourism": "hotel",
       "hotel_stars": null,
-      "hotel_stars_source": null
+      "hotel_stars_source": null,
+      "osm_services": {
+        "internet_access": "yes"
+      }
     },
     {
       "id": "osm:node:11970003529",
@@ -863,7 +873,10 @@
       },
       "osm_tourism": "hotel",
       "hotel_stars": null,
-      "hotel_stars_source": null
+      "hotel_stars_source": null,
+      "osm_services": {
+        "internet_access": "yes"
+      }
     },
     {
       "id": "osm:node:14226008435",
@@ -998,7 +1011,10 @@
       },
       "osm_tourism": "caravan_site",
       "hotel_stars": null,
-      "hotel_stars_source": null
+      "hotel_stars_source": null,
+      "osm_services": {
+        "internet_access": "yes"
+      }
     },
     {
       "id": "osm:node:14500898801",
@@ -1091,7 +1107,10 @@
       },
       "osm_tourism": "hotel",
       "hotel_stars": null,
-      "hotel_stars_source": null
+      "hotel_stars_source": null,
+      "osm_services": {
+        "internet_access": "yes"
+      }
     },
     {
       "id": "osm:node:2141724141",
@@ -1223,7 +1242,10 @@
       },
       "osm_tourism": "hotel",
       "hotel_stars": null,
-      "hotel_stars_source": null
+      "hotel_stars_source": null,
+      "osm_services": {
+        "internet_access": "yes"
+      }
     },
     {
       "id": "osm:node:5327741372",
@@ -1492,7 +1514,10 @@
       },
       "osm_tourism": "guest_house",
       "hotel_stars": null,
-      "hotel_stars_source": null
+      "hotel_stars_source": null,
+      "osm_services": {
+        "internet_access": "wlan"
+      }
     },
     {
       "id": "osm:node:8414502069",
@@ -1584,7 +1609,11 @@
       },
       "osm_tourism": "hotel",
       "hotel_stars": null,
-      "hotel_stars_source": null
+      "hotel_stars_source": null,
+      "osm_services": {
+        "internet_access": "yes",
+        "wheelchair": "limited"
+      }
     },
     {
       "id": "osm:node:9075637886",
@@ -1759,7 +1788,11 @@
       },
       "osm_tourism": "hotel",
       "hotel_stars": null,
-      "hotel_stars_source": null
+      "hotel_stars_source": null,
+      "osm_services": {
+        "internet_access": "wlan",
+        "wheelchair": "limited"
+      }
     },
     {
       "id": "osm:node:9966489042",
@@ -1896,7 +1929,10 @@
       },
       "osm_tourism": "hotel",
       "hotel_stars": 5,
-      "hotel_stars_source": "osm:stars"
+      "hotel_stars_source": "osm:stars",
+      "osm_services": {
+        "wheelchair": "limited"
+      }
     },
     {
       "id": "osm:way:1082739274",
@@ -1991,7 +2027,10 @@
       },
       "osm_tourism": "hotel",
       "hotel_stars": null,
-      "hotel_stars_source": null
+      "hotel_stars_source": null,
+      "osm_services": {
+        "internet_access": "yes"
+      }
     },
     {
       "id": "osm:way:1084643498",
@@ -2037,7 +2076,10 @@
       },
       "osm_tourism": "hotel",
       "hotel_stars": null,
-      "hotel_stars_source": null
+      "hotel_stars_source": null,
+      "osm_services": {
+        "wheelchair": "no"
+      }
     },
     {
       "id": "osm:way:1192261410",
@@ -2087,7 +2129,11 @@
       },
       "osm_tourism": "hotel",
       "hotel_stars": null,
-      "hotel_stars_source": null
+      "hotel_stars_source": null,
+      "osm_services": {
+        "internet_access": "yes",
+        "wheelchair": "yes"
+      }
     },
     {
       "id": "osm:way:133183778",
@@ -2180,7 +2226,10 @@
       },
       "osm_tourism": "chalet",
       "hotel_stars": null,
-      "hotel_stars_source": null
+      "hotel_stars_source": null,
+      "osm_services": {
+        "wheelchair": "limited"
+      }
     },
     {
       "id": "osm:way:1429165991",
@@ -2356,7 +2405,10 @@
       },
       "osm_tourism": "hotel",
       "hotel_stars": null,
-      "hotel_stars_source": null
+      "hotel_stars_source": null,
+      "osm_services": {
+        "internet_access": "yes"
+      }
     },
     {
       "id": "osm:way:1565090013",
@@ -2443,7 +2495,10 @@
       },
       "osm_tourism": "caravan_site",
       "hotel_stars": null,
-      "hotel_stars_source": null
+      "hotel_stars_source": null,
+      "osm_services": {
+        "internet_access": "yes"
+      }
     },
     {
       "id": "osm:way:1568735977",
@@ -2490,7 +2545,10 @@
       },
       "osm_tourism": "hotel",
       "hotel_stars": null,
-      "hotel_stars_source": null
+      "hotel_stars_source": null,
+      "osm_services": {
+        "internet_access": "wlan"
+      }
     },
     {
       "id": "osm:way:1568735978",
@@ -2535,7 +2593,10 @@
       },
       "osm_tourism": "hotel",
       "hotel_stars": null,
-      "hotel_stars_source": null
+      "hotel_stars_source": null,
+      "osm_services": {
+        "internet_access": "wlan"
+      }
     },
     {
       "id": "osm:way:1568735979",
@@ -2582,7 +2643,10 @@
       },
       "osm_tourism": "hotel",
       "hotel_stars": null,
-      "hotel_stars_source": null
+      "hotel_stars_source": null,
+      "osm_services": {
+        "internet_access": "wlan"
+      }
     },
     {
       "id": "osm:way:1568735980",
@@ -2883,7 +2947,10 @@
       },
       "osm_tourism": "hotel",
       "hotel_stars": 4,
-      "hotel_stars_source": "osm:stars"
+      "hotel_stars_source": "osm:stars",
+      "osm_services": {
+        "wheelchair": "yes"
+      }
     },
     {
       "id": "osm:way:442569687",
@@ -3147,7 +3214,10 @@
       },
       "osm_tourism": "hotel",
       "hotel_stars": null,
-      "hotel_stars_source": null
+      "hotel_stars_source": null,
+      "osm_services": {
+        "internet_access": "wlan"
+      }
     }
   ],
   "district_source": {

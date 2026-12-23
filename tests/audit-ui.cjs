@@ -13,6 +13,8 @@ const count=require('../data/osm/41.json').records.length-require('../data/revie
   assert.equal(await p.locator('#teacherLinks').getByRole('link',{name:'MEB öğretmenevi listesi ↗'}).getAttribute('href'),'https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx');
   assert.equal(await p.locator('#teacherLinks').getByRole('link',{name:'Bağımsız rehber ↗'}).getAttribute('href'),'https://ogretmenevine.com/sehir/kocaeli');
   await p.selectOption('#type','');assert.equal(await p.locator('#teacherLinks').isVisible(),false);
+  const serviceRecord=require('../data/osm/41.json').records.find(r=>r.osm_services?.internet_access==='wlan');
+  if(serviceRecord){await p.fill('#search',serviceRecord.name);const card=p.locator('.card').filter({has:p.getByRole('heading',{name:serviceRecord.name,exact:true})}).first();await card.locator('.service-label').getByText('Wi-Fi',{exact:false}).waitFor();await p.fill('#search','')}
   const footer= p.locator('footer');
   for(const [name,href] of [['Projeler · Anasayfa','https://cisey.github.io/'],['Türkiye Atlası','https://cisey.github.io/turkiye-atlasi/'],['GitHub','https://github.com/cisey/konaklama']])assert.equal(await footer.getByRole('link',{name,exact:true}).getAttribute('href'),href);
   await p.click('#theme');assert.equal(await p.locator('html').getAttribute('data-theme'),'dark');

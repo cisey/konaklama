@@ -106,3 +106,5 @@ Bölge seçimi `data/regions.json`, plan ve kapsam kontrolü `scripts/regions.py
 23.12.2026 kullanıcı kararı: Polisevleri çalışmaları tekrar açıkça istenene kadar askıda. Mevcut editoryal hariç tutma korunur. Normal ana görünümde uzun veri açıklamaları yok; sayfa altındaki kapalı Veri bilgisi ve resmî kaynaklar bölümünde okunabilir.
 
 Öğretmenevi kapsamı: MEB ve bağımsız rehber link-only; izin olmadan tesis alanları çekilmez. Pilot MEB beşer, OSM birer aday; oda/paket ve tesis hizmetleri ayrı sözleşme. Bkz. SOURCES.md / DATA.md. Polisevleri askıda.
+
+Gerçek pilot hizmet ölçümü: 44 tesis, 50 OSM hizmet etiketi; kahvaltı bilgisi yok. Hizmet dışı alanlar/kimlik/snapshot değişmedi. [Actions 51326976835](https://github.com/cisey/konaklama/actions/runs/51326976835).

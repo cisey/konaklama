@@ -65,7 +65,7 @@ class QualityReport(unittest.TestCase):
         self.assertEqual(report['summary']['source_field_changes'],2)
         self.assertIn({'id':new['id'],'field':'website','change':'added'},report['provinces']['41']['field_changes'])
     def test_service_loss_and_unknown(self):
-        changed=copy.deepcopy(self.docs);r=changed['41']['records'][0];r['osm_services']={'breakfast':'yes'}
+        changed=copy.deepcopy(self.docs);r=changed['41']['records'][0];r['osm_services']={**r.get('osm_services',{}),'breakfast':'yes'}
         report=audit_documents(changed,self.docs)
         self.assertEqual(report['provinces']['41']['service_tag_counts']['breakfast'],{'yes':1})
         self.assertEqual(report['summary']['source_field_changes'],1)
