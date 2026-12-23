@@ -1,8 +1,8 @@
 # Durum — 23.12.2026
-- Pilot: yalnız Kocaeli (41), Sakarya (54). KTB/MEB/EGM lisans incelemesi yapıldı; izin belirsiz kaynaklardan veri alınmadı.
-- OSM erişimi bu ortamda engellendi (503). Gerçek veri dosyaları boş; **0 alınabilen kayıt**, tesislerin olmadığı anlamına gelmez. Gerçek kayıt alan doluluk oranı hesaplanamaz (0 payda).
-- Demo: Kocaeli 3, Sakarya 3; tüm konumlar, telefon, adres, belge, sivil kabul ve doğrulama bilinmiyor. Örnekler yalnız demo modunda.
-- Türkiye Atlası, Gezi, Yemek, Akaryakıt/Şarj README'leri; Türkiye Atlası mimari ve mevcut kaynak sözleşmesi salt okunur incelendi. İl bazlı JSON, kaynak kimliği, seçili il yükleme ve tarayıcı favorileri yaklaşımı benimsendi. Var olan repo verisi aktarılmadı.
+- Pilot: yalnız Kocaeli (41), Sakarya (54). KTB/MEB/EGM lisans incelemesi yapıldı; izin belirsiz kaynaklardan tesis verisi alınmadı.
+- İkinci [GitHub çekimi](https://github.com/cisey/konaklama/actions/runs/51295787412) başarılı: Kocaeli 100, Sakarya 70 OSM kaynak kaydı. Veri tarihi 23.12.2026 09:16:06 UTC. Toplam 170 **aday kayıt**; fiziksel teyit yok. Aday artefaktı 17645857987 indirildi, yerelde şema denetimi yapıldı ve pilot ODbL katmanına alındı; dört aynı ad/ilçe grubundaki sekiz kayıt olası tekrar olarak işaretlendi. Bunları otomatik birleştirmedik.
+- İlçe bilgisi eksik: Kocaeli 91/100, Sakarya 54/70. Koordinat mevcut: 170/170; tamamı kaynak konumu, doğrulanmadı. Adres, telefon, web sitesi, belge ve son fiziksel doğrulama alanları henüz işlenmedi (170/170 null); bunların kaynakta hiç olmadığı anlamına gelmez. Sivil kabul bilinmiyor.
+- Demo: Kocaeli 3, Sakarya 3; gerçek veri ile ayrı tutuldu.
+- Türkiye Atlası, Gezi, Yemek, Akaryakıt/Şarj README'leri; Türkiye Atlası mimari ve kaynak sözleşmesi salt okunur incelendi. İl bazlı JSON, kaynak kimliği, seçili il yükleme ve tarayıcı favorileri benimsendi. Var olan repo verisi aktarılmadı.
+- İlk CI: veri şeması ve JS geçti, Chromium runner uyumsuzluğu düzeltildi. [İkinci PR denetimi](https://github.com/cisey/konaklama/actions/runs/51295798217): veri, JS, önizleme ve Chromium smoke testi başarılı. Gerçek kayıt eklemesi sonrası güncel PR denetimi ayrıca çalışır.
 - Pilot PR kullanıcı onayına tabidir. Boş repo nedeniyle main'e sadece başlangıç README'si oluşturuldu. Uygulama dalda; yayın, merge, 81 il genişlemesi yok.
-
-- İlk GitHub Actions çalışması: veri ve JS sözdizimi denetimi geçti. OSM çekimi HTTP 502; Chromium kurulumu ubuntu-latest (26.04) ile Playwright 1.51.1 uyumsuzluğu nedeniyle durdu. Runner 24.04'e sabitlendi, OSM için ikinci resmî wiki listesindeki ücretsiz uç nokta eklendi. Önizleme derleme adımı tarayıcı kurulumundan bağımsız yapıldı. [İlk PR çalışması](https://github.com/cisey/konaklama/actions/runs/51295560080).

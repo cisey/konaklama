@@ -35,6 +35,8 @@ def main():
         records=list({x['id']:x for x in (convert(e,p) for e in raw['elements'])}.values())
         if not records: raise RuntimeError(f'{code}: empty extraction; review boundary query')
         records.sort(key=lambda x:x['id'])
+        groups=Counter((norm(x['name']),norm(x['district'] or '')) for x in records)
+        for x in records: x['duplicate_review']=groups[(norm(x['name']),norm(x['district'] or ''))]>1
         doc=dict(schema_version=1,province_code=code,province=p['name'],dataset='osm',retrieved_at=raw.get('osm3s',{}).get('timestamp_osm_base') or datetime.datetime.now(datetime.timezone.utc).isoformat(),records=records)
         (output/f'{code}.json').write_text(json.dumps(doc,ensure_ascii=False,indent=2)+'\n')
         duplicate=Counter((norm(x['name']),norm(x['district'] or '')) for x in records)

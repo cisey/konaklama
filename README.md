@@ -1,6 +1,6 @@
 # Konaklama Atlası
 
-Türkiye'nin konaklama tesislerini ücretsiz ve rezervasyonsuz keşfetme rehberi. İlk pilot: Kocaeli ve Sakarya. **Henüz yayın onayı yok.** Örnek kayıtlar gerçek tesis değildir.
+Türkiye'nin konaklama tesislerini ücretsiz ve rezervasyonsuz keşfetme rehberi. İlk pilot: Kocaeli ve Sakarya. **Henüz yayın onayı yok.** 170 OSM aday kaydı (Kocaeli 100, Sakarya 70); işletme durumu ve konumlar fiziksel olarak doğrulanmadı. Örnek kayıtlar ayrı modda ve gerçek tesis değildir.
 
 ## Çalıştırma
 
