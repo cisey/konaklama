@@ -38,3 +38,31 @@ jobs:
         with:
           name: osm-pilot-candidates
           path: candidates/
+  pbf-contacts:
+    if: github.event_name == 'push' && contains(github.event.head_commit.message, 'PBF contacts')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - run: sudo apt-get update && sudo apt-get install -y osmium-tool
+      - name: Download and verify licensed regional extract
+        run: |
+          mkdir -p /tmp/atlas-osm
+          cd /tmp/atlas-osm
+          base=https://download.openstreetmap.fr/extracts/europe/turkey
+          curl -fsSL --max-time 45 "$base/marmara.state.txt" -o state.txt
+          curl -fsSL --max-time 45 "$base/marmara.osm.pbf.md5" -o checksum.txt
+          curl -fsSL --max-time 180 "$base/marmara.osm.pbf" -o marmara.osm.pbf
+          python3 -c 'import hashlib,pathlib; expected=pathlib.Path("checksum.txt").read_text().split()[0]; actual=hashlib.file_digest(open("marmara.osm.pbf","rb"),"md5").hexdigest(); assert actual==expected, "PBF checksum mismatch"'
+          curl -fsSL --max-time 45 "$base/marmara.state.txt" -o state-after.txt
+          cmp state.txt state-after.txt
+      - name: Filter only existing pilot identities and allowlisted tags
+        run: |
+          python3 scripts/enrich_pbf.py ids /tmp/atlas-osm/ids.txt
+          osmium getid /tmp/atlas-osm/marmara.osm.pbf -i /tmp/atlas-osm/ids.txt -o /tmp/atlas-osm/selected.osm
+          python3 scripts/enrich_pbf.py enrich /tmp/atlas-osm/selected.osm /tmp/atlas-osm/state.txt candidates
+          python3 scripts/validate.py candidates
+      - uses: actions/upload-artifact@v4
+        with:
+          name: osm-pbf-contact-candidates
+          path: candidates/

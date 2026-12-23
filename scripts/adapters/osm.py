@@ -16,7 +16,7 @@ def phone_value(value):
     if x.startswith('0090'):x='+90'+x[4:]
     if x.startswith('0') and len(x)==11:x='+90'+x[1:]
     if len(x)==10 and x.isdigit():x='+90'+x
-    return x if re.fullmatch(r'\+90[2-5][0-9]{9}',x) else None
+    return x if re.fullmatch(r'(?:\+90[2-58][0-9]{9}|444[0-9]{4})',x) else None
 def website_value(value):
     if not isinstance(value,str) or len(value)>500 or any(c.isspace() for c in value):return None
     try:

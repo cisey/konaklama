@@ -1,0 +1,48 @@
+"""One-shot, exact-ID enrichment from a licensed regional OSM PBF.
+Usage: ids <file> OR enrich <filtered.osm> <state.txt> <output-dir>.
+Raw extract/XML is never published; only allowed tags enter the ODbL records.
+"""
+import pathlib,sys,json,xml.etree.ElementTree as ET
+from adapters.osm import TYPES,norm,pick,phone_value,website_value,address_value
+ROOT=pathlib.Path(__file__).resolve().parents[1]
+SOURCE='https://download.openstreetmap.fr/extracts/europe/turkey/marmara.osm.pbf'
+CODES=('41','54')
+def documents():
+    return {c:json.loads((ROOT/'data/osm'/f'{c}.json').read_text()) for c in CODES}
+def ids(path):
+    rs=[r for d in documents().values() for r in d['records']]
+    prefix={'node':'n','way':'w','relation':'r'}
+    pathlib.Path(path).write_text(''.join(f"{prefix[t]}{i}\n" for _,t,i in (r['id'].split(':') for r in rs)))
+def extract(xml):
+    records={}
+    for _,e in ET.iterparse(xml,events=('end',)):
+        if e.tag not in ('node','way','relation'):continue
+        tags={t.attrib['k']:t.attrib['v'] for t in e.findall('tag')}
+        records[f"osm:{e.tag}:{e.attrib['id']}"]=tags
+        e.clear()
+    return records
+def enrich(xml,state,output):
+    tags=extract(xml);out=pathlib.Path(output);out.mkdir(parents=True,exist_ok=True)
+    # replication state is source timestamp, not physical verification.
+    timestamp=next((l.split('=',1)[1].replace('\\:',':') for l in pathlib.Path(state).read_text().splitlines() if l.startswith('timestamp=')),None)
+    if not timestamp:raise ValueError('missing snapshot timestamp')
+    summary={}
+    for code,d in documents().items():
+        d['contact_source']={'provider':'osm-france-extract','url':SOURCE,'license':'ODbL-1.0','snapshot':timestamp}
+        counts={'matched':0,'missing_or_changed':0,'address':0,'phone':0,'website':0}
+        for r in d['records']:
+            t=tags.get(r['id'])
+            if not t or not t.get('name') or norm(t['name'])!=norm(r['name']) or TYPES.get(t.get('tourism'))!=r['type']:
+                counts['missing_or_changed']+=1;continue
+            counts['matched']+=1
+            for field,result in [('address',address_value(t)),('phone',pick(t,['contact:phone','phone'],phone_value)),('website',pick(t,['contact:website','website'],website_value))]:
+                v,keys=result;r[field]=v;r['field_sources'][field]=keys;counts[field]+=bool(v)
+        if not counts['matched']:raise RuntimeError(f'{code}: no matching OSM source objects')
+        summary[code]=counts
+        (out/f'{code}.json').write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+    (out/'summary.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2)+'\n')
+    print(json.dumps(summary,ensure_ascii=False))
+if __name__=='__main__':
+    if sys.argv[1]=='ids':ids(sys.argv[2])
+    elif sys.argv[1]=='enrich':enrich(*sys.argv[2:])
+    else:raise ValueError('unknown command')
