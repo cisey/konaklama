@@ -140,5 +140,153 @@
     "osm_available": true,
     "demo_available": false,
     "review_available": false
+  },
+  "10": {
+    "name": "Balıkesir",
+    "districts": [
+      "Altıeylül",
+      "Ayvalık",
+      "Balya",
+      "Bandırma",
+      "Bigadiç",
+      "Burhaniye",
+      "Dursunbey",
+      "Edremit",
+      "Erdek",
+      "Gömeç",
+      "Gönen",
+      "Havran",
+      "Karesi",
+      "Kepsut",
+      "Manyas",
+      "Marmara",
+      "Savaştepe",
+      "Susurluk",
+      "Sındırgı",
+      "İvrindi"
+    ],
+    "center": [
+      39.8702,
+      27.76243
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "17": {
+    "name": "Çanakkale",
+    "districts": [
+      "Ayvacık",
+      "Bayramiç",
+      "Biga",
+      "Bozcaada",
+      "Eceabat",
+      "Ezine",
+      "Gelibolu",
+      "Gökçeada",
+      "Lapseki",
+      "Yenice",
+      "Çan",
+      "Çanakkale"
+    ],
+    "center": [
+      40.10521,
+      26.60707
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "22": {
+    "name": "Edirne",
+    "districts": [
+      "Enez",
+      "Havsa",
+      "Keşan",
+      "Lalapaşa",
+      "Meriç",
+      "Merkez",
+      "Süloğlu",
+      "Uzunköprü",
+      "İpsala"
+    ],
+    "center": [
+      41.29619,
+      26.52478
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "34": {
+    "name": "İstanbul",
+    "districts": [
+      "Adalar",
+      "Arnavutköy",
+      "Ataşehir",
+      "Avcılar",
+      "Bahçelievler",
+      "Bakırköy",
+      "Bayrampaşa",
+      "Bağcılar",
+      "Başakşehir",
+      "Beykoz",
+      "Beylikdüzü",
+      "Beyoğlu",
+      "Beşiktaş",
+      "Büyükçekmece",
+      "Esenler",
+      "Esenyurt",
+      "Eyüpsultan",
+      "Fatih",
+      "Gaziosmanpaşa",
+      "Güngören",
+      "Kadıköy",
+      "Kartal",
+      "Kâğıthane",
+      "Küçükçekmece",
+      "Maltepe",
+      "Pendik",
+      "Sancaktepe",
+      "Sarıyer",
+      "Silivri",
+      "Sultanbeyli",
+      "Sultangazi",
+      "Tuzla",
+      "Zeytinburnu",
+      "Çatalca",
+      "Çekmeköy",
+      "Ümraniye",
+      "Üsküdar",
+      "Şile",
+      "Şişli"
+    ],
+    "center": [
+      41.19299,
+      28.96483
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "39": {
+    "name": "Kırklareli",
+    "districts": [
+      "Babaeski",
+      "Demirköy",
+      "Kofçaz",
+      "Lüleburgaz",
+      "Merkez",
+      "Pehlivanköy",
+      "Pınarhisar",
+      "Vize"
+    ],
+    "center": [
+      41.66239,
+      27.50774
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
   }
 }

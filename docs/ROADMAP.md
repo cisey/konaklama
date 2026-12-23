@@ -60,8 +60,9 @@
 
 - [x] Grup 01 Pages ve otomatik CI: başarı.
 - [x] Grup 02 aday kapsam onayı (10/17/22/34/39).
-- [ ] Grup 02 aday kalite ve RAM/süre ölçümü, kullanıcı yayın onayı; sonra Marmara tamamlanması.
+- [x] Grup 02 aday kalite ve RAM/süre ölçümü, kullanıcı yayın onayı.
 
 - [x] Grup 02 aday çıkarımı ve kalite kapısı; 2883 aday, 0 sert engel, hash doğrulandı.
 - [x] Büyük il aday harita/liste ölçek testi: İstanbul 2108 işaret, 20 kart.
-- [ ] Grup 02 için ayrı yayın onayı ve hash bağlı aktarım; gerçek telefon denemesi.
+- [x] Grup 02 için ayrı yayın onayı ve hash bağlı aktarım (11 il).
+- [ ] Yeni commit QA/Pages ve gerçek telefon denemesi; yeni bölge Ege için ayrı kapsam onayı.

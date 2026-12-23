@@ -1,6 +1,6 @@
 # Konaklama Atlası
 
-Türkiye'nin konaklama tesislerini ücretsiz ve rezervasyonsuz keşfetme rehberi. İlk pilot Kocaeli ve Sakarya; ilk kontrollü genişleme Bilecik, Bursa, Tekirdağ ve Yalova. **Pilot deneme yayını:** [Konaklama Atlası](https://cisey.github.io/konaklama/index.html) (ana dal ile birleştirilmemiştir). Altı ilde 469 OSM kaynak adayı, 468 görünür kayıt. İşletme durumu ve konumlar fiziksel olarak doğrulanmadı. Örnek kayıtlar ayrı modda ve gerçek tesis değildir.
+Türkiye'nin konaklama tesislerini ücretsiz ve rezervasyonsuz keşfetme rehberi. İlk pilot Kocaeli ve Sakarya; Marmara Bölgesi’nin 11 ilindeki ilk genişleme tamamlandı. **Pilot deneme yayını:** [Konaklama Atlası](https://cisey.github.io/konaklama/index.html) (ana dal ile birleştirilmemiştir). 11 ilde 3.352 OSM kaynak adayı, 3.351 görünür kayıt. İşletme durumu ve konumlar fiziksel olarak doğrulanmadı. Örnek kayıtlar ayrı modda ve gerçek tesis değildir.
 
 ## Proje rehberi — buradan devam et
 

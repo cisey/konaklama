@@ -6,7 +6,7 @@ Bu belge, sohbet geçmişini tekrar okumadan projenin güncel durumunu anlamak, 
 
 Türkiye'nin 81 ilinde ücretsiz, mobil öncelikli, güvenilir bir konaklama rehberi; rezervasyon platformu değil. Otel/motel/apart/butik, pansiyon/hostel/yurt, öğretmenevi/polisevi/misafirhane/sosyal tesis, bungalov/dağ evi, kamp/karavan vb. ayrı kategoriler. Gelecekte Türkiye Atlası Keşfet ve Yolculuk ile uyum; pilot onaylanmadan entegrasyon yok.
 
-- **Çalışma kapsamı:** Kocaeli (41), Sakarya (54), Bilecik (11), Bursa (16), Tekirdağ (59) ve Yalova (77). Dal: [pilot-kocaeli-sakarya](https://github.com/cisey/konaklama/tree/pilot-kocaeli-sakarya), [PR #1](https://github.com/cisey/konaklama/pull/1). Kullanıcı onayı olmadan diğer iller çekilmez, main ile birleştirilmez, diğer atlaslar değiştirilmez.
+- **Çalışma kapsamı:** Marmara, 11 il: Balıkesir (10), Bilecik (11), Bursa (16), Çanakkale (17), Edirne (22), İstanbul (34), Kırklareli (39), Kocaeli (41), Sakarya (54), Tekirdağ (59), Yalova (77). Dal: [pilot-kocaeli-sakarya](https://github.com/cisey/konaklama/tree/pilot-kocaeli-sakarya), [PR #1](https://github.com/cisey/konaklama/pull/1). Kullanıcı onayı olmadan diğer iller çekilmez, main ile birleştirilmez, diğer atlaslar değiştirilmez.
 - **Önizleme:** [index.html](https://cisey.github.io/konaklama/index.html), [resmî kaynaklar](https://cisey.github.io/konaklama/resmi-konaklama.html). Pages pilot dalını yayınlar; onaylı ana sürüm anlamına gelmez.
 - **Mimari:** statik HTML/CSS/JS ve yerel Leaflet; il bazlı JSON, tek il yükleme, 20 kart ve daha fazla göster, harita tüm eşleşmeleri içerir, kalıcı kaynak kimlikli favoriler.
 - **Lisans:** OSM/ODbL ayrı katman; izin belirsiz kamu verisi sadece kaynak bağlantısı, Google sadece arama URL'si. Tesis yıldızı kullanıcı puanı değildir. Veri için ücretli API/servis kullanılmaz.
@@ -43,7 +43,7 @@ Son veri yenilemesi [PBF #15](https://github.com/cisey/konaklama/actions/runs/51
 | [scripts/boundaries.py](../scripts/boundaries.py) | Sabit sürümlü Topografya OSM ilçe poligonları |
 | [scripts/import_osm.py](../scripts/import_osm.py) / [enrich_pbf.py](../scripts/enrich_pbf.py) | Pilot aday çekimi / bilinen kimliklerin PBF zenginleştirmesi |
 | [pilot.yml](../.github/workflows/pilot.yml) | Actions QA ve aday veri işleri |
-| [data/provinces.json](../data/provinces.json) | İl/ilçe konfigürasyonu (şu an altı il) |
+| [data/provinces.json](../data/provinces.json) | İl/ilçe konfigürasyonu (şu an 11 il) |
 | [index.html](../index.html), [app.js](../app.js), [style.css](../style.css) | Ana arayüz; her il için ortak |
 | [resmi-konaklama.html](../resmi-konaklama.html), [data/official-links.json](../data/official-links.json) | Kaynak bağlantı dizini; tesis bazlı resmî veri henüz yok |
 
@@ -131,3 +131,5 @@ Tesis olanağı seçicisi: Wi-Fi, genel internet (Wi-Fi dahil), tam/sınırlı s
 **Grup 02 sonuç:** 2883 aday, 0 sert engel; 248 mükerrer çift ve 51 ilçe inceleme uyarısı. Aday/ZIP/baz hash ve promote dry run başarılı. Bellek pik yaklaşık %60 azaldı; İstanbul 2108 kayıt olduğundan aday ölçek tarayıcı testi ayrı koşuda. Aktarım/yayın onayı bekliyor. Ayrıntı STATUS.md; mevcut 468 görünür kayıt değişmedi.
 
 **Grup 02 son devir:** İstanbul aday ölçek testi başarılı (2108 işaret, 20 kart, 360×800 viewport). [CI](https://github.com/cisey/konaklama/actions/runs/51416484223). Yayın onaylanırsa 11 il, 3352 ham/3351 görünür kayıt. Şu an altı il yayında; diğer bölge, main ve Türkiye Atlası değişmedi.
+
+**Güncel devir — Marmara yayını:** Kullanıcı yayın onayını verdi; grup 02 onaylı 2883 aday hash bağlı prepare/promote ile aktarıldı. 11 il, 3352 ham/3351 görünür; 267 olası mükerrer ve 66 ilçe inceleme uyarısı, 0 sert engel. 46 yerel Python testi başarılı. Önceki altı il aynı baytlarda korunur; CI/Pages sonucu yeni commit üzerinden doğrulanmalı. Sıradaki bölge Ege, yeni kapsam için ayrı kullanıcı onayı gerekli.

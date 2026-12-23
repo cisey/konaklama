@@ -2,7 +2,7 @@
 
 İşe başlamadan önce [proje rehberini](docs/PROJECT_GUIDE.md), ilgili [durum](docs/STATUS.md) ve [yol haritasını](docs/ROADMAP.md) oku. Kaynak/veri işi için [kaynaklar](docs/SOURCES.md), [veri sözleşmesi](docs/DATA.md) ve [otomasyon](docs/AUTOMATION.md) geçerlidir. Bu dosya, yeni bir geliştiricinin veya AI ajanının sohbet geçmişine ihtiyaç duymadan doğru yerden başlamasını sağlar.
 
-- Yalnız onaylı altı il (41/54/77/11/16/59) ile çalış; yeni il grubunu ayrı kullanıcı onayı olmadan çekme veya yayımlama. `pilot-kocaeli-sakarya` üzerinde PR #1; `main` ile birleştirme ve Türkiye Atlası'na dokunma. Gezi, Yemek, Akaryakıt/Şarj ve Local Radar yalnız okunabilir referanslardır.
+- Yalnız onaylı 11 Marmara ili (10/11/16/17/22/34/39/41/54/59/77) ile çalış; yeni il grubunu ayrı kullanıcı onayı olmadan çekme veya yayımlama. `pilot-kocaeli-sakarya` üzerinde PR #1; `main` ile birleştirme ve Türkiye Atlası'na dokunma. Gezi, Yemek, Akaryakıt/Şarj ve Local Radar yalnız okunabilir referanslardır.
 - Statik HTML/CSS/JS, GitHub Pages, ücretsiz kaynaklar; ücretli API/deneme, sunucu veya gereksiz bağımlılık ekleme. Her ilde yeni uygulama oluşturma.
 - ODbL kaynak katmanını ayrı tut. Kamu verisinin sitede görünmesi yeniden yayın izni değildir. Google'dan puan/yorum/tesis bilgisi toplama; arama bağlantısı serbest. Kaynak, tarih ve izin belirsizliğini saklama.
 - Bilinmeyeni bilinmiyor bırak; adres/konum, açık olma, yıldız, belge ve sivil erişim farklı kanıt gerektirir. Kimlikleri koru; muhtemel tekrarları otomatik silme/birleştirme.
