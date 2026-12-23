@@ -102,6 +102,10 @@ def promote(directory,report_path,codes,region,approved_report_sha):
         if fresh[section]!=report[section]:raise ValueError(f'fresh report mismatch: {section}')
     if report.get('baseline_sha256')!={c:sha((ROOT/'data/osm'/f'{c}.json').read_bytes()) for c in baseline}:raise ValueError('baseline changed')
     if 'extraction_summary_sha256' in report and sha((directory/'extraction-summary.json').read_bytes())!=report['extraction_summary_sha256']:raise ValueError('extraction summary changed')
+    # Validate the entire prospective production snapshot before any write.
+    merged={**baseline,**docs}
+    final=audit_documents(merged,baseline)
+    if final['review_required']:raise ValueError(f'combined production audit blocked: {final["review_required"]}')
     changes={};provinces={c:dict(p) for c,p in P.items()}
     for code in codes:
         raw=(directory/f'{code}.json').read_bytes()

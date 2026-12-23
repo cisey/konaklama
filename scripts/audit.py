@@ -152,7 +152,7 @@ def review_markdown(report):
     lines=['# Konaklama Atlası — aday inceleme özeti','','Otomatik yayın izni değildir. Kaynak verisi fiziksel doğrulama anlamına gelmez.','','| İl | Kayıt | Yeni ID | Silinen ID | Kimlik farkı | Alan farkı | İlçe bayrağı |','|---|---:|---:|---:|---:|---:|---:|']
     for code,p in report['provinces'].items():
         lines.append(f"| {code} | {p['records']} | {len(p['added_ids'])} | {len(p['removed_ids'])} | {len(p['identity_field_changes'])} | {len(p['field_changes'])} | {len(p['district_review'])} |")
-    lines+=['',f"Muhtemel mükerrer çift: {report['summary']['duplicate_pairs']}; sert inceleme engeli: {len(report['review_required'])}.",'','## İnceleme engelleri']
+    lines+=['',f"Muhtemel mükerrer inceleme girdisi: {report['summary']['duplicate_pairs']}; sert inceleme engeli: {len(report['review_required'])}.",'','## İnceleme engelleri']
     lines += [f"- {x.get('province','Bölge')}: {x['reason']}" for x in report['review_required']] or ['- Yok; insan onayı yine gereklidir.']
     lines+=['',f"Yoğun konaklama kümeleri: {len(report.get('spatial_cluster_review',[]))}. (otomatik birleştirilmez)"]
     if report.get('extraction_counts') is not None:lines+=['','## Çıkarım metrikleri',*[f'- {k}: {v}' for k,v in sorted(report['extraction_counts'].items())]]

@@ -6,6 +6,8 @@ Türkiye'nin konaklama tesislerini ücretsiz ve rezervasyonsuz keşfetme rehberi
 
 **[Proje rehberi, kararlar ve sıradaki işler](docs/PROJECT_GUIDE.md)** — yeni bir sohbet veya geliştirici için tek giriş noktası. [Geliştirme protokolü](AGENTS.md) · [81 il otomasyon sözleşmesi](docs/AUTOMATION.md).
 
+[81 il bağımsız denetim raporu](docs/DOT_NATIONAL_AUDIT.md) · [Güncel bakım planı](docs/NATIONAL_MAINTENANCE.md)
+
 ## Çalıştırma
 
 `python -m http.server 8000` → http://localhost:8000/ (veya GitHub Actions'taki tek dosyalı önizleme artefaktı). GitHub Pages'a uyumlu göreli yollar. Sadece seçili ilin JSON'u okunur.
@@ -14,7 +16,7 @@ Türkiye'nin konaklama tesislerini ücretsiz ve rezervasyonsuz keşfetme rehberi
 
 ## Geliştirme
 
-`python scripts/validate.py` ve `node --check app.js`. PR denetimi ayrıca Chromium ile arayüzü sınar. OSM aktarımı yalnız onaylı iller için `python scripts/import_osm.py`; sonuçları ve riskleri incelemeden repoya aktarma. Gerçek ve demo verileri ayrı dizinlerdedir. Resmî kaynaklar sadece bağlantı olarak sunulur. Google verisi kullanılmaz.
+`python scripts/validate.py` ve `node --check app.js`. PR denetimi ayrıca Chromium ile arayüzü sınar. Ulusal kaynak yenileme henüz onaylı değildir; ilk rollout tarihsel bir işlemdir. Mevcut onaylı kaynak dosyaları yeni güvenli bölgesel yenileme tasarımı tamamlanana kadar sabittir. Gerçek ve demo verileri ayrı dizinlerdedir. Resmî kaynaklar sadece bağlantı olarak sunulur. Google verisi kullanılmaz.
 
 [Resmî konaklama kaynakları dizini](https://cisey.github.io/konaklama/resmi-konaklama.html): Kurumların izinli bağlantıları; tesis bazlı resmî katalog yol haritasındadır.
 

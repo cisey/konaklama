@@ -38,6 +38,9 @@ def check_directory(directory,codes,*,reports=False,allow_missing=False):
 
 def validate(path,kind,code,seen):
     d=json.loads(path.read_text()); assert d['schema_version']==1 and d['dataset']==kind and d['province_code']==code and d['province']==P[code]['name'],path
+    base_doc={'schema_version','dataset','province_code','province','retrieved_at','records'}
+    allowed_doc=base_doc|({'district_source','contact_source','extraction_source'} if kind=='osm' else set())
+    assert base_doc<=d.keys()<=allowed_doc, (path,'unexpected document fields')
     names=set(); warnings=0
     index=DistrictIndex(code,P[code]["districts"]) if kind=="osm" else None
     if index:
@@ -45,7 +48,11 @@ def validate(path,kind,code,seen):
         validate_osm_metadata(d,code)
     for r in d['records']:
         required={'id','name','type','province','district','address','lat','lon','location_status','phone','website','certificate_type','certificate_status','civilian_access','features','source','last_verified'}
-        assert required<=r.keys(),(path,r)
+        osm_required={'osm_tourism','hotel_stars','hotel_stars_source','district_assignment','duplicate_review','field_sources'}
+        optional={'osm_services','osm_student_evidence'}
+        if kind=='osm':required |= osm_required
+        assert required<=r.keys()<=required|(optional if kind=='osm' else set()),(path,'unexpected record fields')
+        assert set(r['source'])=={'provider','license','url'},(path,'unexpected source fields')
         ident=r['id']; assert ident not in seen and isinstance(r['name'],str) and r['name'].strip() and r['type'] in T,ident;seen.add(ident)
         assert r['province']==d['province'] and (r['district'] is None or r['district'] in P[code]['districts']),ident
         assert r['civilian_access'] in ('unknown','public','restricted') and r['location_status'] in ('unknown','source_unverified','verified'),ident
@@ -69,7 +76,9 @@ def validate(path,kind,code,seen):
             assert r['type']!='polisevi' or not services,ident
             stars=r['hotel_stars']; assert stars is None or (type(stars) is int and 1<=stars<=5 and r['type'] in ('otel','butik','apart','tatil_koyu') and r['osm_tourism'] in ('hotel','resort')),ident
             assert r['hotel_stars_source']==('osm:stars' if stars else None),ident
-            ds=r['district_assignment']; district,status,dist=index.match(r['lat'],r['lon'])
+            ds=r['district_assignment']; assert set(ds)=={'status','boundary_distance_m','osm_declared_district','conflict'},ident
+            assert type(r['duplicate_review']) is bool,ident
+            district,status,dist=index.match(r['lat'],r['lon'])
             assert (r['district'],ds['status'],ds['boundary_distance_m'])==(district,status,dist),ident
             assert r['lat'] is not None and status not in ('outside_boundary','unknown'),(ident,'outside_or_missing_geometry')
             assert set(r['field_sources'])=={'address','phone','website'},ident

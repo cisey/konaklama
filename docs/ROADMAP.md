@@ -1,5 +1,10 @@
 # Yol haritası
 
+## Güncel devam noktası — 23.12.2026
+
+81 il ve 7 bölge yayımlandı; denetlenen sabit revizyon: [156991b](https://github.com/cisey/konaklama/commit/156991b9b65dd6a7bf81bc38990000ce216f8d11). 10.274 ham, 10.273 görünür OSM aday; 657 mükerrer **inceleme girdisi**, 196 ilçe uyarısı, 0 rota uygun. [Bağımsız Dot denetimi](DOT_NATIONAL_AUDIT.md) ve [düzeltme planı](NATIONAL_MAINTENANCE.md) güncel başvuru noktasıdır. Tarihsel pilot/il genişleme notları aşağıda yalnız geçmiş kanıt olarak saklanır. Yeni PBF indirme, main birleştirme, Türkiye Atlası entegrasyonu, polisevi/askerî tesis araştırması yok.
+
+
 1. Kocaeli/Sakarya OSM alımı, ilçesi/konumu bilinmeyenler ve yakın isim çakışmalarını ölç; çıktı ve kaynak lisansını incele.
 2. KTB/MEB/EGM ile izinli tesis listesi ve sivil müşteri kabulü koşullarını teyit et. Kaynaklar arası aday eşleşmeleri manuel onayla.
 3. Pilot arayüzü gerçek telefonda dene; filtre, favori, erişim durumu, harita, kaynak ve veri hatalarını kontrol et. Kullanıcı onayı olmadan merge/yayın yok.
@@ -73,7 +78,7 @@
 - [ ] Ege ayrı yayın onayı ve aktarım; sonra yeni kapsam onayı.
 
 - [x] Kullanıcı kalan 70 il için toplu kapsam/yayın onayı verdi.
-- [ ] Ulusal aday ve birleşik kalite kontrolü, staged commit, pilot QA/Pages.
+- [x] Ulusal aday ve birleşik kalite kontrolü, staged commit, pilot QA/Pages (tarihsel genişleme tamamlandı).
 
 - [x] 81 il aday veri toplama, kalite kapısı ve hash bağlı staged aktarım (10274 ham kayıt); yayın öncesi CI.
 - [x] Pilot ref ve Pages yayın doğrulaması — 81 il OSM adayları yayında.

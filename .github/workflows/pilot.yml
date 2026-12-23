@@ -48,6 +48,13 @@ jobs:
               skip=p.returncode==0 and bool(paths) and all(re.fullmatch(r'data/(osm|demo|reviews)/[0-9]{2}\.json|docs/[^/]+\.md',x) for x in paths)
           with open(os.environ['GITHUB_OUTPUT'],'a') as f:f.write('skip='+str(skip).lower()+'\n')
           PYUI
+      - name: Protect approved national data snapshot
+        run: |
+          baseline=156991b9b65dd6a7bf81bc38990000ce216f8d11
+          if ! git cat-file -e "$baseline^{commit}" 2>/dev/null; then
+            git fetch --no-tags --depth=1 origin "$baseline"
+          fi
+          python3 scripts/published_baseline.py
       - run: python3 -m unittest discover -s tests -p 'test_*.py'
       - run: python3 scripts/qa_data.py --output candidates/qa
       - uses: actions/upload-artifact@v4

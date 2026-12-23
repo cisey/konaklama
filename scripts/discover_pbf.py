@@ -36,7 +36,7 @@ def point_bounds(lat,lon):
     if not all(math.isfinite(v) for v in (lat,lon)) or not (-90<=lat<=90 and -180<=lon<=180):return None
     return (lat,lon,lat,lon)
 
-def read_geometry(path,excluded_counts=None,*,exclude_police=False):
+def read_geometry(path,excluded_counts=None,*,exclude_police=True):
     """Return only tagged candidates with complete bbox or explicit unknown geometry.
     Referenced nodes/ways/relations are held transiently; unrelated tags are never emitted.
     """
@@ -92,7 +92,7 @@ def snapshot(state):
     if not value or datetime.datetime.fromisoformat(value.replace('Z','+00:00')).tzinfo is None:raise ValueError('missing/invalid source timestamp')
     return value
 
-def discover(xml,state,checksum,output,plan=None,*,exclude_police=False):
+def discover(xml,state,checksum,output,plan=None,*,exclude_police=True):
     started=time.perf_counter()
     plan=plan or select_region()
     # Revalidate scope rather than trusting caller-provided plan data.
@@ -131,7 +131,7 @@ def main():
         p=sub.add_parser(command)
         p.add_argument('--region',default=None);p.add_argument('--provinces',nargs='+',default=None)
         if command=='extract':
-            p.add_argument('xml',type=pathlib.Path);p.add_argument('state',type=pathlib.Path);p.add_argument('checksum');p.add_argument('output',type=pathlib.Path);p.add_argument('--exclude-police',action='store_true',help='Keep deferred police lodging outside this new candidate group')
+            p.add_argument('xml',type=pathlib.Path);p.add_argument('state',type=pathlib.Path);p.add_argument('checksum');p.add_argument('output',type=pathlib.Path);p.add_argument('--exclude-police',action='store_true',help='Legacy compatibility flag; deferred police lodging is always excluded by CLI')
     a=parser.parse_args()
     plan=select_region(a.region,a.provinces)
     if a.command=='plan':
@@ -139,5 +139,5 @@ def main():
         plan['filter']='nwr/tourism='+','.join(TYPES);print(json.dumps(plan,ensure_ascii=False))
     elif a.command=='bbox':print(','.join(f'{n:.6f}' for n in bbox(province_indexes(plan))))
     elif a.command=='filter':print('nwr/tourism='+','.join(TYPES))
-    else:discover(a.xml,a.state,a.checksum,a.output,plan,exclude_police=a.exclude_police)
+    else:discover(a.xml,a.state,a.checksum,a.output,plan,exclude_police=True)
 if __name__=='__main__':main()

@@ -1,5 +1,10 @@
 # Pilot dersleri ve 81 il için otomasyon sözleşmesi
 
+## Güncel devam noktası — 23.12.2026
+
+81 il ve 7 bölge yayımlandı; denetlenen sabit revizyon: [156991b](https://github.com/cisey/konaklama/commit/156991b9b65dd6a7bf81bc38990000ce216f8d11). 10.274 ham, 10.273 görünür OSM aday; 657 mükerrer **inceleme girdisi**, 196 ilçe uyarısı, 0 rota uygun. [Bağımsız Dot denetimi](DOT_NATIONAL_AUDIT.md) ve [düzeltme planı](NATIONAL_MAINTENANCE.md) güncel başvuru noktasıdır. Tarihsel pilot/il genişleme notları aşağıda yalnız geçmiş kanıt olarak saklanır. Yeni PBF indirme, main birleştirme, Türkiye Atlası entegrasyonu, polisevi/askerî tesis araştırması yok.
+
+
 **Yayılım kilidi:** 81 il OSM kapsamı kullanıcı onaylı ve denendi. Yeni veri yenilemesi kaynak ve kalite kapılarına bağlı; main birleştirmesi veya Türkiye Atlası düzenlemesi ayrı onay gerektirir.
 
 ## Tekrarlanabilir iş akışı

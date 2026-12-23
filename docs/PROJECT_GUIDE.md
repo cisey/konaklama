@@ -1,5 +1,10 @@
 # Konaklama Atlası — proje rehberi ve devam noktası
 
+## Güncel devam noktası — 23.12.2026
+
+81 il ve 7 bölge yayımlandı; denetlenen sabit revizyon: [156991b](https://github.com/cisey/konaklama/commit/156991b9b65dd6a7bf81bc38990000ce216f8d11). 10.274 ham, 10.273 görünür OSM aday; 657 mükerrer **inceleme girdisi**, 196 ilçe uyarısı, 0 rota uygun. [Bağımsız Dot denetimi](DOT_NATIONAL_AUDIT.md) ve [düzeltme planı](NATIONAL_MAINTENANCE.md) güncel başvuru noktasıdır. Tarihsel pilot/il genişleme notları aşağıda yalnız geçmiş kanıt olarak saklanır. Yeni PBF indirme, main birleştirme, Türkiye Atlası entegrasyonu, polisevi/askerî tesis araştırması yok.
+
+
 Bu belge, sohbet geçmişini tekrar okumadan projenin güncel durumunu anlamak, doğru dosyayı bulmak ve en az işlemle devam etmek için hazırlanmıştır. **Tek giriş noktasıdır**; ayrıntılı kanıtlar ilgili uzmanlık belgelerinde tutulur. Geliştikçe bu rehberin devam noktası güncellenir.
 
 ## 1. Amaç ve değişmez kararlar
@@ -26,7 +31,7 @@ Türkiye'nin 81 ilinde ücretsiz, mobil öncelikli, güvenilir bir konaklama reh
 
 Kaynak işletme durumu, sivil kabul ve resmî belge bağımsız olarak doğrulanmadı. 5 çift (10 kayıt) potansiyel tekrar; otomatik birleştirilmedi. Kocaeli Polis Evi ayrı editoryal kayıtla konaklama dışı işaretlendi; normal listede Kocaeli 99, Sakarya 70, ham OSM toplamı 170. Harita koordinatları ve iletişim alanları kaynak bilgisi, fiziksel doğrulama değil. Bu tablo anlık ölçümdür, kalıcı gerçek kaynağı il JSON'ları ve otomatik rapordur.
 
-Son veri yenilemesi [PBF #15](https://github.com/cisey/konaklama/actions/runs/51303225063); son önceki doğrulanmış bölgesel QA [bölgesel QA](https://github.com/cisey/konaklama/actions/runs/51317878829) başarılı. Önceki commit [60d412e](https://github.com/cisey/konaklama/commit/60d412e396fd532159cddfb8018fa122a225ae19). Yeni işte en güncel CI'ı ayrıca kontrol et.
+Tarihsel pilot veri yenilemesi [PBF #15](https://github.com/cisey/konaklama/actions/runs/51303225063); son önceki doğrulanmış bölgesel QA [bölgesel QA](https://github.com/cisey/konaklama/actions/runs/51317878829) başarılı. Önceki commit [60d412e](https://github.com/cisey/konaklama/commit/60d412e396fd532159cddfb8018fa122a225ae19). Yeni işte en güncel CI'ı ayrıca kontrol et.
 
 ## 3. Dosya rehberi
 
@@ -111,7 +116,7 @@ Gerçek pilot hizmet ölçümü: 44 tesis, 50 OSM hizmet etiketi; kahvaltı bilg
 
 Tesis olanağı seçicisi: Wi-Fi, genel internet (Wi-Fi dahil), tam/sınırlı sandalye erişimi ve kaynakta varsa kahvaltı için olumlu OSM etiketiyle eşleşme. Seçenekler ilgili ildeki teyitsiz kaynak verisine göre görünür; il/örnek modu değişiminde temizlenir. Diğer filtrelerle AND birleşimi, kart sayısı ve harita/favoriler aynı eşleşme kümesi. 44 tesis/50 hizmet etiketi değişmedi; bilinmeyen veya olumsuz etiketler olumlu sayılmaz. Bağımsız denetim ve pilot kullanıcı onayı sırada, yeni il/merge yok.
 
-**Güncel devir (Carbon):** [CARBON_REVIEW.md](CARBON_REVIEW.md) bulgu ve düzeltme matrisi; 170 ham /169 görünür aday, 6 sınır incelemesi, 9 mükerrer/ortak iletişim uyarısı ve 1 yoğun küme. 39 Python testi başarılı; gerçek cihaz ve ilk yeni grup onayı bekliyor. Eski commit-mesajı ile PBF çekimi kaldırıldı; manuel Actions yalnız. `scripts/manage_provinces.py` varsayılan dry run, aday ve baz SHA sözleşmesi. Kullanıcı onayı olmadan yeni il, main merge veya Türkiye Atlası değişikliği yok.
+**Tarihsel devir (Carbon):** [CARBON_REVIEW.md](CARBON_REVIEW.md) bulgu ve düzeltme matrisi; 170 ham /169 görünür aday, 6 sınır incelemesi, 9 mükerrer/ortak iletişim uyarısı ve 1 yoğun küme. 39 Python testi başarılı; gerçek cihaz ve ilk yeni grup onayı bekliyor. Eski commit-mesajı ile PBF çekimi kaldırıldı; manuel Actions yalnız. `scripts/manage_provinces.py` varsayılan dry run, aday ve baz SHA sözleşmesi. Kullanıcı onayı olmadan yeni il, main merge veya Türkiye Atlası değişikliği yok.
 
 **Son otomasyon paketi:** sabit Topografya commit + manifest, seçili onaylı kodların otomatik/cached edinimi, `qa_data.py` ile tek geometri geçişli kalite ve köprü; yalnız veri JSON/docs değişikliğinde UI tekrarını azalt. Pilot 43 Python testi, 170 ham/169 aday ve 0 sert engel. Ağ indirme komutu yalnız pilot iki il için bir defalık CI doğrulamasına alınacak. Gerçek yeni il grubu ve saha/telefon doğrulaması, Carbon son bağımsız incelemesi hâlâ açık.
 
@@ -132,15 +137,15 @@ Tesis olanağı seçicisi: Wi-Fi, genel internet (Wi-Fi dahil), tam/sınırlı s
 
 **Grup 02 son devir:** İstanbul aday ölçek testi başarılı (2108 işaret, 20 kart, 360×800 viewport). [CI](https://github.com/cisey/konaklama/actions/runs/51416484223). Yayın onaylanırsa 11 il, 3352 ham/3351 görünür kayıt. Şu an altı il yayında; diğer bölge, main ve Türkiye Atlası değişmedi.
 
-**Güncel devir — Marmara yayını:** Kullanıcı yayın onayını verdi; grup 02 onaylı 2883 aday hash bağlı prepare/promote ile aktarıldı. 11 il, 3352 ham/3351 görünür; 267 olası mükerrer ve 66 ilçe inceleme uyarısı, 0 sert engel. 46 yerel Python testi başarılı. Önceki altı il aynı baytlarda korunur; CI/Pages sonucu yeni commit üzerinden doğrulanmalı. Sıradaki bölge Ege, yeni kapsam için ayrı kullanıcı onayı gerekli.
+**Tarihsel devir — Marmara yayını:** Kullanıcı yayın onayını verdi; grup 02 onaylı 2883 aday hash bağlı prepare/promote ile aktarıldı. 11 il, 3352 ham/3351 görünür; 267 olası mükerrer ve 66 ilçe inceleme uyarısı, 0 sert engel. 46 yerel Python testi başarılı. Önceki altı il aynı baytlarda korunur; CI/Pages sonucu yeni commit üzerinden doğrulanmalı. Sıradaki bölge Ege, yeni kapsam için ayrı kullanıcı onayı gerekli.
 
 **Marmara son durum:** [QA](https://github.com/cisey/konaklama/actions/runs/51417576019) ve [Pages](https://github.com/cisey/konaklama/actions/runs/51417572127) başarılı. 11 il yayında, 3351 görünür. Sıradaki öneri Ege Bölgesi (03/09/20/35/43/45/48/64); veri toplama için ayrıca kullanıcı kapsam onayı gerekir.
 
-**Güncel iş — Ege adayları:** Kullanıcı Ege'nin sekiz ilinde aday toplamayı onayladı; `aegean` OSM France kaynak adı doğrulandı. Marmara'nın 11 ili üretimde kalıyor. `aegean-group-01.yml` yalnız açık tek seferlik tetikte, runner içinde geçici il konfigürasyonu ve aday artefaktı üretir. Yayın için ayrı onay gerekir.
+**Tarihsel iş — Ege adayları:** Kullanıcı Ege'nin sekiz ilinde aday toplamayı onayladı; `aegean` OSM France kaynak adı doğrulandı. Marmara'nın 11 ili üretimde kalıyor. `aegean-group-01.yml` yalnız açık tek seferlik tetikte, runner içinde geçici il konfigürasyonu ve aday artefaktı üretir. Yayın için ayrı onay gerekir.
 
 **Ege sonuç:** 1968 aday / 8 il, 0 sert engel, 90 mükerrer çift, 64 ilçe uyarısı. Aday ve 11 baz hash'leri doğrulandı, promote dry run başarılı. 90,6 MB PBF / ~1,44 GiB pik RSS. [Actions 51427422819](https://github.com/cisey/konaklama/actions/runs/51427422819), ayrıntı STATUS.md. Ayrı yayın onayı bekleniyor; mevcut 11 il ve diğer atlaslar değişmedi.
 
-**Güncel iş:** Kullanıcı kalan 70 il için toplu aday ve kaliteye bağlı pilot yayın onayı verdi. Ege yeniden indirilmez; beş bölge paralel aday çıkarım, ulusal birleşik rapor ve 81 il QA. `national-rollout.yml` sadece tek seferli açık commit koşusunda. Üretim ref şimdilik 11 il, main ve Türkiye Atlası değişmez.
+**Tarihsel iş:** Kullanıcı kalan 70 il için toplu aday ve kaliteye bağlı pilot yayın onayı verdi. Ege yeniden indirilmez; beş bölge paralel aday çıkarım, ulusal birleşik rapor ve 81 il QA. `national-rollout.yml` sadece tek seferli açık commit koşusunda. Üretim ref şimdilik 11 il, main ve Türkiye Atlası değişmez.
 
 
 ### 81 il — toplu kontrollü aktarım
