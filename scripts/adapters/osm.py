@@ -9,10 +9,24 @@ def accommodation_type(tags):
     name=norm(tags.get('name',''))
     if raw=='hostel' and (tags.get('amenity')=='student_accommodation' or re.search(r'\bogrenci\s+yurd(?:u|lari)?\b|\bkyk\b',name)):
         return 'yurt'
+    # Explicit facility descriptors only; original OSM tourism value remains unchanged.
+    if raw in ('hotel','motel','guest_house','hostel','apartment','chalet'):
+        for kind,pattern in (
+            ('ogretmenevi',r'\bogretmen\s*evi\b'),
+            ('polisevi',r'\bpolis\s*evi\b'),
+            ('misafirhane',r'\bmisafirhane(?:si)?\b|\bkonuk\s*evi\b'),
+            ('bungalov',r'\bbungal(?:ov|ow)s?\b'),
+            ('apart',r'\bapart\s+otel\b'),
+            ('butik',r'\bbutik\s+otel\b'),
+            ('pansiyon',r'\bpansiyon\b'),
+        ):
+            if re.search(pattern,name):
+                if kind=='pansiyon' and re.search(r'\b(?:otel|hotel)\b',name):continue
+                return kind
     return TYPES[raw]
 def hotel_stars(tags,kind):
     value=tags.get('stars')
-    return int(value) if kind=='otel' and isinstance(value,str) and re.fullmatch(r'[1-5]',value) else None
+    return int(value) if kind in ('otel','butik','apart') and tags.get('tourism')=='hotel' and isinstance(value,str) and re.fullmatch(r'[1-5]',value) else None
 def clean(value):
     if not isinstance(value,str):return None
     value=' '.join(value.split())

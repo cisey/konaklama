@@ -326,7 +326,7 @@
     {
       "id": "osm:node:11970003529",
       "name": "Zenit Bungalov",
-      "type": "dag_evi",
+      "type": "bungalov",
       "province": "Sakarya",
       "district": "Sapanca",
       "address": "Gazipaşa Mahallesi, Balkaya 1 Caddesi, 1, 54600",
@@ -738,7 +738,7 @@
     {
       "id": "osm:node:13771351401",
       "name": "Orman ve göl manzaralı Bungalov",
-      "type": "apart",
+      "type": "bungalov",
       "province": "Sakarya",
       "district": "Sapanca",
       "address": null,
@@ -913,7 +913,7 @@
     {
       "id": "osm:node:14226008437",
       "name": "Yasin Pansiyon",
-      "type": "hostel",
+      "type": "pansiyon",
       "province": "Sakarya",
       "district": "Kocaali",
       "address": "Yalı Mahallesi, 249. Sokak",
@@ -1003,7 +1003,7 @@
     {
       "id": "osm:node:14500898801",
       "name": "Bungalov",
-      "type": "otel",
+      "type": "bungalov",
       "province": "Sakarya",
       "district": "Sapanca",
       "address": null,
@@ -1403,7 +1403,7 @@
     {
       "id": "osm:node:7793939155",
       "name": "Sakarya Polis Evi",
-      "type": "pansiyon",
+      "type": "polisevi",
       "province": "Sakarya",
       "district": "Adapazarı",
       "address": null,
@@ -2448,7 +2448,7 @@
     {
       "id": "osm:way:1568735977",
       "name": "Ekşioğlu Apart Otel & Havuz",
-      "type": "otel",
+      "type": "apart",
       "province": "Sakarya",
       "district": "Kocaali",
       "address": "Yalı Mahallesi, Fatih Sultan Mehmet Caddesi",
@@ -2495,7 +2495,7 @@
     {
       "id": "osm:way:1568735978",
       "name": "Yasin Pansiyon",
-      "type": "otel",
+      "type": "pansiyon",
       "province": "Sakarya",
       "district": "Kocaali",
       "address": "Yalı Mahallesi, 249. Sokak",
@@ -2587,7 +2587,7 @@
     {
       "id": "osm:way:1568735980",
       "name": "KUZEY YILDIZI PANSİYON",
-      "type": "otel",
+      "type": "pansiyon",
       "province": "Sakarya",
       "district": "Kocaali",
       "address": "Yalı Mahallesi, 204. Sokak",
@@ -2678,7 +2678,7 @@
     {
       "id": "osm:way:1569612376",
       "name": "NEW ADA KONUK EVİ",
-      "type": "otel",
+      "type": "misafirhane",
       "province": "Sakarya",
       "district": "Kocaali",
       "address": null,
@@ -2888,7 +2888,7 @@
     {
       "id": "osm:way:442569687",
       "name": "Öğretmenevi",
-      "type": "otel",
+      "type": "ogretmenevi",
       "province": "Sakarya",
       "district": "Hendek",
       "address": "Kemaliye Mah., Şehit Ali Gaffar Okkan Caddesi, 41",
@@ -2984,7 +2984,7 @@
     {
       "id": "osm:way:636610057",
       "name": "TÜVASAŞ Misafirhanesi",
-      "type": "motel",
+      "type": "misafirhane",
       "province": "Sakarya",
       "district": "Serdivan",
       "address": null,

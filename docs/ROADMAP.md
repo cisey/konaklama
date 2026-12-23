@@ -8,6 +8,8 @@
 ## Kullanıcı geri bildirimi — 23.12.2026
 - [x] Öğrenci yurtlarını hostel kategorisinden ayır; açık öğrenci yurdu/KYK ifadesi olan mevcut üç kayıt, kimlik korunarak ayrıldı. Genel misafir kabulü bilinmiyor.
 - [x] Harita: yerel Leaflet, FeatureGroup, yenileme tercihi, zemin bağlantı hatasında tekrar deneme.
-- [ ] Otel yıldızları (1–5 ve bilinmiyor): şema ve OSM stars etiketi adaptörü hazır. İzinli kaynaklardan sınıflandırma ve güncellik kontrolü yap; Bakanlık belgesiyle mümkünse teyit et. Kullanışlı veri oluşunca ayrı yıldız filtresi aç. Otel yıldızı Google yorum puanı değildir.
+- [ ] Otel yıldızları (1–5 ve bilinmiyor): şema ve OSM stars etiketi adaptörü hazır. İzinli kaynaklardan sınıflandırma ve güncellik kontrolü yap; Bakanlık belgesiyle mümkünse teyit et. Yıldız filtresi hazır; kullanışlı kaynak verisi oluştuğunda kendiliğinden görünür. Otel yıldızı Google yorum puanı değildir.
 - [x] Kültür Portalı mantığındaki resmî kaynak dizininin ilk aşaması: resmi-konaklama.html, il/kaynak türü/arama ile yalnızca resmî bağlantılar.
 - [ ] Resmî konaklama tesis kataloğu: Gezi Atlası kültur-portali.html örneğindeki il, tür, arama ve bağımsız kaynak kartları; ancak tesis bazlı veriyi izinli kaynağa ve güncellik doğrulamasına bağla. İzin yoksa dizin bağlantı düzeyinde kalır. Ana atlas entegrasyonu ve 81 il, pilot onayından sonra.
+- [x] Mobil listeyi 20'şer kart halinde göster; harita tüm filtrelenmiş kayıtları kapsasın.
+- [x] Pilot OSM adlarında açık tesis türlerini ayrı kategorilere ayır; belirsiz ve karma durumlarda kaynağı koru.

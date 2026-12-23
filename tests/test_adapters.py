@@ -19,12 +19,15 @@ class Adapters(unittest.TestCase):
     def test_accommodation_type_and_stars(self):
         self.assertEqual(accommodation_type({'tourism':'hostel','name':'Erkek Öğrenci Yurdu'}),'yurt')
         self.assertEqual(accommodation_type({'tourism':'hostel','name':'KYK Nilüfer Hatun'}),'yurt')
-        self.assertEqual(accommodation_type({'tourism':'hostel','name':'Yasin Pansiyon'}),'hostel')
+        self.assertEqual(accommodation_type({'tourism':'hostel','name':'Yasin Pansiyon'}),'pansiyon')
+        self.assertEqual(accommodation_type({'tourism':'guest_house','name':'Kocaeli Polis Evi'}),'polisevi')
+        self.assertEqual(accommodation_type({'tourism':'hotel','name':'Kandıra Öğretmenevi'}),'ogretmenevi')
+        self.assertEqual(accommodation_type({'tourism':'hotel','name':'Cevizdibi Butik Otel'}),'butik')
         self.assertEqual(accommodation_type({'tourism':'hotel','name':'Yurt Otel'}),'otel')
-        self.assertEqual(hotel_stars({'stars':'4'},'otel'),4)
+        self.assertEqual(hotel_stars({'tourism':'hotel','stars':'4'},'otel'),4)
         for value in ('4.5','6','0','4;5',None):
-            self.assertIsNone(hotel_stars({'stars':value},'otel'))
-        self.assertIsNone(hotel_stars({'stars':'5'},'yurt'))
+            self.assertIsNone(hotel_stars({'tourism':'hotel','stars':value},'otel'))
+        self.assertIsNone(hotel_stars({'tourism':'hotel','stars':'5'},'yurt'))
     def test_geometry(self):
         ring=[(0,0),(10,0),(10,10),(0,10),(0,0)]
         hole=[(2,2),(4,2),(4,4),(2,4),(2,2)]

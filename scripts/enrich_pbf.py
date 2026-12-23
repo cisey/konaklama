@@ -29,13 +29,13 @@ def enrich(xml,state,output):
     summary={}
     for code,d in documents().items():
         d['contact_source']={'provider':'osm-france-extract','url':SOURCE,'license':'ODbL-1.0','snapshot':timestamp}
-        counts={'matched':0,'missing_or_changed':0,'address':0,'phone':0,'website':0}
+        counts={'matched':0,'missing_or_changed':0,'address':0,'phone':0,'website':0,'hotel_stars':0}
         for r in d['records']:
             t=tags.get(r['id'])
             if not t or not t.get('name') or norm(t['name'])!=norm(r['name']) or t.get('tourism')!=r.get('osm_tourism',t.get('tourism')) or t.get('tourism') not in TYPES or accommodation_type(t)!=r['type']:
                 counts['missing_or_changed']+=1;continue
             counts['matched']+=1
-            r['hotel_stars']=hotel_stars(t,r['type']);r['hotel_stars_source']='osm:stars' if r['hotel_stars'] else None
+            r['hotel_stars']=hotel_stars(t,r['type']);r['hotel_stars_source']='osm:stars' if r['hotel_stars'] else None;counts['hotel_stars']+=bool(r['hotel_stars'])
             for field,result in [('address',address_value(t)),('phone',pick(t,['contact:phone','phone'],phone_value)),('website',pick(t,['contact:website','website'],website_value))]:
                 v,keys=result;r[field]=v;r['field_sources'][field]=keys;counts[field]+=bool(v)
         if not counts['matched']:raise RuntimeError(f'{code}: no matching OSM source objects')

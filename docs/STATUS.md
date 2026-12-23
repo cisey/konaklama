@@ -21,3 +21,8 @@
 - Leaflet 1.9.4 yerel BSD-2-Clause dosyaları; eski CDN CSS bütünlük özeti hatalıydı, ayrıca LayerGroup üzerinde bulunmayan getBounds çağrısı düzeltildi. Harita tercihi saklanır; OSM harita zemini internet bağlantısı gerektirir. Zemin hatası işaretçileri ve listeyi kaldırmaz.
 - Otel yıldızı alanı henüz tüm pilot kayıtlarında bilinmiyor; OSM stars adaptörü hazır, filtre doğrulanabilir veri geldiğinde açılacak.
 - Resmî kaynaklar dizini (resmi-konaklama.html) bağlantı tabanlı ilk aşama; tesis kataloğu izin incelemesine bağlı. Yol haritasında kalıcı olarak belirtildi.
+
+## Pilot v0.4 — liste ve sınıflandırma
+- Kullanıcı telefonunda harita görüntülendi. Liste açılışta 20 kartla sınırlı; "20 kayıt daha göster" ile artar. Filtre, il, Keşfet/Favoriler ve örnek modu değişince 20'ye döner. Harita ve arama bütün eşleşmeleri içerir.
+- 25 OSM kaydı, adındaki açık tesis türü ifadesiyle öğretmenevi, polisevi, misafirhane, bungalov, butik, apart veya pansiyon kategorisine ayrıldı. Kaynak tourism etiketi ve kimlik değişmedi; sivil kabul/işletme durumu hâlâ bilinmiyor. Karma "otel ve pansiyon" ifadesinde kaynak türü korundu. Bu kategoriler isimden türetilen aday sınıflardır, resmî sınıflandırma değildir.
+- Yıldız alanı için mevcut 170 kimlik üzerinden lisanslı PBF aday yenilemesi planlandı; sonuç doğrulanmadan canlı veriye aktarılmaz.

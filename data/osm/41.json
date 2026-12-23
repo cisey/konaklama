@@ -138,7 +138,7 @@
     {
       "id": "osm:node:10820177344",
       "name": "Gardenya Bungalov",
-      "type": "otel",
+      "type": "bungalov",
       "province": "Kocaeli",
       "district": "Kartepe",
       "address": "4",
@@ -184,7 +184,7 @@
     {
       "id": "osm:node:10822278594",
       "name": "Babil Bungalow Hotel",
-      "type": "otel",
+      "type": "bungalov",
       "province": "Kocaeli",
       "district": "Kartepe",
       "address": "1",
@@ -232,7 +232,7 @@
     {
       "id": "osm:node:10823675491",
       "name": "Lilyum Bungalows",
-      "type": "otel",
+      "type": "bungalov",
       "province": "Kocaeli",
       "district": "Kartepe",
       "address": "106, 41295",
@@ -1122,7 +1122,7 @@
     {
       "id": "osm:node:4385564759",
       "name": "Kumcağız Apart Otel",
-      "type": "otel",
+      "type": "apart",
       "province": "Kocaeli",
       "district": "Kandıra",
       "address": "Sahil Sokak",
@@ -1769,7 +1769,7 @@
     {
       "id": "osm:node:7793720936",
       "name": "Kocaeli Polis Evi",
-      "type": "pansiyon",
+      "type": "polisevi",
       "province": "Kocaeli",
       "district": "İzmit",
       "address": "Karabaş Mahallesi",
@@ -2341,7 +2341,7 @@
     {
       "id": "osm:way:1051494188",
       "name": "Kavakçılık Misafirhanesi",
-      "type": "pansiyon",
+      "type": "misafirhane",
       "province": "Kocaeli",
       "district": "Başiskele",
       "address": "Ovacık mah.",
@@ -2578,7 +2578,7 @@
     {
       "id": "osm:way:1073564253",
       "name": "Kocaeli Üniversitesi Konuk Evi",
-      "type": "pansiyon",
+      "type": "misafirhane",
       "province": "Kocaeli",
       "district": "İzmit",
       "address": null,
@@ -2662,7 +2662,7 @@
     {
       "id": "osm:way:1146824389",
       "name": "Askeri Misafirhane",
-      "type": "pansiyon",
+      "type": "misafirhane",
       "province": "Kocaeli",
       "district": "İzmit",
       "address": null,
@@ -2704,7 +2704,7 @@
     {
       "id": "osm:way:1161207808",
       "name": "Cevizdibi Butik Otel",
-      "type": "otel",
+      "type": "butik",
       "province": "Kocaeli",
       "district": "Kartepe",
       "address": "826",
@@ -2849,7 +2849,7 @@
     {
       "id": "osm:way:1163798030",
       "name": "My Green Butik Otel",
-      "type": "otel",
+      "type": "butik",
       "province": "Kocaeli",
       "district": "Kartepe",
       "address": "86",
@@ -2944,7 +2944,7 @@
     {
       "id": "osm:way:1163801731",
       "name": "Beyaz Ev Butik Otel",
-      "type": "otel",
+      "type": "butik",
       "province": "Kocaeli",
       "district": "Kartepe",
       "address": "110, 41295",
@@ -2993,7 +2993,7 @@
     {
       "id": "osm:way:1163801732",
       "name": "Bizim Ev Pansiyon",
-      "type": "otel",
+      "type": "pansiyon",
       "province": "Kocaeli",
       "district": "Kartepe",
       "address": null,
@@ -3667,7 +3667,7 @@
     {
       "id": "osm:way:1374160150",
       "name": "Oxygen Bungalov Konaklama Tesisi",
-      "type": "otel",
+      "type": "bungalov",
       "province": "Kocaeli",
       "district": "Gebze",
       "address": null,
@@ -3931,7 +3931,7 @@
     {
       "id": "osm:way:386097284",
       "name": "Kandıra Öğretmenevi",
-      "type": "otel",
+      "type": "ogretmenevi",
       "province": "Kocaeli",
       "district": "Kandıra",
       "address": null,

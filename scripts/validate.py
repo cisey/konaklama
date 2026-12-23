@@ -25,8 +25,8 @@ def validate(path,kind,code,seen):
             assert re.fullmatch(r'osm:(node|way|relation):[1-9][0-9]*',ident) and r['source']['provider']=='osm' and r['source']['license']=='ODbL-1.0',ident
             _,typ,num=ident.split(':');assert r['source']['url']==f'https://www.openstreetmap.org/{typ}/{num}',ident
             assert d['retrieved_at'],ident
-            assert r['osm_tourism'] in TYPES and (r['type']==TYPES[r['osm_tourism']] or r['type']=='yurt' and r['osm_tourism']=='hostel'),ident
-            stars=r['hotel_stars']; assert stars is None or (type(stars) is int and 1<=stars<=5 and r['type']=='otel'),ident
+            assert r['osm_tourism'] in TYPES and (r['type']==accommodation_type({'tourism':r['osm_tourism'],'name':r['name']}) or r['type']=='yurt' and r['osm_tourism']=='hostel'),ident
+            stars=r['hotel_stars']; assert stars is None or (type(stars) is int and 1<=stars<=5 and r['type'] in ('otel','butik','apart') and r['osm_tourism']=='hotel'),ident
             assert r['hotel_stars_source']==('osm:stars' if stars else None),ident
             ds=r['district_assignment']; district,status,dist=index.match(r['lat'],r['lon'])
             assert (r['district'],ds['status'],ds['boundary_distance_m'])==(district,status,dist),ident
