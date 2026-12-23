@@ -3,6 +3,7 @@ import hashlib,json,os,time
 from pathlib import Path
 from validate import ROOT,validate_production
 from audit import audit_documents,review_markdown
+from editorial import verify
 from atlas_bridge import _bridge_validated,git
 from candidate_paths import candidate_directory
 
@@ -12,6 +13,7 @@ def run(revision,output):
     docs=validate_production()
     validation_seconds=time.perf_counter()-started
     report=audit_documents(docs)
+    verify(docs,report)
     report['candidate_sha256']={c:hashlib.sha256((ROOT/'data/osm'/f'{c}.json').read_bytes()).hexdigest() for c in docs}
     output.mkdir(parents=True,exist_ok=True)
     (output/'quality-report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')

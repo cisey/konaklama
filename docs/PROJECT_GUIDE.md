@@ -2,7 +2,7 @@
 
 ## Güncel devam noktası — 23.12.2026
 
-81 il ve 7 bölge yayımlandı; denetlenen sabit revizyon: [156991b](https://github.com/cisey/konaklama/commit/156991b9b65dd6a7bf81bc38990000ce216f8d11). 10.274 ham, 10.273 görünür OSM aday; 657 mükerrer **inceleme girdisi**, 196 ilçe uyarısı, 0 rota uygun. [Bağımsız Dot denetimi](DOT_NATIONAL_AUDIT.md) ve [düzeltme planı](NATIONAL_MAINTENANCE.md) güncel başvuru noktasıdır. Tarihsel pilot/il genişleme notları aşağıda yalnız geçmiş kanıt olarak saklanır. Yeni PBF indirme, main birleştirme, Türkiye Atlası entegrasyonu, polisevi/askerî tesis araştırması yok.
+81 il ve 7 bölge yayımlandı; denetlenen sabit revizyon: [156991b](https://github.com/cisey/konaklama/commit/156991b9b65dd6a7bf81bc38990000ce216f8d11). 10.274 ham, 10.273 görünür OSM aday; 657 mükerrer **inceleme girdisi**, 196 ilçe uyarısı, 0 rota uygun. [Bağımsız Dot denetimi](DOT_NATIONAL_AUDIT.md) ve [düzeltme planı](NATIONAL_MAINTENANCE.md) güncel başvuru noktasıdır. Tarihsel pilot/il genişleme notları aşağıda yalnız geçmiş kanıt olarak saklanır. Güncel ikinci paket: 29 yurt yorumu, 31 ayrı şüpheli aday, 924 mükerrer kimlik etiketi; 10.242 normal görünür, ham 10.274 değişmedi. Yeni PBF indirme, main birleştirme, Türkiye Atlası entegrasyonu, polisevi/askerî tesis araştırması yok.
 
 
 Bu belge, sohbet geçmişini tekrar okumadan projenin güncel durumunu anlamak, doğru dosyayı bulmak ve en az işlemle devam etmek için hazırlanmıştır. **Tek giriş noktasıdır**; ayrıntılı kanıtlar ilgili uzmanlık belgelerinde tutulur. Geliştikçe bu rehberin devam noktası güncellenir.

@@ -7,6 +7,7 @@ class BridgeTests(unittest.TestCase):
         rev='a'*40;doc=bridge(rev,verify_git=False);self.assertFalse(doc['publication_approved'])
         rows=[r for p in doc['parts'] for r in p['records']]
         excluded={r['id'] for f in (ROOT/'data/reviews').glob('*.json') for r in json.loads(f.read_text())['reviews']}
+        excluded|={i for rows in json.loads((ROOT/'data/quality-index.json').read_text())['provinces'].values() for i,q in rows.items() if q.get('flags')}
         total=sum(p['raw_count'] for p in doc['parts'])
         self.assertEqual(doc['summary'],{'raw':total,'excluded':len(excluded),'candidates':total-len(excluded),'route_eligible':0})
         self.assertFalse(excluded&{r['source_id'] for r in rows});self.assertEqual(len({r['source_id'] for r in rows}),total-len(excluded))

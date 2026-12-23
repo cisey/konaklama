@@ -34,3 +34,6 @@ Tesis olanağı filtresi yalnız seçili ilin listelenebilir gerçek kayıtları
 Carbon sonrası: kanonik merkez ilçe `Merkez` (Topografya `<İl> Merkez`), `osm_student_evidence` yalnız açık `amenity=student_accommodation` / `building=dormitory` kanıtı varsa; salt bina kaydı tourism etiketi olmadan içeri alınmaz. `tatil_koyu` için kaynak yıldızı, `internet_access=wired|wlan;wired|wired;wlan` geçerli, Wi-Fi seçimi yalnız WLAN içeren değerleri kabul eder. OSM geometrisi yok veya il dışıysa yayın kalite kapısı reddeder; yakın sınır belirsizliği ayrı işaretlenir.
 
 Askerî tesisler kullanıcı kapsam kararıyla veri katmanı dışında; askerî konaklama türü eklenmez. `civilian_access: unknown` ve `certificate_status: null` değerleri veri sözleşmesinde kalır, kartta bilinmiyor satırı oluşturmaz. Genel doğrulanmamış kaynak açıklaması footer/kapalı ayrıntıda korunur.
+
+### OSM aday inceleme katmanı — v1
+`data/quality-index.json` ODbL-1.0, il ve OSM ID başına opsiyonel `type` (yurt yorumu), `flags` (closure_hint, subpoi_hint, nonlodging_hint, camp_point_hint), `duplicate_reasons` (audit nedenleri). Kaynak dosyalarının SHA-256 eşleşmesi CI'da zorunlu; yalnız var olan OSM kayıtlarına türetilir. Kesin sınıf/faaliyet/saha kanıtı değildir. Ham JSON ve kalıcı ID değişmez. Köprü teşhis dosyası bu katmanın hash'ini ve riskli aday hariç tutmalarını taşır; hiçbir rota yetkisi yoktur.

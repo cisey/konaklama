@@ -17,3 +17,9 @@ Denetim: [Dot, 156991b](DOT_NATIONAL_AUDIT.md). Başarılı bağımsız QA: [514
 5. Öğretmenevi: MEB yazılı yeniden kullanım izni ve sabit kurum kodlu dosya istenebilir. İzin yoksa sadece link; bağımsız siteden toplu çekme yok. Polisevi ve askerî çalışma yok.
 
 Ders: başarılı şema testi tek başına kaynak bütünlüğünü, veri kalitesini veya sahada açıklığı kanıtlamaz. İstatistik ve inceleme sayıları ayrılır. Eski talimatlar tarihsel olarak saklanır, bu giriş güncel kabul edilir. Kaynakları tekrar indirmeden mevcut snapshot üzerinden test ve istisna raporu kullan.
+
+## Paket 2 — veri inceleme katmanı
+`scripts/editorial.py --write` mevcut izinli OSM kaynak dosyaları ve kalite raporundan ayrı, deterministik `data/quality-index.json` üretir (72 KB, ODbL 1.0). Tüm illerin tesis verisi değil, kimlik bazlı küçük uyarı dizini. CI dosyayı tekrar hesaplayıp kaynak SHA-256 ile bağlar. 924 mükerrer aday, 29 yurt yorumu, 31 inceleme adayı; hiçbir ham kayıt silinmedi. Normal keşfet ve köprü şüpheli adayları hariç tutar, favori kimliği korunur. Yalnız inceleme kutucuğu ve OSM bağlantısı ile kontrol edilebilir; açık/kapalı veya sivil kabul teyitli değildir. 10.242 normal görünür, 31 ayrı inceleme, 1 resmî hariç. Yeni veride bu kurallarla aynı süreç tekrarlanır; insan teyidi gerektiren istisnalar silinmez.
+
+## Bölgesel yenileme provası
+`python scripts/regional_refresh.py --region aegean --input candidates/<bölge>/records --output candidates/refresh-report.json` tüm onaylı bölge illerini, ortak PBF snapshot/MD5, 81 il baz SHA ve birleşik audit raporunu doğrular. Çıktı yayın yetkisi değildir; kaynak dosyası değiştirmez. Mevcut Ege artefaktıyla ağsız provada 10.274 kayıt, 0 silinen/eklenen, 0 sert engel; rapor SHA-256 `53a126155e1c1e720b12a0824e7c8cce21387e95664a1006ba7a705d3fd6dfb9`. Gerçek yeni snapshot, istisna/alias onay mekanizması ve QA'ya bağlı Pages yayını tamamlanmadan sabit kaynak kilidi kaldırılmaz.

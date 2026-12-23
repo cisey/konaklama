@@ -4,6 +4,7 @@ from pathlib import Path
 from validate import ROOT,P,validate_province_config
 from audit import load_documents
 from candidate_paths import outside_data
+from editorial import PATH as QUALITY_PATH
 
 def git(*args):
     try:return subprocess.check_output(['git','-C',str(ROOT),*args],stderr=subprocess.DEVNULL)
@@ -21,6 +22,8 @@ def _bridge_validated(revision,docs,data_dir=ROOT/'data/osm',review_dir=ROOT/'da
     if verify_git:
         if git('cat-file','-t',revision).strip()!=b'commit':raise ValueError('not a Git commit')
         verify_bytes(revision,ROOT/'data/provinces.json','data/provinces.json')
+    if verify_git:verify_bytes(revision,QUALITY_PATH,"data/quality-index.json")
+    quality_raw=QUALITY_PATH.read_bytes();quality=json.loads(quality_raw)
     parts=[];total=excluded=0
     for code,d in sorted(docs.items()):
         raw=(data_dir/f'{code}.json').read_bytes()
@@ -28,6 +31,8 @@ def _bridge_validated(revision,docs,data_dir=ROOT/'data/osm',review_dir=ROOT/'da
         if verify_git:
             verify_bytes(revision,data_dir/f'{code}.json',f'data/osm/{code}.json')
             verify_bytes(revision,ROOT/'data/boundaries'/f'{code}.topo.json',f'data/boundaries/{code}.topo.json')
+        if quality["source_sha256"].get(code)!=hashlib.sha256(raw).hexdigest():raise ValueError("quality source mismatch")
+        quality_rows=quality["provinces"][code]
         review_path=review_dir/f'{code}.json'
         reviews={}
         review_sha=None
@@ -41,21 +46,22 @@ def _bridge_validated(revision,docs,data_dir=ROOT/'data/osm',review_dir=ROOT/'da
         rows=[]
         for r in d['records']:
             total+=1
-            if r['id'] in reviews:
+            q=quality_rows.get(r['id'],{})
+            if r['id'] in reviews or q.get('flags'):
                 excluded+=1;continue
             rows.append({'source_ref':['konaklama',d['province'],revision,r['id']],
-                         'source_id':r['id'],'name':r['name'],'category':'konaklama','type':r['type'],
+                         'source_id':r['id'],'name':r['name'],'category':'konaklama','type':q.get('type',r['type']),
                          'province_code':code,'province':d['province'],
                          'candidate_district':r['district'],'district_assignment':r['district_assignment'],
                          'source_point':{'lat':r['lat'],'lon':r['lon'],'status':r['location_status']},
                          'lat':None,'lon':None,'access_points':[],'route_eligible':False,
                          'source_url':r['source']['url'],'source_license':r['source']['license'],
-                         'candidate_hotel_stars':r['hotel_stars'],'civilian_access':r['civilian_access'],
+                         'candidate_hotel_stars':None if q.get('type') else r['hotel_stars'],'civilian_access':r['civilian_access'],
                          'certificate_status':r['certificate_status']})
         parts.append({'province_code':code,'path':f'data/osm/{code}.json','sha256':hashlib.sha256(raw).hexdigest(),
                       'review_sha256':review_sha,'raw_count':len(d['records']),'candidate_count':len(rows),'records':rows})
     return {'format':'konaklama-atlas-integration-candidates-v1','publication_approved':False,
-            'source_repository':'cisey/konaklama','source_revision':revision,'license':'ODbL-1.0',
+            'quality_index_sha256':hashlib.sha256(quality_raw).hexdigest(),'source_repository':'cisey/konaklama','source_revision':revision,'license':'ODbL-1.0',
             'attribution':'© OpenStreetMap contributors','attribution_url':'https://www.openstreetmap.org/copyright',
             'summary':{'raw':total,'excluded':excluded,'candidates':total-excluded,'route_eligible':0},
             'parts':parts}

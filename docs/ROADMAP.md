@@ -83,3 +83,8 @@
 - [x] 81 il aday veri toplama, kalite kapısı ve hash bağlı staged aktarım (10274 ham kayıt); yayın öncesi CI.
 - [x] Pilot ref ve Pages yayın doğrulaması — 81 il OSM adayları yayında.
 - [ ] Gerçek cihaz ve saha teyidi, izinli resmî veri/öğretmenevi zenginleştirmesi, olası tekrar incelemeleri, Türkiye Atlası ayrı onayı.
+
+- [x] Dot ulusal veri kalitesi — ayrı OSM inceleme katmanı, 924 mükerrer kimlik, 29 yurt yorumu ve 31 şüpheli aday; 50 ulusal Python testi.
+- [x] Ağsız bölgesel yenileme hazırlık provası ve birleşik ulusal hash/fark raporu (mevcut Ege snapshot).
+- [ ] Gerçek yenileme onay manifesti, alias/tombstone ve QA'ya bağlı Pages yayın kapısı; sabit kaynak kilidi korunur.
+- [ ] Hedefli UI CI ve gerçek cihaz kabulü; Türkiye Atlası entegrasyonu ayrı onaylı PR.

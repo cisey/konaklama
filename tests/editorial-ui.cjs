@@ -1,0 +1,23 @@
+const {chromium}=require('playwright'),assert=require('node:assert/strict');
+const quality=require('../data/quality-index.json').provinces;
+(async()=>{const b=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_PATH||undefined});try{
+const p=await b.newPage({viewport:{width:390,height:844}});
+await p.route('https://tile.openstreetmap.org/**',r=>r.abort());
+await p.goto('http://127.0.0.1:8000/');
+await p.locator('#count').getByText('97 OSM kaydı',{exact:true}).waitFor();
+await p.selectOption('#province','07');
+const data=require('../data/osm/07.json').records;
+const flagged=data.filter(r=>quality['07'][r.id]?.flags?.length);
+await p.locator('#count').getByText((data.length-flagged.length)+' OSM kaydı',{exact:true}).waitFor();
+await p.check('#reviewOnly');
+await p.locator('#count').getByText(flagged.length+' OSM kaydı',{exact:true}).waitFor();
+assert.ok(await p.locator('.card').first().getByText('teyit gerekli',{exact:false}).isVisible());
+assert.equal(await p.getByRole('link',{name:'Google Haritalar’da ara ↗'}).count(),0);
+await p.click('#mapToggle');assert.equal(await p.locator('#map path.leaflet-interactive').count(),0);
+await p.selectOption('#province','59');
+const rec=require('../data/osm/59.json').records.find(r=>r.type==='motel'&&quality['59'][r.id]?.type==='yurt');
+await p.selectOption('#type','yurt');await p.fill('#search',rec.name);
+await p.getByRole('heading',{name:rec.name,exact:true}).waitFor();
+assert.ok(await p.locator('.card .tag').first().textContent().then(t=>t.includes('Öğrenci yurdu')));
+console.log('Editorial UI passed');
+}finally{await b.close()}})().catch(e=>{console.error(e);process.exit(1)});

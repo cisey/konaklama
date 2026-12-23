@@ -4,7 +4,8 @@ const { chromium } = require("playwright");
 const assert = require("node:assert/strict");
 const { performance } = require("node:perf_hooks");
 const code = process.env.SCALE_PROVINCE || "34";
-const records = require("../data/osm/" + code + ".json").records;
+const quality = require("../data/quality-index.json").provinces[code];
+const records = require("../data/osm/" + code + ".json").records.filter(r=>!quality[r.id]?.flags?.length).map(r=>({...r,type:quality[r.id]?.type||r.type}));
 (async () => {
   const browser = await chromium.launch({headless:true, executablePath:process.env.CHROMIUM_PATH || undefined});
   try {
