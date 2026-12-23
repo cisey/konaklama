@@ -13,7 +13,7 @@ def select_region(region=None,codes=None,config=None,provinces=None):
     spec=cfg['regions'][key]
     if spec['provider']!='osm-france-extract' or spec['license']!='ODbL-1.0':raise ValueError('unapproved regional source')
     slug=spec['source_slug']
-    if not re.fullmatch(r'[a-z0-9-]+',slug):raise ValueError('invalid extract slug')
+    if not re.fullmatch(r'[a-z0-9_-]+',slug):raise ValueError('invalid extract slug')
     allowed=spec['approved_provinces']
     if not allowed or len(set(allowed))!=len(allowed) or any(c not in p for c in allowed):raise ValueError('invalid approved province configuration')
     selected=allowed if codes is None else list(codes)

@@ -139,3 +139,5 @@ Tesis olanağı seçicisi: Wi-Fi, genel internet (Wi-Fi dahil), tam/sınırlı s
 **Güncel iş — Ege adayları:** Kullanıcı Ege'nin sekiz ilinde aday toplamayı onayladı; `aegean` OSM France kaynak adı doğrulandı. Marmara'nın 11 ili üretimde kalıyor. `aegean-group-01.yml` yalnız açık tek seferlik tetikte, runner içinde geçici il konfigürasyonu ve aday artefaktı üretir. Yayın için ayrı onay gerekir.
 
 **Ege sonuç:** 1968 aday / 8 il, 0 sert engel, 90 mükerrer çift, 64 ilçe uyarısı. Aday ve 11 baz hash'leri doğrulandı, promote dry run başarılı. 90,6 MB PBF / ~1,44 GiB pik RSS. [Actions 51427422819](https://github.com/cisey/konaklama/actions/runs/51427422819), ayrıntı STATUS.md. Ayrı yayın onayı bekleniyor; mevcut 11 il ve diğer atlaslar değişmedi.
+
+**Güncel iş:** Kullanıcı kalan 70 il için toplu aday ve kaliteye bağlı pilot yayın onayı verdi. Ege yeniden indirilmez; beş bölge paralel aday çıkarım, ulusal birleşik rapor ve 81 il QA. `national-rollout.yml` sadece tek seferli açık commit koşusunda. Üretim ref şimdilik 11 il, main ve Türkiye Atlası değişmez.

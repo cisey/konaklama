@@ -168,3 +168,8 @@ Kullanıcı Ege'nin sekiz ilinde aday toplama onayı verdi: Afyonkarahisar (03),
 | Toplam | 1968 | 64 | 440 | 394 | 357 | 106 |
 
 90 olası mükerrer çift, 2 yoğun küme, 64 ilçe uyarısı, 0 sert engel, 0 kayıp/taşınan kimlik; tüm adaylarda koordinat var ancak fiziksel teyit yok. 19 öğretmenevi OSM adayı, MEB tam liste değil. Uşak'ta kaynak telefon/site alanı yok; veriler yalnız kaynak kapsamı, eksiksiz tesis sayımı değil. 12 kapsam dışı aday filtrelendi (bölgesel toplam, ayrıntı yok), 17 seçili poligon dışında. PBF 90.628.927 bayt; indirme 3,43 s; doğrudan tags-filter 3,10 s / 1.507.420 KiB pik RSS; Python 2,469 s / 42.044 KiB; disk 87+2,4 MiB. En büyük il 1132 aday (Muğla), önceki 2108 İstanbul ölçek testinin altında; yeni tam ölçek koşusu gereksiz, yayın CI yeni illeri sınar. Yayın onaylanırsa 19 il, 5320 ham/5319 görünür; şu an 11 il yayında.
+
+
+### Kullanıcı toplu kapsam onayı
+
+Kullanıcı kalan işleri tek tek onay istemeden tamamlamamızı istedi. Bu onay yalnız mevcut ODbL konaklama kapsamının 81 ile aday toplama ve kalite kapısından geçen yayın aktarımı içindir. Main, Türkiye Atlası ve diğer depolar değişmeyecek; askerî konaklama kapsam dışı, polisevi çalışması askıda. Ege artefaktı yeniden kullanılır, diğer beş bölgede bir PBF/region, 62 yeni il ve sekiz Ege adayı; ulusal birleşik denetim, eski 11 il hash kontrolü, tek staging ve ref doğrulaması. Başarısız kalite kapısı yayın engelidir.
