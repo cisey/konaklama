@@ -1,5 +1,5 @@
 """Pilot-only OSM extraction; writes candidate files to a separate directory."""
-import json, pathlib, urllib.request, urllib.parse, datetime, sys, unicodedata
+import json, pathlib, urllib.request, urllib.parse, urllib.error, datetime, sys, unicodedata
 from collections import Counter
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 PROVINCES=json.loads((ROOT/'data/provinces.json').read_text())
@@ -22,8 +22,15 @@ def main():
     summary={}
     for code,p in PROVINCES.items():
         q=f'[out:json][timeout:60];area["ISO3166-2"="TR-{code}"]["boundary"="administrative"]->.a;nwr["tourism"~"^({"|".join(TYPES)})$"]["name"](area.a);out center tags;'
-        req=urllib.request.Request('https://overpass-api.de/api/interpreter',data=urllib.parse.urlencode({'data':q}).encode(),headers={'User-Agent':'Konaklama-Atlas pilot (github.com/cisey/konaklama)'})
-        with urllib.request.urlopen(req,timeout=90) as r: raw=json.load(r)
+        endpoints=['https://overpass-api.de/api/interpreter','https://overpass.private.coffee/api/interpreter']
+        for endpoint in endpoints:
+            req=urllib.request.Request(endpoint+'?'+urllib.parse.urlencode({'data':q}),headers={'User-Agent':'Konaklama-Atlas pilot (github.com/cisey/konaklama)'})
+            try:
+                with urllib.request.urlopen(req,timeout=80) as r: raw=json.load(r)
+                break
+            except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as exc:
+                print(f'{code}: {endpoint}: {exc}',flush=True)
+        else: raise RuntimeError(f'{code}: both public OSM endpoints unavailable')
         if raw.get('remark'): raise RuntimeError(raw['remark'])
         records=list({x['id']:x for x in (convert(e,p) for e in raw['elements'])}.values())
         if not records: raise RuntimeError(f'{code}: empty extraction; review boundary query')
