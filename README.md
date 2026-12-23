@@ -6,6 +6,12 @@ Türkiye'deki konaklama tesislerini keşfetmek için ücretsiz, mobil uyumlu bir
 
 > **Geliştirme aşaması:** Kocaeli ve Sakarya pilotu. Deneme yayını `pilot-kocaeli-sakarya` dalından yapılır. Uygulama henüz `main` dalına birleştirilmedi ve 81 ile genişletilmedi.
 
+## 📚 Proje rehberi — buradan devam et
+
+**[PROJECT_GUIDE.md — Proje rehberi, kararlar ve sıradaki işler](https://github.com/cisey/konaklama/blob/pilot-kocaeli-sakarya/docs/PROJECT_GUIDE.md)**
+
+Yeni sohbette veya farklı bir yapay zekâ ile devam ederken ilk okunacak belge. [Geliştirme protokolü (AGENTS.md)](https://github.com/cisey/konaklama/blob/pilot-kocaeli-sakarya/AGENTS.md) · [81 il otomasyon sözleşmesi](https://github.com/cisey/konaklama/blob/pilot-kocaeli-sakarya/docs/AUTOMATION.md).
+
 ## Özellikler
 
 - İl, ilçe ve tesis türüne göre filtreleme; tesis adına göre arama
