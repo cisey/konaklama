@@ -37,3 +37,6 @@ Askerî tesisler kullanıcı kapsam kararıyla veri katmanı dışında; askerî
 
 ### OSM aday inceleme katmanı — v1
 `data/quality-index.json` ODbL-1.0, il ve OSM ID başına opsiyonel `type` (yurt yorumu), `flags` (closure_hint, subpoi_hint, nonlodging_hint, camp_point_hint), `duplicate_reasons` (audit nedenleri). Kaynak dosyalarının SHA-256 eşleşmesi CI'da zorunlu; yalnız var olan OSM kayıtlarına türetilir. Kesin sınıf/faaliyet/saha kanıtı değildir. Ham JSON ve kalıcı ID değişmez. Köprü teşhis dosyası bu katmanın hash'ini ve riskli aday hariç tutmalarını taşır; hiçbir rota yetkisi yoktur.
+
+### Yayın ve eski favori kimlikleri
+`data/favorite-retirements.json` yalnız onaylı eski OSM ID, il kodu, opsiyonel güncel aynı-il replacement_id içerir. Adres/koordinat/telefon içermez; kayıt kaldırılması fiziksel kapanma kanıtı değildir. `data/refresh-release.json` yerel/CI onay manifestidir, Pages sitesine paketlenmez. Dış admin değişkeni tam Git revizyonunu onaylar, mevcut kaynak SHA'ları ve kararlar yeniden doğrulanır.

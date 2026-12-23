@@ -22,7 +22,7 @@ def classify(r):
     if r['type'] in ('kamp','karavan') and CAMP.fullmatch(name):flags.append('camp_point_hint')
     return kind,flags
 
-def build(docs,report):
+def build(docs,report,source_root=ROOT):
     duplicates=defaultdict(set)
     for item in report['duplicate_candidates']:
         for i in item['ids']:duplicates[i].add(item['reason'])
@@ -39,7 +39,7 @@ def build(docs,report):
                 if dup:row['duplicate_reasons']=dup;counts['duplicate_ids']+=1
                 rows[r['id']]=row
         parts[c]=rows
-    return {'schema_version':1,'license':'ODbL-1.0','method':'osm-name-and-audit-v1','source_sha256':{c:hashlib.sha256((ROOT/'data/osm'/f'{c}.json').read_bytes()).hexdigest() for c in sorted(docs)},'counts':dict(counts),'provinces':parts}
+    return {'schema_version':1,'license':'ODbL-1.0','method':'osm-name-and-audit-v1','source_sha256':{c:hashlib.sha256((source_root/'data/osm'/f'{c}.json').read_bytes()).hexdigest() for c in sorted(docs)},'counts':dict(counts),'provinces':parts}
 
 def serialized(index):return json.dumps(index,ensure_ascii=False,sort_keys=True,separators=(',',':'))+'\n'
 def verify(docs,report):

@@ -88,3 +88,8 @@
 - [x] Ağsız bölgesel yenileme hazırlık provası ve birleşik ulusal hash/fark raporu (mevcut Ege snapshot).
 - [ ] Gerçek yenileme onay manifesti, alias/tombstone ve QA'ya bağlı Pages yayın kapısı; sabit kaynak kilidi korunur.
 - [ ] Hedefli UI CI ve gerçek cihaz kabulü; Türkiye Atlası entegrasyonu ayrı onaylı PR.
+
+- [x] Paket 2 ulusal CI ve arayüz: 51437457698.
+- [x] Paket 3: hash bağlı staged bölgesel yenileme, dış yönetici Git revizyon onayı, tombstone/alias ve QA sonrası Pages workflow kodu.
+- [ ] Repository Pages kaynak/ortam/variable ayarları ve canlı release.json doğrulaması.
+- [ ] İlk gerçek yeni kaynak snapshot'ı ayrı kullanıcı onayı; fiziksel mobil test ve Türkiye Atlası ayrı entegrasyon kararı.

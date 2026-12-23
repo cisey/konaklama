@@ -19,5 +19,12 @@ const rec=require('../data/osm/59.json').records.find(r=>r.type==='motel'&&quali
 await p.selectOption('#type','yurt');await p.fill('#search',rec.name);
 await p.getByRole('heading',{name:rec.name,exact:true}).waitFor();
 assert.ok(await p.locator('.card .tag').first().textContent().then(t=>t.includes('Öğrenci yurdu')));
+await p.route('**/data/favorite-retirements.json',r=>r.fulfill({json:{schema_version:1,records:{'osm:node:999999999999999':{province_code:'41',replacement_id:null}}}}));
+await p.evaluate(()=>localStorage.setItem('konaklama:favorites','["osm:node:999999999999999"]'));
+await p.reload();await p.locator('#count').getByText('97 OSM kaydı',{exact:true}).waitFor();
+await p.click('#favorites');
+await p.getByText('Kaynakta artık bulunmayan favoriler (1)',{exact:true}).waitFor();
+await p.getByRole('button',{name:'Favoriden kaldır'}).click();
+await p.waitForFunction(()=>JSON.parse(localStorage.getItem('konaklama:favorites')).length===0);
 console.log('Editorial UI passed');
 }finally{await b.close()}})().catch(e=>{console.error(e);process.exit(1)});

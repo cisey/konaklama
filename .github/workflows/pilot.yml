@@ -49,10 +49,17 @@ jobs:
           with open(os.environ['GITHUB_OUTPUT'],'a') as f:f.write('skip='+str(skip).lower()+'\n')
           PYUI
       - name: Protect approved national data snapshot
+        env:
+          KONAKLAMA_APPROVED_DATA_REVISION: ${{ vars.KONAKLAMA_APPROVED_DATA_REVISION }}
         run: |
           baseline=156991b9b65dd6a7bf81bc38990000ce216f8d11
           if ! git cat-file -e "$baseline^{commit}" 2>/dev/null; then
             git fetch --no-tags --depth=1 origin "$baseline"
+          fi
+          if [ -n "$KONAKLAMA_APPROVED_DATA_REVISION" ]; then
+            [[ "$KONAKLAMA_APPROVED_DATA_REVISION" =~ ^[0-9a-f]{40}$ ]]
+            if [ "$(git rev-parse --is-shallow-repository)" = true ]; then git fetch --unshallow origin; fi
+            git fetch --no-tags origin "$KONAKLAMA_APPROVED_DATA_REVISION"
           fi
           python3 scripts/published_baseline.py
       - run: python3 -m unittest discover -s tests -p 'test_*.py'
@@ -89,6 +96,35 @@ jobs:
           node tests/ui.cjs
           node tests/audit-ui.cjs
           node tests/editorial-ui.cjs
+      - name: Package only tested public files
+        if: github.event_name == 'push' && github.ref == 'refs/heads/pilot-kocaeli-sakarya' && vars.KONAKLAMA_PAGES_ACTIONS_ENABLED == 'true'
+        run: python3 scripts/package_pages.py "$GITHUB_SHA" /tmp/konaklama-pages
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name == 'push' && github.ref == 'refs/heads/pilot-kocaeli-sakarya' && vars.KONAKLAMA_PAGES_ACTIONS_ENABLED == 'true'
+        with:
+          path: /tmp/konaklama-pages
+  deploy-pages:
+    needs: qa
+    if: github.event_name == 'push' && github.ref == 'refs/heads/pilot-kocaeli-sakarya' && vars.KONAKLAMA_PAGES_ACTIONS_ENABLED == 'true'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    concurrency:
+      group: konaklama-pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: pilot-kocaeli-sakarya
+      - name: Refuse stale deployment
+        run: test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/deploy-pages@v4
+        id: deployment
   osm-candidates:
     if: github.event_name == 'workflow_dispatch' && inputs.mode == 'overpass'
     runs-on: ubuntu-24.04
