@@ -16,3 +16,4 @@
 - [x] Pilot için OSM yıldız etiketi aday yenilemesi ve sınırlı filtre: 9 kaynak kaydı; diğer bilgiler bilinmiyor. Resmî teyit ayrı bir tamamlanmamış iş.
 - [x] Pilot derslerini [otomasyon sözleşmesine](AUTOMATION.md) ve tekrar çalıştırılabilir kalite raporuna dönüştür; yeni iller öncesi kimlik değişimi/yayın denetimi.
 - [ ] İl tanımından UI seçici ve bölgesel PBF'den ilk çıkarım; yalnız pilot onayından sonra kontrollü il grubu.
+- [x] [Proje hafızası ve devir rehberi](PROJECT_GUIDE.md) oluşturuldu; README ve AGENTS.md üzerinden erişilir. Her iş paketinden sonra güncel tutulacak.

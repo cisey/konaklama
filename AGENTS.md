@@ -1,0 +1,12 @@
+# Konaklama Atlası — geliştirme protokolü
+
+İşe başlamadan önce [proje rehberini](docs/PROJECT_GUIDE.md), ilgili [durum](docs/STATUS.md) ve [yol haritasını](docs/ROADMAP.md) oku. Kaynak/veri işi için [kaynaklar](docs/SOURCES.md), [veri sözleşmesi](docs/DATA.md) ve [otomasyon](docs/AUTOMATION.md) geçerlidir. Bu dosya, yeni bir geliştiricinin veya AI ajanının sohbet geçmişine ihtiyaç duymadan doğru yerden başlamasını sağlar.
+
+- Kullanıcı açıkça pilot genişlemesini onaylamadan yalnız Kocaeli ve Sakarya ile çalış. `pilot-kocaeli-sakarya` üzerinde PR #1; `main` ile birleştirme ve Türkiye Atlası'na dokunma. Gezi, Yemek, Akaryakıt/Şarj ve Local Radar yalnız okunabilir referanslardır.
+- Statik HTML/CSS/JS, GitHub Pages, ücretsiz kaynaklar; ücretli API/deneme, sunucu veya gereksiz bağımlılık ekleme. Her ilde yeni uygulama oluşturma.
+- ODbL kaynak katmanını ayrı tut. Kamu verisinin sitede görünmesi yeniden yayın izni değildir. Google'dan puan/yorum/tesis bilgisi toplama; arama bağlantısı serbest. Kaynak, tarih ve izin belirsizliğini saklama.
+- Bilinmeyeni bilinmiyor bırak; adres/konum, açık olma, yıldız, belge ve sivil erişim farklı kanıt gerektirir. Kimlikleri koru; muhtemel tekrarları otomatik silme/birleştirme.
+- Önce mevcut işi ve son başarılı Actions sonucunu kontrol et. Veri indirmeden yerel kalite raporunu çalıştır. Her ili ayrı ayrı AI ile işlemek yerine ortak kod ve istisna raporu kullan; aynı testi gerekmedikçe tekrar etme.
+- Veri güncellemesi ayrı aday dizininde, kaynak lisansı ve anlık görüntü kontrolü, şema ve baz karşılaştırmasıyla yapılır. İstisnaları incelemeden üretim JSON'una aktarma.
+- Her anlamlı iş paketi sonunda STATUS.md'ye gerçek değişiklik, kanıt/commit veya Actions bağlantısı, kalan riskleri ekle. ROADMAP.md'de yalnız doğrulanan işi tamamlandı işaretle. PROJECT_GUIDE.md'deki geçerli kısa devir özetini gerektiğinde güncelle. Kullanıcının hatırlatmasını bekleme.
+- Sonuç bildirirken yapılan işi, eksikleri ve varsa yeni kararı açıkça belirt; test geçmediyse veya henüz çalışmadıysa bunu geçilmiş gibi sunma.

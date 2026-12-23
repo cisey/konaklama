@@ -1,0 +1,92 @@
+# Konaklama Atlası — proje rehberi ve devam noktası
+
+Bu belge, sohbet geçmişini tekrar okumadan projenin güncel durumunu anlamak, doğru dosyayı bulmak ve en az işlemle devam etmek için hazırlanmıştır. **Tek giriş noktasıdır**; ayrıntılı kanıtlar ilgili uzmanlık belgelerinde tutulur. Geliştikçe bu rehberin devam noktası güncellenir.
+
+## 1. Amaç ve değişmez kararlar
+
+Türkiye'nin 81 ilinde ücretsiz, mobil öncelikli, güvenilir bir konaklama rehberi; rezervasyon platformu değil. Otel/motel/apart/butik, pansiyon/hostel/yurt, öğretmenevi/polisevi/misafirhane/sosyal tesis, bungalov/dağ evi, kamp/karavan vb. ayrı kategoriler. Gelecekte Türkiye Atlası Keşfet ve Yolculuk ile uyum; pilot onaylanmadan entegrasyon yok.
+
+- **Çalışma kapsamı:** Kocaeli (41) ve Sakarya (54). Dal: [pilot-kocaeli-sakarya](https://github.com/cisey/konaklama/tree/pilot-kocaeli-sakarya), [PR #1](https://github.com/cisey/konaklama/pull/1). Kullanıcı onayı olmadan diğer iller çekilmez, main ile birleştirilmez, diğer atlaslar değiştirilmez.
+- **Önizleme:** [index.html](https://cisey.github.io/konaklama/index.html), [resmî kaynaklar](https://cisey.github.io/konaklama/resmi-konaklama.html). Pages pilot dalını yayınlar; onaylı ana sürüm anlamına gelmez.
+- **Mimari:** statik HTML/CSS/JS ve yerel Leaflet; il bazlı JSON, tek il yükleme, 20 kart ve daha fazla göster, harita tüm eşleşmeleri içerir, kalıcı kaynak kimlikli favoriler.
+- **Lisans:** OSM/ODbL ayrı katman; izin belirsiz kamu verisi sadece kaynak bağlantısı, Google sadece arama URL'si. Tesis yıldızı kullanıcı puanı değildir. Veri için ücretli API/servis kullanılmaz.
+
+## 2. Bugünkü pilot durumu (23.12.2026)
+
+| Ölçü | Kocaeli | Sakarya | Toplam |
+|---|---:|---:|---:|
+| OSM aday kaydı | 100 | 70 | 170 |
+| İlçe eşleşmesi | 94 | 70 | 164 |
+| İlçe inceleme adayı | 6 | 0 | 6 |
+| OSM adres alanı | 31 | 28 | 59 |
+| OSM telefon | 31 | 22 | 53 |
+| OSM web sitesi | 32 | 28 | 60 |
+| OSM yıldız etiketi | 7 | 2 | 9 |
+| Aynı isim/ilçe aday çifti | 3 | 2 | 5 |
+
+Kaynak işletme durumu, sivil kabul ve resmî belge bağımsız olarak doğrulanmadı. 5 çift (10 kayıt) potansiyel tekrar; otomatik birleştirilmedi. Harita koordinatları ve iletişim alanları kaynak bilgisi, fiziksel doğrulama değil. Bu tablo anlık ölçümdür, kalıcı gerçek kaynağı il JSON'ları ve otomatik rapordur.
+
+Son veri yenilemesi [PBF #15](https://github.com/cisey/konaklama/actions/runs/51303225063); son doğrulanmış otomasyon PR denetimi [#20](https://github.com/cisey/konaklama/actions/runs/51304729457) başarılı. Önceki commit [60d412e](https://github.com/cisey/konaklama/commit/60d412e396fd532159cddfb8018fa122a225ae19). Yeni işte en güncel CI'ı ayrıca kontrol et.
+
+## 3. Dosya rehberi
+
+| Dosya | Ne zaman okunur? |
+|---|---|
+| [STATUS.md](STATUS.md) | Yapılan işler, kanıtlar, ölçümler, telefon geri bildirimi ve geçmiş |
+| [ROADMAP.md](ROADMAP.md) | Tamamlanan ve kalan işler, genişleme onayı |
+| [AUTOMATION.md](AUTOMATION.md) | İl işleme, kalite kapısı, PBF, istisna raporları ve kota stratejisi |
+| [SOURCES.md](SOURCES.md) | Lisanslar, resmî sorgular, kaynağın yeniden kullanım kararı |
+| [DATA.md](DATA.md) | JSON alanları, kimlik, bilinmeyen değer, OSM atfı ve ilçe eşleştirme |
+| [AGENTS.md](../AGENTS.md) | Her geliştirici/AI ajanının uyması gereken çalışma protokolü |
+| [scripts/audit.py](../scripts/audit.py) | Ağsız kalite raporu, olası tekrarlar ve eski/yeni veri farkı |
+| [scripts/adapters/osm.py](../scripts/adapters/osm.py) | OSM izinli alanlar, Türkçe normalleştirme ve kategori kuralları |
+| [scripts/boundaries.py](../scripts/boundaries.py) | Sabit sürümlü Topografya OSM ilçe poligonları |
+| [scripts/import_osm.py](../scripts/import_osm.py) / [enrich_pbf.py](../scripts/enrich_pbf.py) | Pilot aday çekimi / bilinen kimliklerin PBF zenginleştirmesi |
+| [pilot.yml](../.github/workflows/pilot.yml) | Actions QA ve aday veri işleri |
+| [data/provinces.json](../data/provinces.json) | İl/ilçe konfigürasyonu (şu an iki il) |
+| [index.html](../index.html), [app.js](../app.js), [style.css](../style.css) | Ana arayüz; her il için ortak |
+| [resmi-konaklama.html](../resmi-konaklama.html), [data/official-links.json](../data/official-links.json) | Kaynak bağlantı dizini; tesis bazlı resmî veri henüz yok |
+
+## 4. En az eforla güvenli devam
+
+Önce ağsız rapor ve mevcut Actions sonuçları, sonra yalnız gerekli veri/arayüz değişikliği:
+
+```sh
+python scripts/audit.py --output candidates/quality-report.json
+python -m unittest discover -s tests -p 'test_*.py'
+python scripts/validate.py
+node --check app.js
+```
+
+Aday veri bulunduğunda (üretim JSON'una kopyalamadan önce):
+
+```sh
+python scripts/audit.py --input candidates --baseline data/osm --output candidates/quality-report.json
+```
+
+Çıkış 2: boş il, silinen kimlik ya da temel kimlik alanı değişikliği; dur ve incele. Şema hataları ve yinelenen kimlik de engeldir. Sınır ve mükerrer adayları rapora düşer; sıfır engel bulunması veri fiziksel olarak doğrulandı demek değildir. Aday artefaktı Actions sayfasından incelenir, ham PBF/XML public repoya yüklenmez. PBF/Overpass tekrar çekimini sırf kontrol için çalıştırma.
+
+Arayüz önizlemesi: `python -m http.server 8000`; otomatik Chromium testi Actions üzerinde. Yalnız dokümantasyon değiştiyse veri indirme ve gereksiz yerel tarayıcı testi yapılmaz. PR'ın mevcut otomatik QA sonucu bir defa kontrol edilir.
+
+## 5. Sıralı kalan işler
+
+| Öncelik | İş | Bitti sayılması için |
+|---|---|---|
+| 1 | Pilot kalite istisnaları | 6 sınır, 5 mükerrer çift için karar ve gerekçe; çözülemeyenler açıkça belirsiz; favori kimliği korunur. |
+| 1 | Kocaeli polisevi kaynak çelişkisi | SOURCES.md'de resmî sayfanın konaklama olmadığını bildirdiği yazılı; OSM aday kartı ile çelişki ayrı olarak incelenmeli. Yeni teyit olmadan konaklama kabulü çıkarımı yapılmaz. |
+| 2 | Dinamik il konfigürasyonu | UI il seçici konfigürasyondan; demo ve veri olmayan il davranışı açık; açılışta sadece seçili il. Yeni il çekmeden pilotla test. |
+| 2 | Bölgesel PBF ilk çıkarım | Mevcut script yalnız mevcut ID'leri zenginleştiriyor. Yeni tesis keşfi için lisanslı bölgesel PBF adaptörü, snapshot/checksum ve performans ölçümü pilotta hazırlanacak. |
+| 2 | Kalite kapısı ve kimlik sürekliliği | İlk çekim ve sonraki çekim arasında kayıp/taşınmış kaynak ID'leri; alias ve kontrollü karar yöntemi. |
+| 3 | Resmî kaynak kataloğu | KTB/MEB/EGM/kurumsal kaynakların izin durumuna göre yalnız bağlantı veya izinli ayrı tesis katmanı. Yıldız ve misafir kabul teyidi ayrıca. Kültür Portalı mantığı unutulmaz. |
+| Onay sonrası | İlk bölge ve kalan iller | Pilot kullanıcı onayı, bölgesel aday üretimi, tek kalite özeti, sorunlu istisnalar ve onaylı yayın. 81 il için yeni kod/sohbet yok. |
+| Ayrı onay | Türkiye Atlası entegrasyonu | Veri sözleşmesi ve ayrı PR; diğer projelere zarar vermeden. |
+
+## 6. Her çalışma sonunda nasıl kayıt tutulur?
+
+- STATUS.md: tarihle bir iş paketi, ne değişti, hangi kanıt/test var, kalan risk.
+- ROADMAP.md: yalnız tamamlanmış ve doğrulanmış adımı işaretle; eksik işi koru.
+- PROJECT_GUIDE.md: değişmişse güncel devam noktası/ölçüm/öncelik; ayrıntıların asıl belgesiyle çelişmesin.
+- SOURCES.md veya DATA.md: yeni kaynak/lisans veya veri alanı kararı geldiğinde güncelle.
+- Commit/PR: aynı iş paketinde ilgili dokümantasyonu da gönder. Başarısız denemeyi de gerekçesiyle kayda geçir; tekrar aynı hatayı yaşama.
+
+**Kota ilkesi:** tekrarlanan mekanik işleri scriptlere devret; sadece yeni karar, risk ve istisnaları görüş. Kullanıcıdan her küçük adım için tekrar devam komutu istemek yerine onaylı kapsamda mantıklı iş paketleriyle ilerle.

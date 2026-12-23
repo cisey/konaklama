@@ -34,3 +34,7 @@
 - Ağsız kalite raporu (`scripts/audit.py`): 170 kayıt, 6 ilçe inceleme adayı, 5 aynı ad/ilçe çifti (10 kayıt); önceki dört grup ifadesi yerine güncel ölçüm beş gruptur. Silinen kimlik, boş il veya temel kimlik alanı değişimi aday yayını için inceleme gerektirir. Hiçbir kayıt birleştirilmedi/silinmedi.
 - GitHub Actions kalite raporu artefaktı ve aday/baz karşılaştırması eklendi; veri şeması denetimi Türkiye geneli kaba koordinat sınırını ve ilçe poligonunu ayrı denetler. Overpass kaynak zaman damgası yoksa aday alımı durur.
 - [Otomasyon sözleşmesi](AUTOMATION.md): bölgesel PBF ilk çıkarım, il seçici/genel konfigürasyon ve onaylı bölgesel yayılım planı. Yeni il çekilmedi, ana dala/Türkiye Atlası'na dokunulmadı.
+
+## Proje hafızası ve devir — 23.12.2026
+- [Proje rehberi](PROJECT_GUIDE.md) ve [geliştirme protokolü](../AGENTS.md) eklendi; README başından bağlantılı. Kararlar, öncelikli kalan işler, komutlar, kapsam/onay, kaynak ilkeleri ve her iş paketinde güncelleme kuralı kalıcıdır.
+- Önceki otomasyon PR QA [#20](https://github.com/cisey/konaklama/actions/runs/51304729457) başarılı. Bu iş yalnız dokümantasyon; tesis verisi ve arayüz değişmedi.
