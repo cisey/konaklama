@@ -8,7 +8,7 @@ permissions:
   contents: read
 jobs:
   qa:
-    if: github.event_name != 'push'
+    if: github.event_name != 'push' || contains(github.event.head_commit.message, 'PBF discovery')
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v5
@@ -45,7 +45,7 @@ jobs:
           name: osm-pilot-candidates
           path: candidates/
   pbf-contacts:
-    if: github.event_name == 'push' && contains(github.event.head_commit.message, 'PBF contacts')
+    if: github.event_name == 'push' && (contains(github.event.head_commit.message, 'PBF contacts') || contains(github.event.head_commit.message, 'PBF discovery'))
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
@@ -63,13 +63,30 @@ jobs:
           curl -fsSL --max-time 45 "$base/marmara.state.txt" -o state-after.txt
           cmp state.txt state-after.txt
       - name: Filter only existing pilot identities and allowlisted tags
+        if: contains(github.event.head_commit.message, 'PBF contacts')
         run: |
           python3 scripts/enrich_pbf.py ids /tmp/atlas-osm/ids.txt
           osmium getid /tmp/atlas-osm/marmara.osm.pbf -i /tmp/atlas-osm/ids.txt -o /tmp/atlas-osm/selected.osm
           python3 scripts/enrich_pbf.py enrich /tmp/atlas-osm/selected.osm /tmp/atlas-osm/state.txt candidates
           python3 scripts/audit.py --input candidates --baseline data/osm --output candidates/quality-report.json
+      - name: Discover candidates only within pilot geometry
+        if: contains(github.event.head_commit.message, 'PBF discovery')
+        run: |
+          osmium extract -b "$(python3 scripts/discover_pbf.py bbox)" -s smart /tmp/atlas-osm/marmara.osm.pbf -o /tmp/atlas-osm/pilot.osm.pbf
+          osmium tags-filter /tmp/atlas-osm/pilot.osm.pbf "$(python3 scripts/discover_pbf.py filter)" -o /tmp/atlas-osm/pilot-filtered.osm
+          checksum=$(awk 'NR==1{print $1}' /tmp/atlas-osm/checksum.txt)
+          time python3 scripts/discover_pbf.py extract /tmp/atlas-osm/pilot-filtered.osm /tmp/atlas-osm/state.txt "$checksum" candidates
+          set +e
+          python3 scripts/audit.py --input candidates --baseline data/osm --output candidates/quality-report.json
+          code=$?
+          set -e
+          if [ "$code" = 2 ]; then
+            echo '::warning::Candidate identity changes require review; no publication'
+          elif [ "$code" != 0 ]; then
+            exit "$code"
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osm-pbf-contact-candidates
+          name: ${{ contains(github.event.head_commit.message, 'PBF discovery') && 'osm-pbf-discovery-candidates' || 'osm-pbf-contact-candidates' }}
           path: candidates/

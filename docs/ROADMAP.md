@@ -20,3 +20,6 @@
 - [x] Pilot kalite istisnalarının ilk incelemesi ve [karar kaydı](REVIEW_DECISIONS.md); kesin konum/alias kanıtı açık.
 - [x] Kocaeli polisevinin resmî kaynak çelişkisini ayrı editoryal kararla çöz; ham veri ve favoriyi koru.
 - [x] Dinamik il seçici ve veri/demosu olmayan il davranışı (test verisi; yeni il çekilmedi).
+- [x] Bölgesel PBF'de ilk aday çıkarım kodu, pilot kapsam filtresi, kaynak checksum ve geometri güvenliği; sentetik testler başarılı.
+- [ ] Gerçek Marmara pilot aday çekiminin sayısı, süre ve baz farklarını değerlendir; adayları onaysız yayına alma.
+- [ ] Polisevleri için ayrıca kaynak/erişim araştırması (kullanıcı talebiyle sonraya bırakıldı).

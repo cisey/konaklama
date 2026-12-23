@@ -1,0 +1,122 @@
+"""Pilot-only candidate extraction from an ODbL regional PBF, prefiltered to OSM XML.
+
+No network or implicit publication. The Actions job verifies/downloads the PBF
+and uses osmium tags-filter to retain referenced geometry. Only candidate
+records in approved province polygons are written, never raw XML or other provinces.
+"""
+import argparse, datetime, json, math, pathlib, xml.etree.ElementTree as ET
+from collections import Counter
+from adapters.osm import TYPES, annotate_duplicates, clean, convert
+from boundaries import DistrictIndex, inside, source
+from validate import ROOT, P
+
+PILOT=('41','54')
+SOURCE='https://download.openstreetmap.fr/extracts/europe/turkey/marmara.osm.pbf'
+
+def pilot_indexes():
+    return {c:DistrictIndex(c,P[c]['districts']) for c in PILOT}
+
+def bbox(indexes):
+    pts=[pt for index in indexes.values() for _,polygons in index.entries for poly in polygons for ring in poly for pt in ring]
+    # small prior extraction buffer for boundaries and approximate geometry
+    return (min(x for x,y in pts)-.02,min(y for x,y in pts)-.02,max(x for x,y in pts)+.02,max(y for x,y in pts)+.02)
+
+def merge_bounds(parts):
+    if not parts or any(p is None for p in parts):return None
+    return (min(p[0] for p in parts),min(p[1] for p in parts),max(p[2] for p in parts),max(p[3] for p in parts))
+
+def point_bounds(lat,lon):
+    if not all(math.isfinite(v) for v in (lat,lon)) or not (-90<=lat<=90 and -180<=lon<=180):return None
+    return (lat,lon,lat,lon)
+
+def read_geometry(path):
+    """Return only tagged candidates with complete bbox or explicit unknown geometry.
+    Referenced nodes/ways/relations are held transiently; unrelated tags are never emitted.
+    """
+    nodes={};ways={};relations={};candidates={}
+    for _,e in ET.iterparse(path,events=('end',)):
+        kind=e.tag
+        if kind not in ('node','way','relation'):continue
+        i=int(e.attrib['id']);key=(kind,i)
+        if kind=='node':
+            try:nodes[i]=point_bounds(float(e.attrib['lat']),float(e.attrib['lon']))
+            except (KeyError,ValueError):nodes[i]=None
+        elif kind=='way':ways[i]=[int(n.attrib['ref']) for n in e.findall('nd')]
+        else:relations[i]=[(m.attrib['type'],int(m.attrib['ref'])) for m in e.findall('member')]
+        tags={t.attrib['k']:t.attrib['v'] for t in e.findall('tag')}
+        if tags.get('tourism') in TYPES and clean(tags.get('name')):
+            if key in candidates:raise ValueError(f'duplicate source object {key}')
+            candidates[key]=tags
+        e.clear()
+    cache={}
+    def bounds(key,visiting):
+        if key in cache:return cache[key]
+        if key in visiting or len(visiting)>=32:return None
+        kind,i=key
+        if kind=='node':value=nodes.get(i)
+        elif kind=='way':value=merge_bounds([nodes.get(ref) for ref in ways.get(i,[])])
+        elif kind=='relation':value=merge_bounds([bounds(ref,visiting|{key}) for ref in relations.get(i,[])])
+        else:value=None
+        cache[key]=value
+        return value
+    for key,tags in candidates.items():
+        box=bounds(key,set())
+        pos=None if box is None else (round((box[0]+box[2])/2,7),round((box[1]+box[3])/2,7))
+        yield key,tags,pos
+
+def assign_province(pos,indexes,old_code=None):
+    if pos is None:return None,'missing_geometry'
+    lat,lon=pos;point=(lon,lat)
+    hits=[code for code,index in indexes.items() if any(inside(point,polygons) for _,polygons in index.entries)]
+    if len(hits)==1:return hits[0],'polygon'
+    if len(hits)>1:return None,'overlapping_provinces'
+    # An existing identity near its original province border can be retained as
+    # a flagged source candidate; new identities outside polygons are not guessed.
+    if old_code in indexes and indexes[old_code].match(lat,lon)[1]=='boundary_review':
+        return old_code,'existing_boundary_review'
+    # Do not copy names/details for regional records outside the selected pilots.
+    return None,'outside_pilots'
+
+def snapshot(state):
+    value=next((l.split('=',1)[1].replace('\\:',':') for l in state.read_text().splitlines() if l.startswith('timestamp=')),None)
+    if not value or datetime.datetime.fromisoformat(value.replace('Z','+00:00')).tzinfo is None:raise ValueError('missing/invalid source timestamp')
+    return value
+
+def discover(xml,state,checksum,output):
+    output=output.resolve()
+    # Avoid any accidental production output, including path traversal/symlink.
+    if output==ROOT.resolve() or ROOT/'data'==output or ROOT/'data' in output.parents:raise ValueError('candidate output must be outside production data')
+    if not __import__('re').fullmatch(r'[0-9a-fA-F]{32}',checksum):raise ValueError('invalid PBF checksum')
+    indexes=pilot_indexes(); stamp=snapshot(state)
+    baseline={r['id']:c for c in PILOT for r in json.loads((ROOT/'data/osm'/f'{c}.json').read_text())['records']}
+    rows={c:[] for c in PILOT};counts=Counter();unassigned_known=[]
+    for (kind,i),tags,pos in read_geometry(xml):
+        ident=f'osm:{kind}:{i}'
+        code,reason=assign_province(pos,indexes,baseline.get(ident))
+        counts[reason]+=1
+        if code is None:
+            if ident in baseline:unassigned_known.append({'id':ident,'previous_province':baseline[ident],'reason':reason})
+            continue
+        lat,lon=pos
+        r=convert({'type':kind,'id':i,'tags':tags,'lat':lat,'lon':lon},P[code],indexes[code])
+        rows[code].append(r)
+    output.mkdir(parents=True,exist_ok=True)
+    for c,records in rows.items():
+        records.sort(key=lambda r:r['id']);annotate_duplicates(records)
+        meta={'provider':'osm-france-extract','url':SOURCE,'license':'ODbL-1.0','snapshot':stamp}
+        doc={'schema_version':1,'province_code':c,'province':P[c]['name'],'dataset':'osm','district_source':source(c),'retrieved_at':stamp,'contact_source':meta,'extraction_source':{**meta,'pbf_md5':checksum.lower(),'geometry':'node_or_complete_bbox_center'},'records':records}
+        (output/f'{c}.json').write_text(json.dumps(doc,ensure_ascii=False,indent=2)+'\n')
+    report={'snapshot':stamp,'pbf_md5':checksum.lower(),'province_codes':list(PILOT),'counts':dict(counts),'candidate_counts':{c:len(v) for c,v in rows.items()},'unassigned_existing':unassigned_known}
+    (output/'extraction-summary.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+    print(json.dumps(report,ensure_ascii=False))
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    sub=parser.add_subparsers(dest='command',required=True)
+    sub.add_parser('bbox');sub.add_parser('filter')
+    p=sub.add_parser('extract');p.add_argument('xml',type=pathlib.Path);p.add_argument('state',type=pathlib.Path);p.add_argument('checksum');p.add_argument('output',type=pathlib.Path)
+    a=parser.parse_args()
+    if a.command=='bbox':print(','.join(f'{n:.6f}' for n in bbox(pilot_indexes())))
+    elif a.command=='filter':print('nwr/tourism='+','.join(TYPES))
+    else:discover(a.xml,a.state,a.checksum,a.output)
+if __name__=='__main__':main()

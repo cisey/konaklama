@@ -44,3 +44,7 @@
 - Kocaeli İl Emniyeti açıklaması tekrar incelendi; polisevi kaydı ayrı editoryal kaynak bağlantısı ile konaklama dışı, normal Kocaeli 99 (ham 100). 170 ham kaynak kimliği korunuyor.
 - Ana sayfa ve resmî dizin il seçicileri data/provinces.json üzerinden dinamik; osm_available, demo_available ve review_available ile yalnız seçili il ve mevcut dosyalar istenir. Yeni il çekilmedi.
 - Yerelde 10 Python testi, şema, ağsız rapor ve JS sözdizimi başarılı. Yeni arayüz için PR Chromium testi ayrıca çalışır.
+
+## Bölgesel PBF ilk keşif — pilot hazırlığı
+- `scripts/discover_pbf.py` ve Actions PBF discovery adımı eklendi. Önceki PBF yöntemi sadece bilinen kimlikleri güncelliyordu; yeni yöntem konaklama adaylarını doğrudan kaynak geometrisinden çıkarır. Poligon kapsamı 41/54 ve aday diziniyle sınırlı, eksik referans/örtüşme/dış sınırda yeni tesis atanmaz. Gerçek çekim kalite raporu yayın kararı değildir.
+- 14 yerel test başarılı (4 yeni sentetik geometri/çıktı kapsamı testi); mevcut 170 ham kayıt ağsız raporla doğrulandı. Gerçek PBF Actions ölçümü bu commit sonrasında yapılır. Yeni il ve polisevi özel araştırması yapılmadı.

@@ -29,3 +29,16 @@
 - [ ] Kullanıcı pilotu ve ilk bölge grubunu onaylamış. Ardından gruplar halinde aday üretimi; tek inceleme özeti ile onay. Ana Türkiye Atlası entegrasyonu ayrı iş.
 
 Kota stratejisi: her il için yeni sohbet veya yeni UI yok; aynı script/Actions çalışması, değişiklik+istisna raporu. Yeniden indirme yerine aynı doğrulanmış PBF anlık görüntüsü ve artımlı güncelleme. İnsan incelemesini yalnız riskli istisnalara odakla. Tam veri ve gerçek dünya doğruluğu hiçbir açık kaynaktan otomatik garanti edilemez.
+
+## PBF'den ilk tesis keşfi (pilot)
+
+`scripts/discover_pbf.py`: bölgesel PBF'de mevcut kimlik listesine bağımlı olmadan izinli tourism etiketli, adlandırılmış tesisleri keşfeder. Actions yalnız Marmara kaynağını bir kez indirir, MD5 ve iki replication state dosyasını karşılaştırır. Pilot poligonlarının kutusu ve küçük tamponla osmium extract (smart), ardından osmium tags-filter (referanslar korunarak) yapılır. [Osmium extract](https://docs.osmcode.org/osmium/latest/osmium-extract.html) ve [tags-filter](https://docs.osmcode.org/osmium/latest/osmium-tags-filter.html) yöntemleri. Ham PBF ve XML yayınlanmaz.
+
+İzin kapsamı yalnız 41/54: ortak kutu dışındaki bölgeler ve pilot poligonları dışına düşen tesisler çıktı olmaz. Nokta gerçek kaynak noktası; way/relation için tam referanslı sınırlayıcı kutu merkezi (giriş değildir). Eksik referans veya döngü varsa geometri uydurulmaz. Tek il poligonu içinde aday üretilir; örtüşen veya dışarıdaki yeni nokta atanmaz. Mevcut pilot kimliği 30 m sınır adayı ise önceki il korunur, ilçe belirsiz kalır. Çıktının adı kaynak adı, orijinal osm_tourism, iletişim ve yıldız izinli etiketlerden; kişisel etiket ve puanlar aktarılmaz.
+
+Çalıştırma (mevcut workflow'da yalnız kasıtlı `PBF discovery` commit tetikleyicisi):
+- `python scripts/discover_pbf.py bbox`, `python scripts/discover_pbf.py filter`
+- doğrulanmış PBF, uygun osmium extract ve tags-filter sonrası: `python scripts/discover_pbf.py extract FILTERED.osm STATE.txt MD5 candidates`
+- `python scripts/audit.py --input candidates --baseline data/osm --output candidates/quality-report.json`
+
+Artefakt `osm-pbf-discovery-candidates`: il JSON'ları, `extraction-summary.json` (kaynak tarih/MD5, atama/eksik geometri sayıları, mevcut ama atanamayan pilot kimlikleri) ve kalite raporu. Çıkış 2 yayın engeli/inceleme gerektirir; Actions bu durumu uyarı olarak kaydeder, hiçbir veri otomatik yayınlanmaz. Gerçek aday çekiminde Overpass bazına göre yeni/silinen kimlik ve koordinat farkları beklenebilir, gözden geçirilir. 81 il genişlemesi ve bölgesel tanım ayrıca onaya bağlıdır.

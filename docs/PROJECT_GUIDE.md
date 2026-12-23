@@ -75,9 +75,9 @@ Arayüz önizlemesi: `python -m http.server 8000`; otomatik Chromium testi Actio
 | 1 | Pilot kalite istisnaları — ilk inceleme yapıldı | [REVIEW_DECISIONS.md](REVIEW_DECISIONS.md): 6 sınır ve 5 çift korunur; kesin teyit ve alias kararı hâlâ açık. |
 | 1 | Kocaeli polisevi — çözüldü | Resmî açıklama yeniden incelendi; normal listeden/haritadan ayrıldı, favori ve ham kimlik korundu. |
 | 2 | Dinamik il konfigürasyonu — hazır | İl seçiciler JSON konfigürasyonundan; veri/demolar yoksa istem yapılmaz; yeni il eklenmedi. |
-| 2 | Bölgesel PBF ilk çıkarım | Mevcut script yalnız mevcut ID'leri zenginleştiriyor. Yeni tesis keşfi için lisanslı bölgesel PBF adaptörü, snapshot/checksum ve performans ölçümü pilotta hazırlanacak. |
+| 2 | Bölgesel PBF ilk çıkarım | İlk keşif scripti hazır, sentetik testler geçti. Gerçek pilot aday çekimi ile sayı, süre, kimlik farkları ve kalite kontrolü yapılacak; otomatik yayın yok. |
 | 2 | Kalite kapısı ve kimlik sürekliliği | İlk çekim ve sonraki çekim arasında kayıp/taşınmış kaynak ID'leri; alias ve kontrollü karar yöntemi. |
-| 3 | Resmî kaynak kataloğu | KTB/MEB/EGM/kurumsal kaynakların izin durumuna göre yalnız bağlantı veya izinli ayrı tesis katmanı. Yıldız ve misafir kabul teyidi ayrıca. Kültür Portalı mantığı unutulmaz. |
+| 3 | Resmî kaynak kataloğu | KTB/MEB/EGM/kurumsal kaynakların izin durumuna göre yalnız bağlantı veya izinli ayrı tesis katmanı. Yıldız ve misafir kabul teyidi ayrıca. Kültür Portalı mantığı unutulmaz. Polisevlerinin ayrı araştırması kullanıcı talebiyle sonraya bırakıldı. |
 | Onay sonrası | İlk bölge ve kalan iller | Pilot kullanıcı onayı, bölgesel aday üretimi, tek kalite özeti, sorunlu istisnalar ve onaylı yayın. 81 il için yeni kod/sohbet yok. |
 | Ayrı onay | Türkiye Atlası entegrasyonu | Veri sözleşmesi ve ayrı PR; diğer projelere zarar vermeden. |
 
