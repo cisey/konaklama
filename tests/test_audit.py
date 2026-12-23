@@ -85,7 +85,7 @@ class QualityReport(unittest.TestCase):
         report=audit_documents(self.docs,self.docs);report['candidate_sha256']={'41':'abc'}
         page=review_markdown(report)
         self.assertIn('otomatik yayın izni değildir',page.lower())
-        self.assertIn('`abc`',page);self.assertIn('| 41 | 100 |',page)
+        self.assertIn('`abc`',page);self.assertIn(f"| 41 | {len(self.docs['41']['records'])} |",page)
     def test_invalid_provenance_and_unverified_claims_rejected(self):
         mutations=[
             lambda d:d['contact_source'].update(license='unknown'),

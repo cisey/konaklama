@@ -3,7 +3,7 @@ import json, pathlib, urllib.request, urllib.parse, urllib.error, datetime, sys,
 from collections import Counter
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 PROVINCES=json.loads((ROOT/'data/provinces.json').read_text())
-from adapters.osm import TYPES, convert, annotate_duplicates, norm
+from adapters.osm import TYPES, convert, annotate_duplicates, norm, military_excluded
 from boundaries import DistrictIndex, source
 from candidate_paths import candidate_directory, outside_data
 def main():
@@ -23,7 +23,7 @@ def main():
         else: raise RuntimeError(f'{code}: both public OSM endpoints unavailable')
         if raw.get('remark'): raise RuntimeError(raw['remark'])
         index=DistrictIndex(code,p['districts'])
-        records=list({x['id']:x for x in (convert(e,p,index) for e in raw['elements'])}.values())
+        records=list({x['id']:x for x in (convert(e,p,index) for e in raw['elements'] if not military_excluded(e.get('tags',{})))}.values())
         if not records: raise RuntimeError(f'{code}: empty extraction; review boundary query')
         records.sort(key=lambda x:x['id'])
         annotate_duplicates(records)

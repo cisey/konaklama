@@ -12,3 +12,4 @@
 - Sonuç bildirirken yapılan işi, eksikleri ve varsa yeni kararı açıkça belirt; test geçmediyse veya henüz çalışmadıysa bunu geçilmiş gibi sunma.
 
 - Polisevleri özel kaynak araştırması, doğrulaması ve veri güncellemesi kullanıcı yeniden açıkça istemedikçe yapılmaz; mevcut editoryal hariç tutma/favori kimliği korunur.
+- Askerî misafirhane/orduevi ve açıkça askerî hizmet bağlantısı bulunan konaklama kayıtları rehber kapsamı dışındadır. Yeni araştırma yapma; açık OSM ad/işletmeci/etiket işaretleri varsa aday üretmeden dışla, üretim JSON'una veya köprüye aktarma. Belirsiz kayıtları sivil kabulü kesinmiş gibi sunma. Bu kapsam kararı mevcut OSM kaydının doğruluğu veya hukuki statüsü hakkında iddia değildir.

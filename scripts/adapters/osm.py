@@ -5,6 +5,14 @@ import math
 TYPES={'hotel':'otel','motel':'motel','guest_house':'pansiyon','hostel':'hostel','apartment':'apart','chalet':'dag_evi','camp_site':'kamp','caravan_site':'karavan','resort':'tatil_koyu'}
 def norm(s):
     return ''.join(c for c in unicodedata.normalize('NFD',s.lower().replace('ı','i')) if not unicodedata.combining(c))
+# Scope exclusion, not a public category or a claim about facility access.
+MILITARY_NAME=re.compile(r'\b(?:askeri|asker\s*evi|ordu\s*evi|subay\s*evi|astsubay\s*evi|jandarma|tsk|msb|garnizon|silahli\s+kuvvetler(?:i)?|military)\b')
+def military_excluded(tags):
+    if tags.get('landuse')=='military' or tags.get('access')=='military':return True
+    military=tags.get('military')
+    if isinstance(military,str) and military.strip().lower() not in ('','no','false','0'):return True
+    return any(MILITARY_NAME.search(norm(tags[k])) for k in ('name','operator','brand') if isinstance(tags.get(k),str))
+
 def accommodation_type(tags):
     raw=tags.get('tourism')
     name=norm(tags.get('name',''))
@@ -71,7 +79,9 @@ SERVICE_TAGS={'breakfast':{'yes','no'},'internet_access':{'yes','no','wlan','wir
 def service_tags(tags):
     return {key:tags[key] for key,values in SERVICE_TAGS.items() if isinstance(tags.get(key),str) and tags[key] in values}
 def convert(e,p,index):
-    t=e['tags'];pos=e if 'lat' in e else e.get('center',{})
+    t=e['tags']
+    if military_excluded(t):raise ValueError('facility outside civilian accommodation scope')
+    pos=e if 'lat' in e else e.get('center',{})
     lat,lon=pos.get('lat'),pos.get('lon')
     if lat is None or lon is None:lat=lon=None
     district,status,distance=index.match(lat,lon)

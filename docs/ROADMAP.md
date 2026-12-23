@@ -48,3 +48,5 @@
 
 - [x] Carbon son bağımsız yeniden denetimi: 14/14 bulgu kapalı, ilk kontrollü grup için hazır kararı; Türkçe ilçe menüsü sıralaması.
 - [ ] Kullanıcının ilk grup (öneri 77/11/16/59) onayı; ardından kontrollü PBF koşusu ve aday raporu. Main'de workflow yokken manuel dispatch yerine açık kapsamlı tek seferlik koşu veya yerel çıkarım.
+
+- [x] Askerî konaklamayı kapsam dışı bırak; mevcut pilotu ve otomasyon kapılarını güncelle. Sivil kabul/belge bilinmiyorsa kartta gereksiz satır yok. Yeni il çekimi onay bekliyor.

@@ -2,7 +2,7 @@ import pathlib,json,math,re,unicodedata,sys,datetime,urllib.parse
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 P=json.loads((ROOT/'data/provinces.json').read_text())
 from boundaries import DistrictIndex,source
-from adapters.osm import phone_value,website_value,TYPES,accommodation_type,SERVICE_TAGS
+from adapters.osm import phone_value,website_value,TYPES,accommodation_type,SERVICE_TAGS,military_excluded
 T=set(["otel","motel","apart","butik","tatil_koyu","pansiyon","hostel","yurt","ogretmenevi","polisevi","misafirhane","sosyal_tesis","bungalov","dag_evi","kamp","karavan","diger"])
 def timestamp(value):
     assert isinstance(value,str) and 'T' in value,'missing source timestamp'
@@ -56,6 +56,7 @@ def validate(path,kind,code,seen):
             assert r['location_status']!='unknown',ident
         else: assert r['location_status']=='unknown',ident
         if kind=='osm':
+            assert not military_excluded({'name':r['name']}),'facility outside civilian accommodation scope'
             assert re.fullmatch(r'osm:(node|way|relation):[1-9][0-9]*',ident) and r['source']['provider']=='osm' and r['source']['license']=='ODbL-1.0',ident
             _,typ,num=ident.split(':');assert r['source']['url']==f'https://www.openstreetmap.org/{typ}/{num}',ident
             assert d['retrieved_at'],ident

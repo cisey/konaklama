@@ -82,3 +82,5 @@ Kapsam değişikliği yalnız kullanıcı onayı sonrası. Topografya `v2026.10.
 ### Tek geçişli veri QA
 
 `python scripts/qa_data.py --output candidates/qa` üretim şema/geometriyi bir defa doğrular; aynı belgelerden rapor ve Git revizyonuna bağlı köprü oluşturur. Hash eşitliği, kaynak commit/konfigürasyon/sınır/review denetlenir. Aday çekiminde bağımsız aday ve baz doğrulaması korunur. Bbox alt sınırı ile dış noktada gereksiz poligon mesafesi hesaplanmaz. Aynı isimli uzak kayıtlar mekânsal kovalarla elenir; aynı ilçe çiftleri kaybolmaz. Pilot 170 kayıtta ve 50 sentetik koordinatta referans geometri ile eşitlik doğrulandı. 81 il süresi/RAM ancak onaylı ilk yeni grup ölçüldüğünde kesinleşir.
+
+- Sivil rehber kapsamı: Açık askerî ad/işletmeci/etiket işareti olan konaklama adaylarını üretimden önce dışla; bu tesislere özel sorgu veya araştırma yapma. Aday özetinde yalnız kapsam dışı sayısı, ayrıntı yok. Üretim doğrulaması açık ad işaretlerini reddeder. İşaret eksikliği sivil kabulün kanıtı değildir.

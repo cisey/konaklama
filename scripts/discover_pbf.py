@@ -10,7 +10,7 @@ try:
     import resource
 except ImportError:
     resource=None
-from adapters.osm import TYPES, annotate_duplicates, clean, convert
+from adapters.osm import TYPES, annotate_duplicates, clean, convert, military_excluded
 from boundaries import bbox_contains, DistrictIndex, inside, source
 from validate import ROOT, P
 
@@ -36,7 +36,7 @@ def point_bounds(lat,lon):
     if not all(math.isfinite(v) for v in (lat,lon)) or not (-90<=lat<=90 and -180<=lon<=180):return None
     return (lat,lon,lat,lon)
 
-def read_geometry(path):
+def read_geometry(path,excluded_counts=None):
     """Return only tagged candidates with complete bbox or explicit unknown geometry.
     Referenced nodes/ways/relations are held transiently; unrelated tags are never emitted.
     """
@@ -52,6 +52,9 @@ def read_geometry(path):
         else:relations[i]=[(m.attrib['type'],int(m.attrib['ref'])) for m in e.findall('member')]
         tags={t.attrib['k']:t.attrib['v'] for t in e.findall('tag')}
         if tags.get('tourism') in TYPES and clean(tags.get('name')):
+            if military_excluded(tags):
+                if excluded_counts is not None:excluded_counts['scope_excluded']+=1
+                e.clear();continue
             if key in candidates:raise ValueError(f'duplicate source object {key}')
             candidates[key]=tags
         e.clear()
@@ -101,7 +104,7 @@ def discover(xml,state,checksum,output,plan=None):
     baseline={r['id']:c for c in codes if (ROOT/'data/osm'/f'{c}.json').is_file() for r in json.loads((ROOT/'data/osm'/f'{c}.json').read_text())['records']}
     if output.exists() and any(p.stem not in codes for p in output.glob('[0-9][0-9].json')):raise ValueError('candidate directory contains another province group')
     rows={c:[] for c in codes};counts=Counter();unassigned_known=[]
-    for (kind,i),tags,pos in read_geometry(xml):
+    for (kind,i),tags,pos in read_geometry(xml,counts):
         ident=f'osm:{kind}:{i}'
         code,reason=assign_province(pos,indexes,baseline.get(ident))
         counts[reason]+=1
