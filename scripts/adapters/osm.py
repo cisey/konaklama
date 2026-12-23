@@ -1,13 +1,14 @@
 """OpenStreetMap-only provider adapter. Only public business POI tags are selected."""
 import re, unicodedata, urllib.parse, ipaddress
-from collections import Counter
+from collections import defaultdict
+import math
 TYPES={'hotel':'otel','motel':'motel','guest_house':'pansiyon','hostel':'hostel','apartment':'apart','chalet':'dag_evi','camp_site':'kamp','caravan_site':'karavan','resort':'tatil_koyu'}
 def norm(s):
     return ''.join(c for c in unicodedata.normalize('NFD',s.lower().replace('ı','i')) if not unicodedata.combining(c))
 def accommodation_type(tags):
     raw=tags.get('tourism')
     name=norm(tags.get('name',''))
-    if raw=='hostel' and (tags.get('amenity')=='student_accommodation' or re.search(r'\bogrenci\s+yurd(?:u|lari)?\b|\bkyk\b',name)):
+    if raw in ('hostel','guest_house','apartment','hotel') and (tags.get('amenity')=='student_accommodation' or tags.get('building')=='dormitory' or re.search(r'\bogrenci\s+yurd(?:u|lari)?\b|\bkyk\b',name)):
         return 'yurt'
     # Explicit facility descriptors only; original OSM tourism value remains unchanged.
     if raw in ('hotel','motel','guest_house','hostel','apartment','chalet'):
@@ -15,9 +16,10 @@ def accommodation_type(tags):
             ('ogretmenevi',r'\bogretmen\s*evi\b'),
             ('polisevi',r'\bpolis\s*evi\b'),
             ('misafirhane',r'\bmisafirhane(?:si)?\b|\bkonuk\s*evi\b'),
-            ('bungalov',r'\bbungal(?:ov|ow)s?\b'),
-            ('apart',r'\bapart\s+otel\b'),
-            ('butik',r'\bbutik\s+otel\b'),
+            ('sosyal_tesis',r'\bsosyal\s+tesis(?:i|leri)?\b'),
+            ('bungalov',r'\bbungal(?:ov|ow)(?:s|u|lari)?\b'),
+            ('apart',r'\bapart(?:\s+(?:oteli?|hotel))?\b'),
+            ('butik',r'\b(?:butik|boutique)\s+(?:oteli?|hotel)\b'),
             ('pansiyon',r'\bpansiyon\b'),
         ):
             if re.search(pattern,name):
@@ -26,7 +28,7 @@ def accommodation_type(tags):
     return TYPES[raw]
 def hotel_stars(tags,kind):
     value=tags.get('stars')
-    return int(value) if kind in ('otel','butik','apart') and tags.get('tourism')=='hotel' and isinstance(value,str) and re.fullmatch(r'[1-5]',value) else None
+    return int(value) if kind in ('otel','butik','apart','tatil_koyu') and tags.get('tourism') in ('hotel','resort') and isinstance(value,str) and re.fullmatch(r'[1-5]',value) else None
 def clean(value):
     if not isinstance(value,str):return None
     value=' '.join(value.split())
@@ -65,7 +67,7 @@ def address_value(tags):
     if not any(k!='addr:postcode' for k in keys):return None,[]
     return ', '.join(parts),keys
 # A service offered by a property is not a room tariff or a package.
-SERVICE_TAGS={'breakfast':{'yes','no'},'internet_access':{'yes','no','wlan'},'wheelchair':{'yes','no','limited'}}
+SERVICE_TAGS={'breakfast':{'yes','no'},'internet_access':{'yes','no','wlan','wired','wlan;wired','wired;wlan'},'wheelchair':{'yes','no','limited'}}
 def service_tags(tags):
     return {key:tags[key] for key,values in SERVICE_TAGS.items() if isinstance(tags.get(key),str) and tags[key] in values}
 def convert(e,p,index):
@@ -74,12 +76,36 @@ def convert(e,p,index):
     if lat is None or lon is None:lat=lon=None
     district,status,distance=index.match(lat,lon)
     declared,_=pick(t,['addr:district','addr:city'],clean)
+    if declared and 'Merkez' in p['districts'] and norm(declared) in (norm(p['name']),norm(p['name'])+' merkez','merkez'):declared='Merkez'
     declared=next((x for x in p['districts'] if declared and norm(x)==norm(declared)),None)
     address,address_tags=address_value(t)
     phone,phone_tags=pick(t,['contact:phone','phone'],phone_value)
     website,website_tags=pick(t,['contact:website','website'],website_value)
     src={'provider':'osm','url':f"https://www.openstreetmap.org/{e['type']}/{e['id']}",'license':'ODbL-1.0'}
-    return dict(id=f"osm:{e['type']}:{e['id']}",name=t['name'],type=accommodation_type(t),osm_tourism=t['tourism'],hotel_stars=hotel_stars(t,accommodation_type(t)),hotel_stars_source='osm:stars' if hotel_stars(t,accommodation_type(t)) else None,province=p['name'],district=district,address=address,lat=lat,lon=lon,location_status='source_unverified' if lat is not None else 'unknown',phone=phone,website=website,certificate_type=None,certificate_status=None,civilian_access='unknown',features=dict(parking=None,accessibility=None,family=None),source=src,last_verified=None,field_sources={'address':address_tags,'phone':phone_tags,'website':website_tags},osm_services=service_tags(t) if accommodation_type(t)!='polisevi' else {},district_assignment={'status':status,'boundary_distance_m':distance,'osm_declared_district':declared,'conflict':bool(declared and district and declared!=district)})
+    return dict(id=f"osm:{e['type']}:{e['id']}",name=t['name'],type=accommodation_type(t),osm_tourism=t['tourism'],**({'osm_student_evidence':{k:t[k] for k,v in [('amenity','student_accommodation'),('building','dormitory')] if t.get(k)==v}} if any(t.get(k)==v for k,v in [('amenity','student_accommodation'),('building','dormitory')]) else {}),hotel_stars=hotel_stars(t,accommodation_type(t)),hotel_stars_source='osm:stars' if hotel_stars(t,accommodation_type(t)) else None,province=p['name'],district=district,address=address,lat=lat,lon=lon,location_status='source_unverified' if lat is not None else 'unknown',phone=phone,website=website,certificate_type=None,certificate_status=None,civilian_access='unknown',features=dict(parking=None,accessibility=None,family=None),source=src,last_verified=None,field_sources={'address':address_tags,'phone':phone_tags,'website':website_tags},osm_services=service_tags(t) if accommodation_type(t)!='polisevi' else {},district_assignment={'status':status,'boundary_distance_m':distance,'osm_declared_district':declared,'conflict':bool(declared and district and declared!=district)})
+def nearby_pairs(records,limit):
+    # Türkiye latitude: a longitude cell of limit/80000 degrees is at least
+    # limit metres wide. Adjacent cells cover all qualifying pairs.
+    grid=defaultdict(list)
+    for r in records:
+        if r.get('lat') is None or r.get('lon') is None:continue
+        x=math.floor(r['lon']*80000/limit);y=math.floor(r['lat']*110574/limit)
+        for i in range(x-1,x+2):
+            for j in range(y-1,y+2):
+                for a in grid[i,j]:
+                    dist=math.hypot((a['lat']-r['lat'])*110574,(a['lon']-r['lon'])*111320*math.cos(math.radians((a['lat']+r['lat'])/2)))
+                    if dist<=limit:yield a,r,round(dist,1)
+        grid[x,y].append(r)
+
+def duplicate_ids(records):
+    groups=defaultdict(list)
+    for r in records:
+        if r['district']:groups[norm(r['name']),norm(r['district'])].append(r['id'])
+    ids={i for group in groups.values() if len(group)>1 for i in group}
+    for a,b,_ in nearby_pairs(records,250):
+        if norm(a['name'])==norm(b['name']):ids.update((a['id'],b['id']))
+    return ids
+
 def annotate_duplicates(records):
-    same=Counter((norm(x['name']),norm(x['district'] or '')) for x in records)
-    for x in records:x['duplicate_review']=same[(norm(x['name']),norm(x['district'] or ''))]>1
+    ids=duplicate_ids(records)
+    for r in records:r['duplicate_review']=r['id'] in ids

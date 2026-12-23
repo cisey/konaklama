@@ -1,8 +1,8 @@
 """Offline release-candidate report; never edits or publishes source data."""
 import argparse, hashlib, json, math, pathlib
 from collections import Counter, defaultdict
-from adapters.osm import norm,SERVICE_TAGS
-from validate import ROOT, P, validate, timestamp
+from adapters.osm import norm,SERVICE_TAGS,duplicate_ids,nearby_pairs
+from validate import ROOT, P, validate, timestamp, check_directory
 from candidate_paths import outside_data
 
 MISSING=('district','address','lat','phone','website','hotel_stars','certificate_status','last_verified')
@@ -25,7 +25,7 @@ def distance_m(a,b):
 
 def audit_documents(docs, baseline=None):
     """Input documents have already passed schema/geometry validation."""
-    report={'provinces':{},'duplicate_candidates':[],'review_required':[]}
+    report={'provinces':{},'duplicate_candidates':[],'spatial_cluster_review':[],'review_required':[]}
     all_names=defaultdict(list)
     has_baseline=baseline is not None
     baseline=baseline or {}
@@ -38,8 +38,24 @@ def audit_documents(docs, baseline=None):
             name=norm(r['name'])
             district_groups[(name,r['district'])].append(r)
             all_names[name].append((code,r))
-        groups=[v for v in district_groups.values() if len(v)>1]
-        expected={r['id'] for group in groups for r in group}
+        groups=[v for (_,district),v in district_groups.items() if district and len(v)>1]
+        expected=duplicate_ids(records)
+        contact_groups=defaultdict(list)
+        for r in records:
+            for field in ('phone','website'):
+                if r.get(field):contact_groups[field,r[field]].append(r['id'])
+        for (field,_),ids_shared in contact_groups.items():
+            if len(ids_shared)>1:report['duplicate_candidates'].append({'ids':ids_shared,'provinces':[code],'reason':'shared_'+field})
+        neighbors=defaultdict(set)
+        for a,b,dist in nearby_pairs(records,100):
+            if a['type']==b['type'] and {a['id'].split(':')[1],b['id'].split(':')[1]}=={'node','way'} and norm(a['name'])!=norm(b['name']) and dist<=25:
+                report['duplicate_candidates'].append({'ids':[a['id'],b['id']],'provinces':[code],'distance_m':dist,'reason':'nearby_node_way'})
+            if a['type']==b['type'] and a['type'] in ('dag_evi','bungalov','kamp','karavan'):
+                neighbors[a['id']].add(b['id']);neighbors[b['id']].add(a['id'])
+        clusters={tuple(sorted({i}|near)) for i,near in neighbors.items() if len(near)>=3}
+        for group in sorted(clusters,key=lambda g:(-len(g),g)):
+            if not any(set(group)<=set(x['ids']) for x in report['spatial_cluster_review'] if x['province']==code):
+                report['spatial_cluster_review'].append({'province':code,'ids':list(group)})
         mismatched=[r['id'] for r in records if bool(r.get('duplicate_review'))!=(r['id'] in expected)]
         if mismatched: raise ValueError(f'{code}: duplicate flags do not match groups: {mismatched}')
         removed=sorted(old-ids)
@@ -80,6 +96,11 @@ def audit_documents(docs, baseline=None):
             report['review_required'].append({'province':code,'reason':'source_snapshot_regressed'})
         # No automatic destructive publication; missing data and review flags are reported,
         # not treated as false facts. Empty datasets and lost identities require review.
+        bad=[r['id'] for r in records if r.get('lat') is None or r.get('lon') is None or r['district_assignment']['status'] in ('outside_boundary','unknown')]
+        if bad:report['review_required'].append({'province':code,'reason':'outside_or_missing_geometry','ids':bad})
+        if removed and P.get(code,{}).get('review_available'):
+            reviewed={r['id'] for r in json.loads((ROOT/'data/reviews'/f'{code}.json').read_text())['reviews']}
+            if reviewed.intersection(removed):report['review_required'].append({'province':code,'reason':'editorial_identity_removed','ids':sorted(reviewed.intersection(removed))})
         if not records:report['review_required'].append({'province':code,'reason':'empty_dataset'})
         if removed:report['review_required'].append({'province':code,'reason':'removed_ids','count':len(removed)})
         if changed:report['review_required'].append({'province':code,'reason':'identity_fields_changed','count':len(changed)})
@@ -89,7 +110,7 @@ def audit_documents(docs, baseline=None):
         for i,(ac,a) in enumerate(group):
             for bc,b in group[i+1:]:
                 dist=distance_m(a,b)
-                same=ac==bc and a['district']==b['district']
+                same=ac==bc and bool(a['district']) and a['district']==b['district']
                 if same or (dist is not None and dist<=250):
                     report['duplicate_candidates'].append({'ids':[a['id'],b['id']],'name':a['name'],'provinces':[ac,bc],'distance_m':dist,'reason':'same_name_district' if same else 'same_name_nearby'})
     # A regional discovery batch cannot claim different snapshots/checksums for the same extract.
@@ -108,7 +129,11 @@ def audit_documents(docs, baseline=None):
 def load_documents(directory,allow_missing=False,codes=None):
     if not directory.is_dir():raise ValueError(f'not a dataset directory: {directory}')
     seen=set();docs={}
-    for code in (P if codes is None else codes):
+    expected=list(codes) if codes is not None else list(P)
+    actual=check_directory(directory,expected,reports=True,allow_missing=True)
+    required=set(expected) if codes is not None else {c for c in P if P[c]['osm_available']}
+    if not allow_missing and required-set(actual):raise FileNotFoundError(f'missing province files: {sorted(required-set(actual))}')
+    for code in actual:
         path=directory/f'{code}.json'
         if not path.exists() and (allow_missing or (codes is None and not P[code]['osm_available'])):continue
         validate(path,'osm',code,seen)
@@ -122,6 +147,8 @@ def review_markdown(report):
         lines.append(f"| {code} | {p['records']} | {len(p['added_ids'])} | {len(p['removed_ids'])} | {len(p['identity_field_changes'])} | {len(p['field_changes'])} | {len(p['district_review'])} |")
     lines+=['',f"Muhtemel mükerrer çift: {report['summary']['duplicate_pairs']}; sert inceleme engeli: {len(report['review_required'])}.",'','## İnceleme engelleri']
     lines += [f"- {x.get('province','Bölge')}: {x['reason']}" for x in report['review_required']] or ['- Yok; insan onayı yine gereklidir.']
+    lines+=['',f"Yoğun konaklama kümeleri: {len(report.get('spatial_cluster_review',[]))}. (otomatik birleştirilmez)"]
+    if report.get('extraction_counts') is not None:lines+=['','## Çıkarım metrikleri',*[f'- {k}: {v}' for k,v in sorted(report['extraction_counts'].items())]]
     lines+=['','## Aday dosya SHA-256']
     lines += [f'- {c}.json: `{h}`' for c,h in report.get('candidate_sha256',{}).items()]
     lines+=['','Kimlik/alan listesinin tamamı ve baz dosya SHA-256 değerleri eşlik eden JSON raporundadır.','']
@@ -144,6 +171,12 @@ def main():
     docs=load_documents(args.input,codes=args.provinces)
     baseline=load_documents(args.baseline) if args.baseline else None
     report=audit_documents(docs,baseline)
+    extraction=args.input/'extraction-summary.json'
+    if extraction.exists():
+        meta=json.loads(extraction.read_text())
+        if set(meta['province_codes'])!=set(docs):raise ValueError('extraction summary scope mismatch')
+        report['extraction_counts']=meta['counts']
+        report['extraction_summary_sha256']=hashlib.sha256(extraction.read_bytes()).hexdigest()
     # Hash exact validated bytes to bind the review to these specific local files.
     report['candidate_sha256']={code:hashlib.sha256((args.input/f'{code}.json').read_bytes()).hexdigest() for code in docs}
     if baseline is not None:

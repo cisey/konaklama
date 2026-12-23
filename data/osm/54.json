@@ -1522,7 +1522,7 @@
     {
       "id": "osm:node:8414502069",
       "name": "Karasu Akasya Apart",
-      "type": "otel",
+      "type": "apart",
       "province": "Sakarya",
       "district": "Karasu",
       "address": null,

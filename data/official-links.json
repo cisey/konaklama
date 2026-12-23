@@ -4,13 +4,15 @@
       "provider": "ktb",
       "label": "Bakanlık tesis sorgusu",
       "url": "https://www.ktb.gov.tr/genel/searchhotelgenel.aspx?lang=tr",
-      "reuse": "link-only"
+      "reuse": "link-only",
+      "kind": "ktb"
     },
     {
       "provider": "meb",
       "label": "Öğretmenevleri",
       "url": "https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx",
-      "reuse": "link-only"
+      "reuse": "link-only",
+      "kind": "meb"
     }
   ],
   "provinces": {
@@ -19,13 +21,15 @@
         "provider": "egm",
         "label": "Kocaeli İl Emniyeti",
         "url": "https://kocaeli.pol.tr/kocaeli-polisevi",
-        "reuse": "link-only"
+        "reuse": "link-only",
+        "kind": "egm"
       },
       {
         "provider": "gtu",
         "label": "GTÜ misafirhane",
         "url": "https://www.gtu.edu.tr/icerik/1229/7810/display.aspx",
-        "reuse": "link-only"
+        "reuse": "link-only",
+        "kind": "university"
       }
     ],
     "54": [
@@ -33,13 +37,15 @@
         "provider": "egm",
         "label": "Sakarya İl Emniyeti",
         "url": "https://sakarya.pol.tr/sosyal-tesisler",
-        "reuse": "link-only"
+        "reuse": "link-only",
+        "kind": "egm"
       },
       {
         "provider": "sau",
         "label": "SAÜ misafirhane",
         "url": "https://yurt.sakarya.edu.tr/tr/icerik/12442/57593/fiyatlandirma-2026",
-        "reuse": "link-only"
+        "reuse": "link-only",
+        "kind": "university"
       }
     ]
   },
@@ -48,13 +54,15 @@
       "provider": "ogretmenevine",
       "label": "Bağımsız öğretmenevi rehberi",
       "url": "https://ogretmenevine.com/sehir/kocaeli",
-      "reuse": "link-only"
+      "reuse": "link-only",
+      "kind": "independent"
     },
     "54": {
       "provider": "ogretmenevine",
       "label": "Bağımsız öğretmenevi rehberi",
       "url": "https://ogretmenevine.com/sehir/sakarya",
-      "reuse": "link-only"
+      "reuse": "link-only",
+      "kind": "independent"
     }
   }
 }

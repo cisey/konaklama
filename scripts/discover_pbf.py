@@ -11,7 +11,7 @@ try:
 except ImportError:
     resource=None
 from adapters.osm import TYPES, annotate_duplicates, clean, convert
-from boundaries import DistrictIndex, inside, source
+from boundaries import bbox_contains, DistrictIndex, inside, source
 from validate import ROOT, P
 
 from regions import select_region
@@ -74,7 +74,7 @@ def read_geometry(path):
 def assign_province(pos,indexes,old_code=None):
     if pos is None:return None,'missing_geometry'
     lat,lon=pos;point=(lon,lat)
-    hits=[code for code,index in indexes.items() if any(inside(point,polygons) for _,polygons in index.entries)]
+    hits=[code for code,index in indexes.items() if any(bbox_contains(point,box) and inside(point,polygons) for (_,polygons),box in zip(index.entries,index.boxes))]
     if len(hits)==1:return hits[0],'polygon'
     if len(hits)>1:return None,'overlapping_provinces'
     # An existing identity near its original province border can be retained as

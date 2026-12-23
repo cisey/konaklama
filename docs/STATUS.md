@@ -77,3 +77,8 @@ MEB pilot listesinde beşer kurum, mevcut OSM'de birer aday. Bağımsız Öğret
 ## Tesis olanağı filtresi — 23.12.2026
 
 Seçili ildeki mevcut OSM hizmet etiketlerinden kompakt tek seçici: Wi-Fi (wlan), internet (yes/wlan), tam tekerlekli sandalye erişimi (yes), sınırlı erişim (limited) ve ancak olumlu kaynak etiketi varsa kahvaltı. Bilinmeyen/no, örnek ve polisevi kayıtları olumlu filtreye dahil edilmez; kartlarda açık no bilgisi ayrı belirtilir. İl veya örnek modu değişiminde sıfırlanır, ilçe/tür/yıldız/arama/favori ile kesişir, görünür kart sayısını 20’ye çeker ve harita tüm filtrelenmiş sonuçları gösterir. Kaynak verisi/kimlikler ve kapsam değişmedi. Kahvaltı paketi veya resmî erişim garantisi verilmez. Bağımsız denetim ve gerçek telefon kontrolü bekleniyor; yeni il, main ve Türkiye Atlası değişmedi.
+
+## Carbon bağımsız denetim paketi — 23.12.2026
+
+Denetim tabanı: [96781db](https://github.com/cisey/konaklama/commit/96781db267d88ccea465c5c8766306b5a1a75c5d). Ayrıntılı bulgu durumları: [CARBON_REVIEW.md](CARBON_REVIEW.md).
+Ağsız pilot: 170 ham kimlik, 169 görünür aday; 6 sınır incelemesi, 9 muhtemel mükerrer/ortak iletişim uyarısı (önceki 5 aynı-ad çiftine ek), 12 dağ evi içeren 1 yoğun küme; 0 sert engel. İki pansiyon öğrenci yurdu, bir otel apart olarak kaynak adıyla yeniden sınıflandırıldı, ID ve diğer kaynak verileri korundu. 39 Python testi (8 yeni hedefli regresyon), şema, JS sözdizimi başarılı. Yeni il, yeni ağ çekimi, polisevi araştırması, ana dal birleştirmesi veya diğer atlas değişikliği yok.

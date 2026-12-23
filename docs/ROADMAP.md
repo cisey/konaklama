@@ -40,3 +40,7 @@
 - [ ] İzinli veri ile oda türüne bağlı öğün/paket seçenekleri; kahvaltı sunulması ile pakete dahil olma ayrı tutulur.
 
 - [x] Tesis olanağı filtre seçicisi: kaynakta bulunan Wi-Fi, genel internet, tam/sınırlı erişim ve varsa kahvaltı etiketi; diğer filtreler, 20 kart, harita/favoriler ile birlikte çalışır. Bilinmeyen/negatif değerler olumlu sayılmaz. Polisevi askıda.
+
+- [x] Carbon B-01/B-02/B-03/B-04/B-05/B-08/B-09 kalite kapıları ve B-11..B-14 arayüz iyileştirmeleri; ayrıntı [CARBON_REVIEW.md](CARBON_REVIEW.md).
+- [x] B-06 bbox ön filtresi, B-07 dry-run il hazırlık/onaylı SHA aktarım aracı, B-10 tek QA ve Chromium cache.
+- [ ] Gerçek yeni il grubuyla süre/RAM ölçümü, Topografya otomatik indirme ve veri-özel UI testini atlama; ancak kullanıcı onayından sonra genişleme. LAN HTTP favori yazımı bilinçli kapalı.

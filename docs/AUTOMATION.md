@@ -36,7 +36,7 @@ Kota stratejisi: her il için yeni sohbet veya yeni UI yok; aynı script/Actions
 
 İzin kapsamı yalnız 41/54: ortak kutu dışındaki bölgeler ve pilot poligonları dışına düşen tesisler çıktı olmaz. Nokta gerçek kaynak noktası; way/relation için tam referanslı sınırlayıcı kutu merkezi (giriş değildir). Eksik referans veya döngü varsa geometri uydurulmaz. Tek il poligonu içinde aday üretilir; örtüşen veya dışarıdaki yeni nokta atanmaz. Mevcut pilot kimliği 30 m sınır adayı ise önceki il korunur, ilçe belirsiz kalır. Çıktının adı kaynak adı, orijinal osm_tourism, iletişim ve yıldız izinli etiketlerden; kişisel etiket ve puanlar aktarılmaz.
 
-Çalıştırma (mevcut workflow'da yalnız kasıtlı `PBF discovery` commit tetikleyicisi):
+Çalıştırma (workflow_dispatch / discovery, açık kullanıcı onayıyla):
 - `python scripts/discover_pbf.py bbox`, `python scripts/discover_pbf.py filter`
 - doğrulanmış PBF, uygun osmium extract ve tags-filter sonrası: `python scripts/discover_pbf.py extract FILTERED.osm STATE.txt MD5 candidates`
 - `python scripts/audit.py --input candidates --baseline data/osm --output candidates/quality-report.json`
@@ -62,9 +62,18 @@ Genişleme onayı sonrası: izinli idari sınırları, kaynak lisansını ve bö
 
 `python scripts/audit.py --input candidates/discovery --baseline data/osm --provinces 41 54 --output candidates/quality-report.json --markdown candidates/quality-review.md`
 
-- JSON ayrıntılı kimlik ve alan değişikliklerini, aday ve tüm baz il dosyalarının SHA-256 değerlerini kaydeder. Markdown gruptaki illeri tek tabloda özetler; herhangi bir yayın komutu içermez. Onaydan sonra dosyaları kullanmadan önce hash yeniden karşılaştırılır (henüz otomatik yayın/uygulama mekanizması yok).
+- JSON ayrıntılı kimlik ve alan değişikliklerini, aday ve tüm baz il dosyalarının SHA-256 değerlerini kaydeder. Markdown gruptaki illeri tek tabloda özetler; herhangi bir yayın komutu içermez. Onaydan sonra manage_provinces.py ile rapor/adayı/bazı yeniden doğrulayıp açık onayla yerel aktarım yapılır; otomatik yayın veya commit yok.
 - Adres, telefon, web ve yıldız değeri değişiklikleri (eklendi/değişti/kayboldu) ID düzeyinde görünür. Bir dolu alanın kaybolması, kaynak anlık görüntüsünün gerilemesi veya aynı extract için uyumsuz PBF tarih/checksum kombinasyonu sert inceleme engelidir. Yeni/değişen değerler raporlanır; hiçbir kayıt otomatik yayınlanmaz.
 - OSM dosyalarında izinli PBF adresi, sağlayıcı/lisans ve zaman dilimli kaynak tarihi; PBF keşfinde checksum ve geometri yönteminin tutarlılığı; adres/telefon/site etiketlerinin izin listesi; OSM'nin doğrulamadığı sivil kabul, belge, fiziksel konum ve olanak iddiaları kontrol edilir. İleride doğrulanan resmî bilgiler ayrı izinli adaptör/katman gerektirir.
 - Aday üreticileri ve rapor yazımı üretim veri dizinine yazamaz; sembolik bağlantı üzerinden oraya yönlendirme de engellenir. Mevcut bazda yayınlı bir il dosyası eksikse karşılaştırma başarısız olur.
-- Actions kalite raporu artefaktında JSON + Markdown bulunur. Sadece veri kontrolü değişen `data quality QA` push koşusu birim/şema/rapor/sözdizimini çalıştırır; gereksiz Chromium kurulumunu/arayüz testini tekrar etmez. Arayüz değişikliğinde normal QA uygulanır.
+- Actions kalite raporu artefaktında JSON + Markdown bulunur. QA PR ve manuel QA ile çalışır; ayrı push QA kaldırılmıştır, Chromium cache kullanılır. Veri-özel UI atlama henüz yapılmadı.
 - Gerçek eski aday dosyalar üzerinden ağsız ölçüm: 170 kimlik, 0 yeni/silinen, 0 adres/telefon/site/yıldız değer farkı, 14 yuvarlama, 6 ilçe ve 5 mükerrer çift; sert engel 0. 27 birim testi başarılı. Sıfır sert engel fiziksel doğrulama veya onay değildir.
+
+### Carbon sonrası onaylı yönetim komutları
+
+Kapsam değişikliği yalnız kullanıcı onayı sonrası. Topografya `v2026.10.0` kaynak dosyalarını ve Git ağacından doğrulanan blob SHA'larını yerelde bir kez edin. Manifest biçimi `{"version":"v2026.10.0","blobs":{"77":"<doğrulanmış Git blob SHA>"}}`. Aşağıdakiler örnek kullanım; pilot sırasında çalıştırma:
+
+- `python scripts/manage_provinces.py prepare --directory boundaries-download --manifest manifest.json --provinces 77 11` (dry run, sınır ve il tanımı planı).
+- Açık onay sonrası aynı komuta `--apply-approved` ekle; sonra izinli bölge kapsamını ayrıca güncelle.
+- Aday üretimi ve audit sonrasında JSON kalite raporunun SHA-256 değerini insan onayıyla sabitle. `python scripts/manage_provinces.py promote --directory candidates/group --report candidates/group/quality-report.json --approved-report-sha <SHA> --region marmara --provinces 77 11` (dry run).
+- Yalnız onay sonrası `--apply-approved`; değişiklikleri git diff ile denetle, ayrıca doğrula ve ayrı PR/commit. Komut hiçbir zaman GitHub'a push etmez. Yeni adaylar sıfır sert engel, aynı rapor ve baz hash, bölge kapsamı altında olmalıdır. Manuel kaynak edinimi ve gerçek ölçek ölçümü halen açık.

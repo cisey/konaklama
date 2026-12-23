@@ -41,15 +41,29 @@ def distance_m(p,polygons):
                 t=max(0,min(1,-(ax*dx+ay*dy)/den)) if den else 0
                 best=min(best,math.hypot(ax+t*dx,ay+t*dy))
     return best
+def canonical_district(name,province):
+    from adapters.osm import norm
+    return 'Merkez' if norm(name)==norm(province)+' merkez' else name
+
+def bbox(polygons):
+    pts=[pt for poly in polygons for ring in poly for pt in ring]
+    return min(x for x,y in pts),min(y for x,y in pts),max(x for x,y in pts),max(y for x,y in pts)
+
+def bbox_contains(point,box):
+    x,y=point;a,b,c,d=box
+    return a<=x<=c and b<=y<=d
+
 class DistrictIndex:
     def __init__(self,code,expected):
         self.code=code;self.entries=list(decode(json.loads((ROOT/'data/boundaries'/f'{code}.topo.json').read_text())))
+        self.entries=[({**p,'ilce_adi':canonical_district(p['ilce_adi'],p['il_adi'])},polys) for p,polys in self.entries]
+        self.boxes=[bbox(polys) for _,polys in self.entries]
         if {p['ilce_adi'] for p,_ in self.entries}!=set(expected) or any(p['il_kodu']!=code for p,_ in self.entries):
             raise ValueError('district topology does not match province directory')
     def match(self,lat,lon):
         if lat is None or lon is None:return None,'unknown',None
         point=(lon,lat)
-        hits=[(pr,poly) for pr,poly in self.entries if inside(point,poly)]
+        hits=[(pr,poly) for (pr,poly),box in zip(self.entries,self.boxes) if bbox_contains(point,box) and inside(point,poly)]
         if len(hits)!=1:
             distance=min(distance_m(point,p) for _,p in self.entries)
             return None,'boundary_review' if len(hits)>1 or distance<=30 else 'outside_boundary',round(distance,1)

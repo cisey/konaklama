@@ -1,20 +1,34 @@
 """Read-only integration rehearsal; not an atlas-data-v1 release or a route feed."""
-import argparse,hashlib,json,os,re
+import argparse,hashlib,json,os,re,subprocess
 from pathlib import Path
 from validate import ROOT,P,validate_province_config
 from audit import load_documents
 from candidate_paths import outside_data
 
-def bridge(revision, data_dir=ROOT/'data/osm',review_dir=ROOT/'data/reviews'):
+def git(*args):
+    try:return subprocess.check_output(['git','-C',str(ROOT),*args],stderr=subprocess.DEVNULL)
+    except (OSError,subprocess.CalledProcessError) as e:raise ValueError('Git revision or tracked file unavailable') from e
+
+def verify_bytes(revision,path,relative):
+    if git('show',f'{revision}:{relative}')!=path.read_bytes():raise ValueError(f'revision mismatch: {relative}')
+
+def bridge(revision, data_dir=ROOT/'data/osm',review_dir=ROOT/'data/reviews',*,verify_git=True):
     if not re.fullmatch(r'[0-9a-f]{40}',revision):raise ValueError('full immutable Git commit required')
+    if verify_git:
+        if git('cat-file','-t',revision).strip()!=b'commit':raise ValueError('not a Git commit')
+        verify_bytes(revision,ROOT/'data/provinces.json','data/provinces.json')
     docs=load_documents(data_dir)
     parts=[];total=excluded=0
     for code,d in sorted(docs.items()):
         raw=(data_dir/f'{code}.json').read_bytes()
+        if verify_git:
+            verify_bytes(revision,data_dir/f'{code}.json',f'data/osm/{code}.json')
+            verify_bytes(revision,ROOT/'data/boundaries'/f'{code}.topo.json',f'data/boundaries/{code}.topo.json')
         review_path=review_dir/f'{code}.json'
         reviews={}
         review_sha=None
         if P[code]['review_available']:
+            if verify_git:verify_bytes(revision,review_path,f'data/reviews/{code}.json')
             content=review_path.read_bytes();review_sha=hashlib.sha256(content).hexdigest()
             obj=json.loads(content)
             if obj['province_code']!=code:raise ValueError('review province mismatch')
@@ -46,7 +60,7 @@ def main():
     a=argparse.ArgumentParser(description=__doc__)
     a.add_argument('--revision',default=os.environ.get('GITHUB_SHA',''))
     a.add_argument('--output',type=Path,default=ROOT/'candidates/atlas-integration.json')
-    args=a.parse_args();validate_province_config();doc=bridge(args.revision)
+    args=a.parse_args();validate_province_config();doc=bridge(args.revision or git('rev-parse','HEAD').decode().strip())
     target=outside_data(args.output);target.parent.mkdir(parents=True,exist_ok=True)
     target.write_text(json.dumps(doc,ensure_ascii=False,indent=2)+'\n')
     print(json.dumps(doc['summary']))

@@ -28,6 +28,14 @@ def validate_osm_metadata(d,code):
         assert timestamp(d['retrieved_at'])==timestamp(contact['snapshot']),code
 
 FIELD_TAGS={'address':{'addr:full','addr:neighbourhood','addr:suburb','addr:street','addr:place','addr:housenumber','addr:postcode'},'phone':{'contact:phone','phone'},'website':{'contact:website','website'}}
+REPORT_NAMES={'extraction-summary.json','summary.json','quality-report.json'}
+def check_directory(directory,codes,*,reports=False,allow_missing=False):
+    expected={f'{c}.json' for c in codes}
+    actual={p.name for p in directory.glob('*.json')}-(REPORT_NAMES if reports else set())
+    if actual-expected:raise ValueError(f'{directory}: unexpected JSON: {sorted(actual-expected)}')
+    if not allow_missing and expected-actual:raise FileNotFoundError(f'{directory}: missing JSON: {sorted(expected-actual)}')
+    return sorted(p[:-5] for p in actual)
+
 def validate(path,kind,code,seen):
     d=json.loads(path.read_text()); assert d['schema_version']==1 and d['dataset']==kind and d['province_code']==code and d['province']==P[code]['name'],path
     names=set(); warnings=0
@@ -51,15 +59,18 @@ def validate(path,kind,code,seen):
             assert re.fullmatch(r'osm:(node|way|relation):[1-9][0-9]*',ident) and r['source']['provider']=='osm' and r['source']['license']=='ODbL-1.0',ident
             _,typ,num=ident.split(':');assert r['source']['url']==f'https://www.openstreetmap.org/{typ}/{num}',ident
             assert d['retrieved_at'],ident
-            assert r['osm_tourism'] in TYPES and (r['type']==accommodation_type({'tourism':r['osm_tourism'],'name':r['name']}) or r['type']=='yurt' and r['osm_tourism']=='hostel'),ident
+            evidence=r.get('osm_student_evidence',{})
+            assert isinstance(evidence,dict) and all(k in {'amenity':'student_accommodation','building':'dormitory'} and v=={'amenity':'student_accommodation','building':'dormitory'}[k] for k,v in evidence.items()),ident
+            assert r['osm_tourism'] in TYPES and (r['type']==accommodation_type({'tourism':r['osm_tourism'],'name':r['name'],**evidence}) or r['type']=='yurt' and r['osm_tourism']=='hostel'),ident
             services=r.get('osm_services',{})
             assert isinstance(services,dict) and all(k in SERVICE_TAGS and isinstance(v,str) and v in SERVICE_TAGS[k] for k,v in services.items()),ident
             assert not ({'meal_plans','board_basis','room_types','breakfast_included'} & r.keys()),ident
             assert r['type']!='polisevi' or not services,ident
-            stars=r['hotel_stars']; assert stars is None or (type(stars) is int and 1<=stars<=5 and r['type'] in ('otel','butik','apart') and r['osm_tourism']=='hotel'),ident
+            stars=r['hotel_stars']; assert stars is None or (type(stars) is int and 1<=stars<=5 and r['type'] in ('otel','butik','apart','tatil_koyu') and r['osm_tourism'] in ('hotel','resort')),ident
             assert r['hotel_stars_source']==('osm:stars' if stars else None),ident
             ds=r['district_assignment']; district,status,dist=index.match(r['lat'],r['lon'])
             assert (r['district'],ds['status'],ds['boundary_distance_m'])==(district,status,dist),ident
+            assert r['lat'] is not None and status not in ('outside_boundary','unknown'),(ident,'outside_or_missing_geometry')
             assert set(r['field_sources'])=={'address','phone','website'},ident
             for field in ['address','phone','website']:
                 tags=r['field_sources'][field]
@@ -97,12 +108,35 @@ def validate_province_config():
                 seen.add(r['id'])
                 assert r['note'].strip() and urllib.parse.urlsplit(r['source_url']).scheme=='https'
                 datetime.date.fromisoformat(r['reviewed_at'])
+def validate_official_links():
+    d=json.loads((ROOT/'data/official-links.json').read_text())
+    assert set(d)=={'national','provinces','teacher_references'}
+    assert set(d['provinces'])<=set(P) and set(d['teacher_references'])<=set(P)
+    def entry(e):
+        assert set(e)=={'provider','kind','label','url','reuse'}
+        assert e['kind'] in ('ktb','meb','egm','university','public','independent')
+        assert isinstance(e['provider'],str) and e['provider'].strip() and isinstance(e['label'],str) and e['label'].strip()
+        u=urllib.parse.urlsplit(e['url'])
+        assert u.scheme=='https' and u.hostname and not u.username and not u.password and e['reuse']=='link-only'
+    for e in d['national']:entry(e)
+    for rows in d['provinces'].values():
+        assert isinstance(rows,list)
+        for e in rows:entry(e)
+    for e in d['teacher_references'].values():entry(e)
+
 def main():
     validate_province_config()
+    validate_official_links()
     seen=set()
     if len(sys.argv)>1:
-        for code in P:validate(pathlib.Path(sys.argv[1])/f'{code}.json','osm',code,seen)
+        directory=pathlib.Path(sys.argv[1])
+        codes=check_directory(directory,P,reports=True,allow_missing=True)
+        if not codes:raise ValueError('empty candidate directory')
+        for code in codes:validate(directory/f'{code}.json','osm',code,seen)
     else:
+        for kind in ['osm','demo','reviews']:
+            flag='review_available' if kind=='reviews' else kind+'_available'
+            check_directory(ROOT/'data'/kind,[c for c,p in P.items() if p[flag]])
         for kind in ['osm','demo']:
             for code,p in P.items():
                 if p[kind+'_available']:validate(ROOT/'data'/kind/f'{code}.json',kind,code,seen)

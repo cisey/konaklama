@@ -4,7 +4,7 @@ ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'scripts'))
 from atlas_bridge import bridge
 class BridgeTests(unittest.TestCase):
     def test_candidate_only_and_favorite_identity(self):
-        rev='a'*40;doc=bridge(rev);self.assertFalse(doc['publication_approved'])
+        rev='a'*40;doc=bridge(rev,verify_git=False);self.assertFalse(doc['publication_approved'])
         rows=[r for p in doc['parts'] for r in p['records']]
         excluded={r['id'] for f in (ROOT/'data/reviews').glob('*.json') for r in json.loads(f.read_text())['reviews']}
         total=sum(p['raw_count'] for p in doc['parts'])
