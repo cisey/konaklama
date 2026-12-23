@@ -48,3 +48,6 @@
 ## Bölgesel PBF ilk keşif — pilot hazırlığı
 - `scripts/discover_pbf.py` ve Actions PBF discovery adımı eklendi. Önceki PBF yöntemi sadece bilinen kimlikleri güncelliyordu; yeni yöntem konaklama adaylarını doğrudan kaynak geometrisinden çıkarır. Poligon kapsamı 41/54 ve aday diziniyle sınırlı, eksik referans/örtüşme/dış sınırda yeni tesis atanmaz. Gerçek çekim kalite raporu yayın kararı değildir.
 - 14 yerel test başarılı (4 yeni sentetik geometri/çıktı kapsamı testi); mevcut 170 ham kayıt ağsız raporla doğrulandı. Gerçek PBF Actions ölçümü bu commit sonrasında yapılır. Yeni il ve polisevi özel araştırması yapılmadı.
+
+- Gerçek [Actions #24](https://github.com/cisey/konaklama/actions/runs/51313948071) PBF keşfi ve Chromium dahil QA başarılı. Aday artefaktı 17654177553 SHA256 doğrulandı. Her iki ilde 170/170 kimlik birebir eşleşti, yeni/silinen 0. 14 merkez yuvarlama farkı en fazla 0,0111 m; anlamlı alan değişimi yok. Adayları canlıya alma gereksiz.
+- Ağsız audit'e 2 cm altı/denk yalnız koordinat farkı için ayrı rapor alanı eklendi, diğer kimlik ve ilçe güveni değişimleri blokör. Aynı artefakt tekrar indirilmeden denetlendi: 14 yuvarlama, 0 blokör, 6 sınır, 5 potansiyel tekrar çifti. 16 yerel test başarılı. Kullanıcıya pilot onayından önce yeni il çekilmedi.

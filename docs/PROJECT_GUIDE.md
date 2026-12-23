@@ -64,7 +64,7 @@ Aday veri bulunduğunda (üretim JSON'una kopyalamadan önce):
 python scripts/audit.py --input candidates --baseline data/osm --output candidates/quality-report.json
 ```
 
-Çıkış 2: boş il, silinen kimlik ya da temel kimlik alanı değişikliği; dur ve incele. Şema hataları ve yinelenen kimlik de engeldir. Sınır ve mükerrer adayları rapora düşer; sıfır engel bulunması veri fiziksel olarak doğrulandı demek değildir. Aday artefaktı Actions sayfasından incelenir, ham PBF/XML public repoya yüklenmez. PBF/Overpass tekrar çekimini sırf kontrol için çalıştırma.
+Çıkış 2: boş il, silinen kimlik ya da temel kimlik/güven alanı değişikliği; dur ve incele. 2 cm’ye kadar salt koordinat yuvarlaması ayrı bilgi alanıdır. Şema hataları ve yinelenen kimlik de engeldir. Sınır ve mükerrer adayları rapora düşer; sıfır engel bulunması veri fiziksel olarak doğrulandı demek değildir. Aday artefaktı Actions sayfasından incelenir, ham PBF/XML public repoya yüklenmez. PBF/Overpass tekrar çekimini sırf kontrol için çalıştırma.
 
 Arayüz önizlemesi: `python -m http.server 8000`; otomatik Chromium testi Actions üzerinde. Yalnız dokümantasyon değiştiyse veri indirme ve gereksiz yerel tarayıcı testi yapılmaz. PR'ın mevcut otomatik QA sonucu bir defa kontrol edilir.
 
@@ -75,7 +75,7 @@ Arayüz önizlemesi: `python -m http.server 8000`; otomatik Chromium testi Actio
 | 1 | Pilot kalite istisnaları — ilk inceleme yapıldı | [REVIEW_DECISIONS.md](REVIEW_DECISIONS.md): 6 sınır ve 5 çift korunur; kesin teyit ve alias kararı hâlâ açık. |
 | 1 | Kocaeli polisevi — çözüldü | Resmî açıklama yeniden incelendi; normal listeden/haritadan ayrıldı, favori ve ham kimlik korundu. |
 | 2 | Dinamik il konfigürasyonu — hazır | İl seçiciler JSON konfigürasyonundan; veri/demolar yoksa istem yapılmaz; yeni il eklenmedi. |
-| 2 | Bölgesel PBF ilk çıkarım | İlk keşif scripti hazır, sentetik testler geçti. Gerçek pilot aday çekimi ile sayı, süre, kimlik farkları ve kalite kontrolü yapılacak; otomatik yayın yok. |
+| 2 | Bölgesel PBF ilk çıkarım | Pilot gerçek PBF keşfi [#24](https://github.com/cisey/konaklama/actions/runs/51313948071) başarılı: 170/170 aynı ID, 14 yuvarlama, 0 yeni/silinen. Bölge seçimi ve ölçek ölçümü sonraki adım; otomatik yayın yok. |
 | 2 | Kalite kapısı ve kimlik sürekliliği | İlk çekim ve sonraki çekim arasında kayıp/taşınmış kaynak ID'leri; alias ve kontrollü karar yöntemi. |
 | 3 | Resmî kaynak kataloğu | KTB/MEB/EGM/kurumsal kaynakların izin durumuna göre yalnız bağlantı veya izinli ayrı tesis katmanı. Yıldız ve misafir kabul teyidi ayrıca. Kültür Portalı mantığı unutulmaz. Polisevlerinin ayrı araştırması kullanıcı talebiyle sonraya bırakıldı. |
 | Onay sonrası | İlk bölge ve kalan iller | Pilot kullanıcı onayı, bölgesel aday üretimi, tek kalite özeti, sorunlu istisnalar ve onaylı yayın. 81 il için yeni kod/sohbet yok. |

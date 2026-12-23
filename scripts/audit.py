@@ -6,11 +6,17 @@ from validate import ROOT, P, validate
 
 MISSING=('district','address','lat','phone','website','hotel_stars','certificate_status','last_verified')
 
-def distance_m(a,b):
+ROUNDING_TOLERANCE_M=0.02
+
+def precise_distance_m(a,b):
     if any(r.get(k) is None for r in (a,b) for k in ('lat','lon')):
         return None
     lat=math.radians((a['lat']+b['lat'])/2)
-    return round(math.hypot((a['lat']-b['lat'])*110574,(a['lon']-b['lon'])*111320*math.cos(lat)),1)
+    return math.hypot((a['lat']-b['lat'])*110574,(a['lon']-b['lon'])*111320*math.cos(lat))
+
+def distance_m(a,b):
+    value=precise_distance_m(a,b)
+    return None if value is None else round(value,1)
 
 def audit_documents(docs, baseline=None):
     """Input documents have already passed schema/geometry validation."""
@@ -30,14 +36,22 @@ def audit_documents(docs, baseline=None):
         mismatched=[r['id'] for r in records if bool(r.get('duplicate_review'))!=(r['id'] in expected)]
         if mismatched: raise ValueError(f'{code}: duplicate flags do not match groups: {mismatched}')
         removed=sorted(old-ids)
-        changed=[]
+        changed=[];rounding=[]
         old_records={r['id']:r for r in previous}
         for r in records:
             if r['id'] in old_records:
-                fields=[k for k in ('name','type','district','lat','lon') if r.get(k)!=old_records[r['id']].get(k)]
-                if fields:changed.append({'id':r['id'],'fields':fields})
+                old_r=old_records[r['id']]
+                fields=[k for k in ('name','type','district','lat','lon') if r.get(k)!=old_r.get(k)]
+                # Changes in district confidence are real review exceptions even
+                # if the rounded distance-to-border field is unchanged.
+                for k in ('status','conflict','osm_declared_district'):
+                    if r['district_assignment'].get(k)!=old_r['district_assignment'].get(k):fields.append('district_assignment.'+k)
+                move=precise_distance_m(r,old_r)
+                if fields and set(fields)<= {'lat','lon'} and move is not None and move<=ROUNDING_TOLERANCE_M:
+                    rounding.append({'id':r['id'],'fields':fields,'distance_m':round(move,4)})
+                elif fields:changed.append({'id':r['id'],'fields':fields})
         review=[{'id':r['id'],'name':r['name'],'status':r['district_assignment']['status'],'distance_m':r['district_assignment']['boundary_distance_m']} for r in records if r['district_assignment']['status']!='polygon_match' or r['district_assignment']['conflict']]
-        stats={'records':len(records),'missing':{k:sum(r.get(k) is None for r in records) for k in MISSING},'civilian_unknown':sum(r['civilian_access']=='unknown' for r in records),'types':dict(Counter(r['type'] for r in records)),'district_assignment':dict(Counter(r['district_assignment']['status'] for r in records)),'district_review':review,'same_name_district_groups':len(groups),'same_name_district_records':len(expected),'source_snapshot':doc.get('contact_source',{}).get('snapshot'),'retrieved_at':doc['retrieved_at'],'added_ids':sorted(ids-old) if code in baseline else [],'removed_ids':removed,'identity_field_changes':changed}
+        stats={'records':len(records),'missing':{k:sum(r.get(k) is None for r in records) for k in MISSING},'civilian_unknown':sum(r['civilian_access']=='unknown' for r in records),'types':dict(Counter(r['type'] for r in records)),'district_assignment':dict(Counter(r['district_assignment']['status'] for r in records)),'district_review':review,'same_name_district_groups':len(groups),'same_name_district_records':len(expected),'source_snapshot':doc.get('contact_source',{}).get('snapshot'),'retrieved_at':doc['retrieved_at'],'added_ids':sorted(ids-old) if code in baseline else [],'removed_ids':removed,'identity_field_changes':changed,'coordinate_rounding_only':rounding}
         report['provinces'][code]=stats
         # No automatic destructive publication; missing data and review flags are reported,
         # not treated as false facts. Empty datasets and lost identities require review.
@@ -51,7 +65,7 @@ def audit_documents(docs, baseline=None):
                 same=ac==bc and a['district']==b['district']
                 if same or (dist is not None and dist<=250):
                     report['duplicate_candidates'].append({'ids':[a['id'],b['id']],'name':a['name'],'provinces':[ac,bc],'distance_m':dist,'reason':'same_name_district' if same else 'same_name_nearby'})
-    report['summary']={'provinces':len(docs),'records':sum(p['records'] for p in report['provinces'].values()),'district_review':sum(len(p['district_review']) for p in report['provinces'].values()),'duplicate_pairs':len(report['duplicate_candidates']),'review_required':len(report['review_required'])}
+    report['summary']={'provinces':len(docs),'records':sum(p['records'] for p in report['provinces'].values()),'district_review':sum(len(p['district_review']) for p in report['provinces'].values()),'duplicate_pairs':len(report['duplicate_candidates']),'review_required':len(report['review_required']),'coordinate_rounding_only':sum(len(p['coordinate_rounding_only']) for p in report['provinces'].values())}
     return report
 
 def load_documents(directory,allow_missing=False):

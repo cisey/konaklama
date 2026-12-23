@@ -28,6 +28,20 @@ class QualityReport(unittest.TestCase):
         records.append(duplicate);annotate_duplicates(records)
         duplicate['duplicate_review']=False
         with self.assertRaises(ValueError):audit_documents(self.docs)
+    def test_centimetre_rounding_is_reported_without_hard_gate(self):
+        changed=copy.deepcopy(self.docs)
+        r=changed['41']['records'][0];r['lat']+=0.0000001
+        result=audit_documents(changed,self.docs)
+        self.assertEqual(result['summary']['coordinate_rounding_only'],1)
+        self.assertEqual(result['review_required'],[])
+        self.assertEqual(result['provinces']['41']['coordinate_rounding_only'][0]['id'],r['id'])
+    def test_district_confidence_change_is_not_ignored(self):
+        changed=copy.deepcopy(self.docs)
+        r=changed['41']['records'][0];r['lat']+=0.0000001;r['district_assignment']['conflict']=not r['district_assignment']['conflict']
+        result=audit_documents(changed,self.docs)
+        self.assertEqual(result['review_required'][0]['reason'],'identity_fields_changed')
+        self.assertEqual(result['summary']['coordinate_rounding_only'],0)
+
     def test_identity_field_change_requires_review(self):
         changed=copy.deepcopy(self.docs)
         changed['41']['records'][0]['lat']+=0.001

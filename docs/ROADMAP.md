@@ -21,5 +21,5 @@
 - [x] Kocaeli polisevinin resmî kaynak çelişkisini ayrı editoryal kararla çöz; ham veri ve favoriyi koru.
 - [x] Dinamik il seçici ve veri/demosu olmayan il davranışı (test verisi; yeni il çekilmedi).
 - [x] Bölgesel PBF'de ilk aday çıkarım kodu, pilot kapsam filtresi, kaynak checksum ve geometri güvenliği; sentetik testler başarılı.
-- [ ] Gerçek Marmara pilot aday çekiminin sayısı, süre ve baz farklarını değerlendir; adayları onaysız yayına alma.
+- [x] Gerçek Marmara pilot aday çekimi sayı ve baz farkı: 170/170 eşleşme, 0 yeni/silinen, 14 santimetre düzeyi yuvarlama. [Actions #24](https://github.com/cisey/konaklama/actions/runs/51313948071); canlı veri değişmedi. Bölge ölçeği süre/pik hacim ölçümü genişleme öncesi halen açık.
 - [ ] Polisevleri için ayrıca kaynak/erişim araştırması (kullanıcı talebiyle sonraya bırakıldı).
