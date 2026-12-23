@@ -23,3 +23,8 @@ Yıldız etiketi PBF anlık görüntüsünde 9 tesiste bulundu. `contact_source.
 
 ### Aday yayın doğrulaması
 OSM katmanındaki sivil kabul, belge, fiziksel konum doğrulaması, son doğrulama tarihi ve olanak iddiası mevcut adaptörde bilinmiyor kalır; yeni doğrulanmış bilgi ayrı izinli kaynak modeli gerektirir. Metadata zaman dilimli kaynak tarihi ve onaylı bölgesel sağlayıcı/lisans/URL ile; etiket listeleri adaptör izin listesiyle uyumlu olmalıdır. Baz ve aday SHA-256 ile rapora bağlanır; alan kaybı ve kaynak tarihi gerilemesi inceleme engelidir.
+
+### Hizmet ve yemek paketi ayrımı
+Opsiyonel `osm_services` nesnesi ham izinli OSM etiketlerini içerir: breakfast=yes/no, internet_access=yes/no/wlan, wheelchair=yes/no/limited. Alan yoksa bilinmiyor; bu bilgiler tesis düzeyinde, teyitsizdir. Kahvaltı sunuluyor ifadesi oda+kahvaltı paketi anlamına gelmez. Eski JSON'lar geçerlidir. Aday kalite raporu etiket değerlerine göre sayım ve kayıp kontrolü yapar. Polisevlerine hizmet verisi eklenmez.
+
+Oda/paket için gelecekte ayrı kaynak katmanı tasarımı: tesis kaynak kimliği, oda türü (veya açıkça tüm odalar), plan kodu (room_only/bed_breakfast/half_board/full_board/all_inclusive/other), geçerlilik/koşul, kaynak URL/lisans/kanıt tarihi; bir tesiste birden fazla seçenek olabilir. Belirtilmemiş oda veya geçerlilik tüm odalara/dönemlere genişletilmez. Bu paketler OSM'deki breakfast=yes değerinden türetilmez, fiyat alanı yoktur. İzinli doğrulanmış veri sağlanmadan üretim paketi/filtre yayımlanmaz.

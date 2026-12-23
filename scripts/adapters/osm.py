@@ -64,6 +64,10 @@ def address_value(tags):
     # A postcode alone is not a useful street address.
     if not any(k!='addr:postcode' for k in keys):return None,[]
     return ', '.join(parts),keys
+# A service offered by a property is not a room tariff or a package.
+SERVICE_TAGS={'breakfast':{'yes','no'},'internet_access':{'yes','no','wlan'},'wheelchair':{'yes','no','limited'}}
+def service_tags(tags):
+    return {key:tags[key] for key,values in SERVICE_TAGS.items() if isinstance(tags.get(key),str) and tags[key] in values}
 def convert(e,p,index):
     t=e['tags'];pos=e if 'lat' in e else e.get('center',{})
     lat,lon=pos.get('lat'),pos.get('lon')
@@ -75,7 +79,7 @@ def convert(e,p,index):
     phone,phone_tags=pick(t,['contact:phone','phone'],phone_value)
     website,website_tags=pick(t,['contact:website','website'],website_value)
     src={'provider':'osm','url':f"https://www.openstreetmap.org/{e['type']}/{e['id']}",'license':'ODbL-1.0'}
-    return dict(id=f"osm:{e['type']}:{e['id']}",name=t['name'],type=accommodation_type(t),osm_tourism=t['tourism'],hotel_stars=hotel_stars(t,accommodation_type(t)),hotel_stars_source='osm:stars' if hotel_stars(t,accommodation_type(t)) else None,province=p['name'],district=district,address=address,lat=lat,lon=lon,location_status='source_unverified' if lat is not None else 'unknown',phone=phone,website=website,certificate_type=None,certificate_status=None,civilian_access='unknown',features=dict(parking=None,accessibility=None,family=None),source=src,last_verified=None,field_sources={'address':address_tags,'phone':phone_tags,'website':website_tags},district_assignment={'status':status,'boundary_distance_m':distance,'osm_declared_district':declared,'conflict':bool(declared and district and declared!=district)})
+    return dict(id=f"osm:{e['type']}:{e['id']}",name=t['name'],type=accommodation_type(t),osm_tourism=t['tourism'],hotel_stars=hotel_stars(t,accommodation_type(t)),hotel_stars_source='osm:stars' if hotel_stars(t,accommodation_type(t)) else None,province=p['name'],district=district,address=address,lat=lat,lon=lon,location_status='source_unverified' if lat is not None else 'unknown',phone=phone,website=website,certificate_type=None,certificate_status=None,civilian_access='unknown',features=dict(parking=None,accessibility=None,family=None),source=src,last_verified=None,field_sources={'address':address_tags,'phone':phone_tags,'website':website_tags},osm_services=service_tags(t) if accommodation_type(t)!='polisevi' else {},district_assignment={'status':status,'boundary_distance_m':distance,'osm_declared_district':declared,'conflict':bool(declared and district and declared!=district)})
 def annotate_duplicates(records):
     same=Counter((norm(x['name']),norm(x['district'] or '')) for x in records)
     for x in records:x['duplicate_review']=same[(norm(x['name']),norm(x['district'] or ''))]>1

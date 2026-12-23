@@ -1,7 +1,7 @@
 """Offline release-candidate report; never edits or publishes source data."""
 import argparse, hashlib, json, math, pathlib
 from collections import Counter, defaultdict
-from adapters.osm import norm
+from adapters.osm import norm,SERVICE_TAGS
 from validate import ROOT, P, validate, timestamp
 from candidate_paths import outside_data
 
@@ -59,12 +59,20 @@ def audit_documents(docs, baseline=None):
                         item={'id':r['id'],'field':field,'change':kind}
                         field_changes.append(item)
                         if kind=='lost':losses.append(item)
+                for key in SERVICE_TAGS:
+                    prev=old_r.get('osm_services',{}).get(key);curr=r.get('osm_services',{}).get(key)
+                    if prev!=curr:
+                        kind='added' if prev is None else 'lost' if curr is None else 'changed'
+                        item={'id':r['id'],'field':'osm_services.'+key,'change':kind}
+                        field_changes.append(item)
+                        if kind=='lost':losses.append(item)
                 move=precise_distance_m(r,old_r)
                 if fields and set(fields)<= {'lat','lon'} and move is not None and move<=ROUNDING_TOLERANCE_M:
                     rounding.append({'id':r['id'],'fields':fields,'distance_m':round(move,4)})
                 elif fields:changed.append({'id':r['id'],'fields':fields})
         review=[{'id':r['id'],'name':r['name'],'status':r['district_assignment']['status'],'distance_m':r['district_assignment']['boundary_distance_m']} for r in records if r['district_assignment']['status']!='polygon_match' or r['district_assignment']['conflict']]
         stats={'records':len(records),'missing':{k:sum(r.get(k) is None for r in records) for k in MISSING},'civilian_unknown':sum(r['civilian_access']=='unknown' for r in records),'types':dict(Counter(r['type'] for r in records)),'district_assignment':dict(Counter(r['district_assignment']['status'] for r in records)),'district_review':review,'same_name_district_groups':len(groups),'same_name_district_records':len(expected),'source_snapshot':doc.get('contact_source',{}).get('snapshot'),'retrieved_at':doc['retrieved_at'],'added_ids':sorted(ids-old) if has_baseline else [],'removed_ids':removed,'identity_field_changes':changed,'coordinate_rounding_only':rounding}
+        stats['service_tag_counts']={key:dict(Counter(r.get('osm_services',{}).get(key) for r in records if key in r.get('osm_services',{}))) for key in SERVICE_TAGS}
         stats['field_changes']=field_changes
         report['provinces'][code]=stats
         if losses:report['review_required'].append({'province':code,'reason':'source_field_loss','count':len(losses)})

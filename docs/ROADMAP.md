@@ -33,3 +33,8 @@
 - [ ] Kullanıcının mobil/masaüstü görünümü ve pilot onayı; ardından ilk yeni grup. Türkiye Atlası gerçek adaptör, rota ve favori taşıma ayrı onaylı PR.
 
 - [x] Ana görünümdeki uzun kaynak ve editoryal açıklamaları alt taraftaki kapalı veri/kaynak bölümüne taşı; gerçek hata ve örnek modu uyarısı kalır.
+
+- [x] Öğretmenevi türü seçildiğinde MEB resmî liste ve bağımsız rehber bağlantıları, ayrı kaynak/reuse statüsü.
+- [x] OSM tesis hizmet etiketleri adaptör, şema, aday fark kontrolü ve kart gösterimi; gerçek pilot kaynak koşusu ayrıca doğrulanacak.
+- [ ] MEB/bağımsız rehber için yazılı yeniden dağıtım izni ve sabit kimlikli tesis kaynağı; pilot boşluğunun doğrulanması, ayrı adaptör. Fiyat aktarılmaz.
+- [ ] İzinli veri ile oda türüne bağlı öğün/paket seçenekleri; kahvaltı sunulması ile pakete dahil olma ayrı tutulur.

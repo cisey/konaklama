@@ -1,7 +1,7 @@
 import sys,unittest,json
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
-from adapters.osm import phone_value,website_value,address_value,convert,accommodation_type,hotel_stars
+from adapters.osm import phone_value,website_value,address_value,convert,accommodation_type,hotel_stars,service_tags
 from adapters.official import links
 from boundaries import DistrictIndex,inside,source
 P=json.loads((Path(__file__).resolve().parents[1]/'data/provinces.json').read_text())
@@ -28,6 +28,10 @@ class Adapters(unittest.TestCase):
         for value in ('4.5','6','0','4;5',None):
             self.assertIsNone(hotel_stars({'tourism':'hotel','stars':value},'otel'))
         self.assertIsNone(hotel_stars({'tourism':'hotel','stars':'5'},'yurt'))
+    def test_service_tags_are_not_tariffs(self):
+        self.assertEqual(service_tags({'breakfast':'yes','internet_access':'wlan','wheelchair':'limited','meal_plan':'full_board','breakfast:included':'yes'}),{'breakfast':'yes','internet_access':'wlan','wheelchair':'limited'})
+        self.assertEqual(service_tags({'breakfast':'07:00-09:00','internet_access':'wifi;terminal','wheelchair':'maybe'}),{})
+        self.assertEqual(service_tags({'breakfast':'no'}),{'breakfast':'no'})
     def test_geometry(self):
         ring=[(0,0),(10,0),(10,10),(0,10),(0,0)]
         hole=[(2,2),(4,2),(4,4),(2,4),(2,2)]

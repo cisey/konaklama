@@ -64,6 +64,13 @@ class QualityReport(unittest.TestCase):
         self.assertIn('source_field_loss',[x['reason'] for x in report['review_required']])
         self.assertEqual(report['summary']['source_field_changes'],2)
         self.assertIn({'id':new['id'],'field':'website','change':'added'},report['provinces']['41']['field_changes'])
+    def test_service_loss_and_unknown(self):
+        changed=copy.deepcopy(self.docs);r=changed['41']['records'][0];r['osm_services']={'breakfast':'yes'}
+        report=audit_documents(changed,self.docs)
+        self.assertEqual(report['provinces']['41']['service_tag_counts']['breakfast'],{'yes':1})
+        self.assertEqual(report['summary']['source_field_changes'],1)
+        reversed_report=audit_documents(self.docs,changed)
+        self.assertIn('source_field_loss',[x['reason'] for x in reversed_report['review_required']])
     def test_snapshot_regression(self):
         changed=copy.deepcopy(self.docs)
         changed['41']['contact_source']['snapshot']='2025-01-01T00:00:00Z'

@@ -9,6 +9,10 @@ const count=require('../data/osm/41.json').records.length-require('../data/revie
   await ctx.route('https://tile.openstreetmap.org/**',r=>r.abort());
   const p=await ctx.newPage(),q=await ctx.newPage(),errors=[];
   for(const page of [p,q]){page.on('pageerror',e=>errors.push(e.message));await page.goto(base);await page.locator('#count').getByText(count+' OSM kaydı',{exact:true}).waitFor()}
+  await p.selectOption('#type','ogretmenevi');
+  assert.equal(await p.locator('#teacherLinks').getByRole('link',{name:'MEB öğretmenevi listesi ↗'}).getAttribute('href'),'https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx');
+  assert.equal(await p.locator('#teacherLinks').getByRole('link',{name:'Bağımsız rehber ↗'}).getAttribute('href'),'https://ogretmenevine.com/sehir/kocaeli');
+  await p.selectOption('#type','');assert.equal(await p.locator('#teacherLinks').isVisible(),false);
   const footer= p.locator('footer');
   for(const [name,href] of [['Projeler · Anasayfa','https://cisey.github.io/'],['Türkiye Atlası','https://cisey.github.io/turkiye-atlasi/'],['GitHub','https://github.com/cisey/konaklama']])assert.equal(await footer.getByRole('link',{name,exact:true}).getAttribute('href'),href);
   await p.click('#theme');assert.equal(await p.locator('html').getAttribute('data-theme'),'dark');

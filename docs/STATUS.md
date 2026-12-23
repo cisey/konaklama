@@ -70,3 +70,6 @@
 ## Mobil bilgi alanı sadeleştirmesi — 23.12.2026
 
 Normal OSM liste/harita görünümünde iki geniş bilgi kutusu kaldırıldı; kaynak ve editoryal açıklamalar alt kısımdaki varsayılan kapalı Veri bilgisi ve resmî kaynaklar bölümüne taşındı. Hata, boş veri, demo ve favori uyarıları gerektiğinde görünür kalır. Polisevleri özel araştırması ve veri güncellemesi kullanıcı yeniden istemedikçe askıda; mevcut editoryal hariç tutma ve favoriler korunur. Tesis JSON, kapsam, diğer atlaslar ve main değişmedi.
+
+## Öğretmenevi kapsamı ve hizmet alanları — 23.12.2026
+MEB pilot listesinde beşer kurum, mevcut OSM'de birer aday. Bağımsız Öğretmenevine.com kullanım şartı toplu otomatik çekimi ve izinsiz yeniden yayımı yasaklıyor; sadece iki pilot şehir bağlantısı. MEB ve rehberden veri/fiyat kopyalanmadı. OSM breakfast/internet_access/wheelchair allowlist'i ile tesis düzeyinde hizmet adayı, şema ve kalite fark kontrolü; kahvaltının odaya dahil olduğu varsayılmaz. Gelecek oda/paket sözleşmesi DATA.md'de. Öğretmenevi filtresi seçildiğinde kaynak bağlantıları görünür. Polisevleri askıda. 31 yerel test ve mevcut şema kontrolü başarılı; yalnız pilot OSM aday yenilemesi planlanıyor, aday çıktı doğrudan yayımlanmayacak.
