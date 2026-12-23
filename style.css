@@ -6,7 +6,7 @@ html[data-theme=dark]{color-scheme:dark;--bg:#0b0f17;--card:#141b29;--card2:#1c2
 
 .pagination{display:flex;flex-direction:column;align-items:center;gap:8px;padding:8px 0}.pagination button{width:min(100%,360px)}.card[tabindex="-1"]{scroll-margin-top:12px}
 
-#reviewNotice p{margin:0 0 4px}
+#reviewNotice{border-top:1px solid var(--line);padding:8px 0;margin:8px 0;font-size:13px}#reviewNotice p{margin:0 0 4px}
 
 .project-footer-links{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 16px;margin-top:6px}.project-footer-links a{font-weight:600;text-decoration:none}.project-footer-links a:hover{text-decoration:underline}
 .storage-status{margin:8px 0;color:var(--ink);background:var(--soft);padding:8px 12px;border-radius:8px}

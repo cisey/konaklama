@@ -10,3 +10,5 @@
 - Veri güncellemesi ayrı aday dizininde, kaynak lisansı ve anlık görüntü kontrolü, şema ve baz karşılaştırmasıyla yapılır. İstisnaları incelemeden üretim JSON'una aktarma.
 - Her anlamlı iş paketi sonunda STATUS.md'ye gerçek değişiklik, kanıt/commit veya Actions bağlantısı, kalan riskleri ekle. ROADMAP.md'de yalnız doğrulanan işi tamamlandı işaretle. PROJECT_GUIDE.md'deki geçerli kısa devir özetini gerektiğinde güncelle. Kullanıcının hatırlatmasını bekleme.
 - Sonuç bildirirken yapılan işi, eksikleri ve varsa yeni kararı açıkça belirt; test geçmediyse veya henüz çalışmadıysa bunu geçilmiş gibi sunma.
+
+- Polisevleri özel kaynak araştırması, doğrulaması ve veri güncellemesi kullanıcı yeniden açıkça istemedikçe yapılmaz; mevcut editoryal hariç tutma/favori kimliği korunur.

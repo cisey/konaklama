@@ -66,3 +66,7 @@
 ## Genişleme öncesi entegrasyon ve arayüz denetimi — 23.12.2026
 
 [INTEGRATION_AUDIT.md](INTEGRATION_AUDIT.md) ayrıntıları. Türkiye Atlası aktif c50fef7 ve diğer atlaslar salt okunur incelendi. Nötr açık/koyu renkler, kompakt kart, masaüstü sağ harita, iki sayfada ortak footer, Web Locks ile favori veri kaybı engeli, bozuk depoda yazma koruması, il/katman şema kontrolü. Ayrı yayın kapalı entegrasyon provası 170 ham / 169 aday / 0 doğrulanmış rota hedefi; 29 yerel birim testi, JS sözdizimi ve önizleme üretimi başarılı. Yerel Chromium binary eksik; tam tarayıcı testi Actions ile. Canlı tesis JSON, main ve diğer atlaslar değiştirilmedi.
+
+## Mobil bilgi alanı sadeleştirmesi — 23.12.2026
+
+Normal OSM liste/harita görünümünde iki geniş bilgi kutusu kaldırıldı; kaynak ve editoryal açıklamalar alt kısımdaki varsayılan kapalı Veri bilgisi ve resmî kaynaklar bölümüne taşındı. Hata, boş veri, demo ve favori uyarıları gerektiğinde görünür kalır. Polisevleri özel araştırması ve veri güncellemesi kullanıcı yeniden istemedikçe askıda; mevcut editoryal hariç tutma ve favoriler korunur. Tesis JSON, kapsam, diğer atlaslar ve main değişmedi.

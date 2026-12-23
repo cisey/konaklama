@@ -22,7 +22,7 @@
 - [x] Dinamik il seçici ve veri/demosu olmayan il davranışı (test verisi; yeni il çekilmedi).
 - [x] Bölgesel PBF'de ilk aday çıkarım kodu, pilot kapsam filtresi, kaynak checksum ve geometri güvenliği; sentetik testler başarılı.
 - [x] Gerçek Marmara pilot aday çekimi sayı ve baz farkı: 170/170 eşleşme, 0 yeni/silinen, 14 santimetre düzeyi yuvarlama. [Actions #24](https://github.com/cisey/konaklama/actions/runs/51313948071); canlı veri değişmedi. Bölge ölçeği süre/pik hacim ölçümü genişleme öncesi halen açık.
-- [ ] Polisevleri için ayrıca kaynak/erişim araştırması (kullanıcı talebiyle sonraya bırakıldı).
+- [ ] Polisevleri için ayrıca kaynak/erişim araştırması — ASKIDA; kullanıcı açıkça tekrar istemeden çalışma yapılmayacak.
 
 - [x] Marmara kaynak planı, tek/çok il kapsam kapısı, seçili aday + tüm baz kimlik denetimi ve çıkarım metrikleri; 20 yerel birim testi, önceki gerçek aday JSON ile 100 + 70 kapsam denetimi.
 - [ ] Yeni yapılandırma ile onaylı ilk büyük grubun gerçek PBF koşusu ve toplam ağ/disk/RAM/süre ölçümü (henüz yapılmadı).
@@ -31,3 +31,5 @@
 
 - [x] Türkiye Atlası aktif okuyucu/hedef sözleşme farkları belgelenip yayın kapalı ODbL aday köprü provası hazırlandı; 169 aday/0 rota hedefi. Tema/footer uyumu ve çoklu sekme favori güvenliği uygulandı.
 - [ ] Kullanıcının mobil/masaüstü görünümü ve pilot onayı; ardından ilk yeni grup. Türkiye Atlası gerçek adaptör, rota ve favori taşıma ayrı onaylı PR.
+
+- [x] Ana görünümdeki uzun kaynak ve editoryal açıklamaları alt taraftaki kapalı veri/kaynak bölümüne taşı; gerçek hata ve örnek modu uyarısı kalır.

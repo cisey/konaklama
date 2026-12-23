@@ -102,3 +102,5 @@ Bölge seçimi `data/regions.json`, plan ve kapsam kontrolü `scripts/regions.py
 ### Genişleme öncesi uyumluluk denetimi
 
 [INTEGRATION_AUDIT.md](INTEGRATION_AUDIT.md): Türkiye Atlası salt okunur sözleşme farkları ve çözüm. Ortak nötr temalar, footer, masaüstü yan harita, favori çoklu sekme kilidi; aday köprü 170 ham/169 aday/0 doğrulanmış rota. Türkiye Atlası entegrasyonu gerçekleşmedi, yalnız yerel prova. Kullanıcı pilot onayı bekleniyor.
+
+23.12.2026 kullanıcı kararı: Polisevleri çalışmaları tekrar açıkça istenene kadar askıda. Mevcut editoryal hariç tutma korunur. Normal ana görünümde uzun veri açıklamaları yok; sayfa altındaki kapalı Veri bilgisi ve resmî kaynaklar bölümünde okunabilir.
