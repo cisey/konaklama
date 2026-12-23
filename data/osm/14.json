@@ -1,0 +1,2588 @@
+{
+  "schema_version": 1,
+  "province_code": "14",
+  "province": "Bolu",
+  "dataset": "osm",
+  "district_source": {
+    "provider": "topografya-osm",
+    "version": "v2026.10.0",
+    "license": "ODbL-1.0",
+    "url": "https://github.com/topografya/veri/blob/v2026.10.0/sinirlar/ilce/14.topo.json"
+  },
+  "retrieved_at": "2026-12-23T03:02:50Z",
+  "contact_source": {
+    "provider": "osm-france-extract",
+    "url": "https://download.openstreetmap.fr/extracts/europe/turkey/black_sea.osm.pbf",
+    "license": "ODbL-1.0",
+    "snapshot": "2026-12-23T03:02:50Z"
+  },
+  "extraction_source": {
+    "provider": "osm-france-extract",
+    "url": "https://download.openstreetmap.fr/extracts/europe/turkey/black_sea.osm.pbf",
+    "license": "ODbL-1.0",
+    "snapshot": "2026-12-23T03:02:50Z",
+    "pbf_md5": "fb66258cebc2c39b5355414743e21726",
+    "geometry": "node_or_complete_bbox_center"
+  },
+  "records": [
+    {
+      "id": "osm:node:10207215998",
+      "name": "Palaz Otel & Restaurant",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Göynük",
+      "address": null,
+      "lat": 40.2440167,
+      "lon": 30.8128019,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/10207215998",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 8879.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:10914390905",
+      "name": "Bolu Evim Otel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": "Borazanlar mah değerli sokak no:1, 14100, Bolu, Türkiye, 1, 14100",
+      "lat": 40.7300442,
+      "lon": 31.5895945,
+      "location_status": "source_unverified",
+      "phone": "+905305236563",
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/10914390905",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 9488.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:11016661705",
+      "name": "Yeniçağa Öğretmenevi",
+      "type": "ogretmenevi",
+      "osm_tourism": "guest_house",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Yeniçağa",
+      "address": "Hükümet Meydanı, 7, 14650",
+      "lat": 40.7711865,
+      "lon": 32.0322957,
+      "location_status": "source_unverified",
+      "phone": "+903743414707",
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/11016661705",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1641.7,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:11016789506",
+      "name": "Yeniçağa Aşçılar",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Yeniçağa",
+      "address": null,
+      "lat": 40.7728472,
+      "lon": 32.0392507,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/11016789506",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1903.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:11017292709",
+      "name": "Gölpark Otel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Yeniçağa",
+      "address": "30. Sokak, 14650",
+      "lat": 40.7721844,
+      "lon": 32.0311329,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/11017292709",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [
+          "addr:street",
+          "addr:postcode"
+        ],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1730.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:11073919505",
+      "name": "Sefa Green Hotel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": null,
+      "lat": 40.6884296,
+      "lon": 31.6202022,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/11073919505",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 9228.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:11119139795",
+      "name": "KYK Abant Öğrenci Yurdu",
+      "type": "yurt",
+      "osm_tourism": "hostel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": "Kültür, Öksüz Tekke Sokak, 14300",
+      "lat": 40.7402758,
+      "lon": 31.6017802,
+      "location_status": "source_unverified",
+      "phone": "+903742701235",
+      "website": "https://gsb.gov.tr/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/11119139795",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 9200.9,
+        "osm_declared_district": "Merkez",
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:11999351969",
+      "name": "Ayıkayası Kamp Yeri",
+      "type": "kamp",
+      "osm_tourism": "camp_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": null,
+      "lat": 40.9129757,
+      "lon": 31.6928697,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/11999351969",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {
+        "internet_access": "wlan"
+      },
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 561.0,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:12462646584",
+      "name": "Kartaltepe Boutique Hotel",
+      "type": "butik",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": "Kartalkaya Yolu Uzeri 2. km Saraycik Koyu Merkez 14100, Kartalkaya Yolu Üzeri D:2",
+      "lat": 40.7356349,
+      "lon": 31.7428575,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": "https://kartaltepeotel.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/12462646584",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood"
+        ],
+        "phone": [],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 11562.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:13025624801",
+      "name": "Aladag, Genclik Kampi",
+      "type": "kamp",
+      "osm_tourism": "camp_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": null,
+      "lat": 40.6019305,
+      "lon": 31.6734811,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/13025624801",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1523.6,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:13839364911",
+      "name": "Narven Termal Kasaba",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": null,
+      "lat": 40.6929607,
+      "lon": 31.6711784,
+      "location_status": "source_unverified",
+      "phone": "4446414",
+      "website": "https://narven.com.tr/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/13839364911",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_services": {
+        "internet_access": "yes"
+      },
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 7992.9,
+        "osm_declared_district": "Merkez",
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:14211947202",
+      "name": "Smart Life",
+      "type": "apart",
+      "osm_tourism": "apartment",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": null,
+      "lat": 40.7268541,
+      "lon": 31.6211673,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/14211947202",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 11399.7,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:14230499701",
+      "name": "Astra Dasistanbul Siteleri",
+      "type": "apart",
+      "osm_tourism": "apartment",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": null,
+      "lat": 40.7345961,
+      "lon": 31.5645866,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/14230499701",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 8062.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:14242422001",
+      "name": "TOKİ Bolu",
+      "type": "apart",
+      "osm_tourism": "apartment",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": null,
+      "lat": 40.7668691,
+      "lon": 31.6220773,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/14242422001",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 8751.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:14455799983",
+      "name": "Bi'Çiftlik",
+      "type": "karavan",
+      "osm_tourism": "caravan_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": null,
+      "lat": 40.7033465,
+      "lon": 31.5073963,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/14455799983",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 9318.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:2405835153",
+      "name": "Özcan Alabalık",
+      "type": "motel",
+      "osm_tourism": "motel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": null,
+      "lat": 40.6426649,
+      "lon": 31.7635971,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/2405835153",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2193.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:2893828823",
+      "name": "HighWay Hotel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": "Anadolu Otoyolu",
+      "lat": 40.7230604,
+      "lon": 31.4638479,
+      "location_status": "source_unverified",
+      "phone": "+903742501080",
+      "website": "https://www.highwayotel.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/2893828823",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [
+          "addr:street"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_services": {
+        "wheelchair": "yes"
+      },
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 5660.3,
+        "osm_declared_district": "Merkez",
+        "conflict": false
+      },
+      "duplicate_review": true
+    },
+    {
+      "id": "osm:node:3813447329",
+      "name": "Otel 14",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": null,
+      "lat": 40.7317852,
+      "lon": 31.6094204,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/3813447329",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 10332.4,
+        "osm_declared_district": "Merkez",
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:4310331690",
+      "name": "Bürnük Göleti",
+      "type": "kamp",
+      "osm_tourism": "camp_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Mengen",
+      "address": null,
+      "lat": 40.977275,
+      "lon": 32.2190248,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/4310331690",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 8440.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:4405772389",
+      "name": "Hindiba Doğa Evi",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Mengen",
+      "address": "Yedigöller Yolu",
+      "lat": 40.9908047,
+      "lon": 32.0434797,
+      "location_status": "source_unverified",
+      "phone": "+903743563138",
+      "website": "https://www.hindibadogaevi.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/4405772389",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [
+          "addr:street"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2908.0,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:4418503599",
+      "name": "Yedigöller Kamp Alanı",
+      "type": "kamp",
+      "osm_tourism": "camp_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": null,
+      "lat": 40.9420086,
+      "lon": 31.7474175,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/4418503599",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 445.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:5617667622",
+      "name": "Kaya Green Park",
+      "type": "kamp",
+      "osm_tourism": "camp_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Gerede",
+      "address": null,
+      "lat": 40.6087208,
+      "lon": 32.2537213,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/5617667622",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 4494.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:6924401785",
+      "name": "Lagoon Palace Spa Otel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": null,
+      "lat": 40.6522459,
+      "lon": 31.8153804,
+      "location_status": "source_unverified",
+      "phone": "+905492001414",
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/6924401785",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [
+          "phone"
+        ],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 4657.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": true
+    },
+    {
+      "id": "osm:node:7023095986",
+      "name": "Lagoon Palace Spa Otel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": null,
+      "lat": 40.6522138,
+      "lon": 31.8153978,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/7023095986",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 4655.6,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": true
+    },
+    {
+      "id": "osm:node:8044599961",
+      "name": "Abant İzzet Baysal Üniversitesi Lojmanları",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": null,
+      "lat": 40.7172542,
+      "lon": 31.5177636,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/8044599961",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 8311.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:8810980479",
+      "name": "Seben Belediyesi Kadın Dinlenme Evi",
+      "type": "hostel",
+      "osm_tourism": "hostel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Seben",
+      "address": null,
+      "lat": 40.40732,
+      "lon": 31.5711575,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/8810980479",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 9174.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:1005926165",
+      "name": "KYK Hayreddin Tokadi Yurdu",
+      "type": "yurt",
+      "osm_tourism": "hostel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": null,
+      "lat": 40.7109548,
+      "lon": 31.5094724,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1005926165",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 8632.0,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": true
+    },
+    {
+      "id": "osm:way:1005926166",
+      "name": "KYK Hayreddin Tokadi Yurdu",
+      "type": "yurt",
+      "osm_tourism": "hostel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": null,
+      "lat": 40.7106407,
+      "lon": 31.5106147,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1005926166",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 8707.0,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": true
+    },
+    {
+      "id": "osm:way:1005926176",
+      "name": "KYK Seyyide Nefise Yurt Müdürlüğü",
+      "type": "yurt",
+      "osm_tourism": "hostel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": "Karaköy, 15 Temmuz Demokrasi Bulvarı, 76, 14030",
+      "lat": 40.7179479,
+      "lon": 31.5304493,
+      "location_status": "source_unverified",
+      "phone": "+903742534205",
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1005926176",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 8769.5,
+        "osm_declared_district": "Merkez",
+        "conflict": false
+      },
+      "duplicate_review": true
+    },
+    {
+      "id": "osm:way:1005926177",
+      "name": "KYK Seyyide Nefise Yurt Müdürlüğü",
+      "type": "yurt",
+      "osm_tourism": "hostel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": "Karaköy, 15 Temmuz Demokrasi Bulvarı, 76, 14030",
+      "lat": 40.7181671,
+      "lon": 31.530886,
+      "location_status": "source_unverified",
+      "phone": "+903742534205",
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1005926177",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 8761.2,
+        "osm_declared_district": "Merkez",
+        "conflict": false
+      },
+      "duplicate_review": true
+    },
+    {
+      "id": "osm:way:1005926178",
+      "name": "KYK Seyyide Nefise Yurt Müdürlüğü",
+      "type": "yurt",
+      "osm_tourism": "hostel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": "Karaköy, 15 Temmuz Demokrasi Bulvarı, 76, 14030",
+      "lat": 40.7175009,
+      "lon": 31.5309728,
+      "location_status": "source_unverified",
+      "phone": "+903742534205",
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1005926178",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 8832.0,
+        "osm_declared_district": "Merkez",
+        "conflict": false
+      },
+      "duplicate_review": true
+    },
+    {
+      "id": "osm:way:1057691362",
+      "name": "KYK Seyyide Nefise Yurt Müdürlüğü",
+      "type": "yurt",
+      "osm_tourism": "hostel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": "Karaköy, 15 Temmuz Demokrasi Bulvarı, 76, 14030",
+      "lat": 40.7182529,
+      "lon": 31.5315453,
+      "location_status": "source_unverified",
+      "phone": "+903742534205",
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1057691362",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 8773.9,
+        "osm_declared_district": "Merkez",
+        "conflict": false
+      },
+      "duplicate_review": true
+    },
+    {
+      "id": "osm:way:1326125421",
+      "name": "V Orman Otel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Mudurnu",
+      "address": null,
+      "lat": 40.5291029,
+      "lon": 31.0490148,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1326125421",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 6289.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:1326136746",
+      "name": "V Orman Suit",
+      "type": "pansiyon",
+      "osm_tourism": "guest_house",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Mudurnu",
+      "address": null,
+      "lat": 40.5290672,
+      "lon": 31.0504295,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1326136746",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 6394.8,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:1469184055",
+      "name": "Kartal Otel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": null,
+      "lat": 40.589327,
+      "lon": 31.8067087,
+      "location_status": "source_unverified",
+      "phone": "+903742345005",
+      "website": "https://kartalotel.com",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1469184055",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 385.6,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:181651576",
+      "name": "Hotel Esentepe",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Gerede",
+      "address": null,
+      "lat": 40.8045586,
+      "lon": 32.1925064,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/181651576",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 4540.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:183927772",
+      "name": "Abant İzzet Baysal Üniversitesi Sosyal Tesisleri",
+      "type": "sosyal_tesis",
+      "osm_tourism": "motel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": null,
+      "lat": 40.7173231,
+      "lon": 31.5186579,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/183927772",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 8341.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:268551512",
+      "name": "Gazelle Resort Spa Hotel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": null,
+      "lat": 40.6825847,
+      "lon": 31.6303232,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": "https://gazelleresort.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/268551512",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 8597.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:459577121",
+      "name": "Sarot Termal Otel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Mudurnu",
+      "address": null,
+      "lat": 40.5978928,
+      "lon": 31.0065399,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/459577121",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 8134.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:484589734",
+      "name": "Sarot Termal Tatil Köyü",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Mudurnu",
+      "address": null,
+      "lat": 40.5891718,
+      "lon": 31.0125635,
+      "location_status": "source_unverified",
+      "phone": "+903744245050",
+      "website": "https://sarottatilkoyu.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/484589734",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 9213.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:500975310",
+      "name": "Hampton by Hilton Bolu",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": 4,
+      "hotel_stars_source": "osm:stars",
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": "Eski Istanbul Caddesi, 73, 14100",
+      "lat": 40.7312574,
+      "lon": 31.5684891,
+      "location_status": "source_unverified",
+      "phone": "+903742545000",
+      "website": "https://www.hilton.com/en/hotels/kcobohx-hampton-bolu/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/500975310",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_services": {
+        "internet_access": "yes",
+        "wheelchair": "yes"
+      },
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 8535.2,
+        "osm_declared_district": "Merkez",
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:534491007",
+      "name": "Öğretmen Evi",
+      "type": "ogretmenevi",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": null,
+      "lat": 40.7394178,
+      "lon": 31.6127623,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/534491007",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 9906.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:590881677",
+      "name": "Karpalas City Hotel & SPA",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": null,
+      "lat": 40.7285467,
+      "lon": 31.5534742,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/590881677",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 8367.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:601490845",
+      "name": "Koru Hotel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": "Düzce Bolu Yolu",
+      "lat": 40.7240055,
+      "lon": 31.4380206,
+      "location_status": "source_unverified",
+      "phone": "+903742252290",
+      "website": "http://www.koruhotel.com.tr/bolu/tr/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/601490845",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [
+          "addr:street"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 3564.7,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:625574217",
+      "name": "Çamlıçeşme Hotel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": null,
+      "lat": 40.7295887,
+      "lon": 31.5464183,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/625574217",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 8107.6,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:629116401",
+      "name": "HighWay Hotel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": null,
+      "lat": 40.723085,
+      "lon": 31.4637627,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/629116401",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 5652.6,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": true
+    },
+    {
+      "id": "osm:way:659388861",
+      "name": "Soylu Otel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": null,
+      "lat": 40.7367845,
+      "lon": 31.5908709,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/659388861",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 8929.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:701717251",
+      "name": "Gaye Otel",
+      "type": "motel",
+      "osm_tourism": "motel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": null,
+      "lat": 40.7115054,
+      "lon": 31.5694397,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/701717251",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 10582.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:839638512",
+      "name": "Seben Belediyesi Butik Otel",
+      "type": "butik",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Seben",
+      "address": null,
+      "lat": 40.408785,
+      "lon": 31.573439,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/839638512",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 9248.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:839638546",
+      "name": "Seben Belediyesi Konuk Evi",
+      "type": "misafirhane",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Seben",
+      "address": null,
+      "lat": 40.4098354,
+      "lon": 31.5721562,
+      "location_status": "source_unverified",
+      "phone": "+903744113180",
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/839638546",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [
+          "phone"
+        ],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 9094.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:839792757",
+      "name": "Remay Otel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Merkez",
+      "address": null,
+      "lat": 40.7335119,
+      "lon": 31.5984942,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/839792757",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 9602.8,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:892712488",
+      "name": "Aşçılık Lisesi Pansiyonu",
+      "type": "hostel",
+      "osm_tourism": "hostel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Mengen",
+      "address": null,
+      "lat": 40.9463667,
+      "lon": 32.0730229,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/892712488",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 6990.8,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:893131854",
+      "name": "Mahir Otel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Mengen",
+      "address": null,
+      "lat": 40.9387345,
+      "lon": 32.0707061,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/893131854",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 7856.8,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:905383053",
+      "name": "Anakamp",
+      "type": "kamp",
+      "osm_tourism": "camp_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Mudurnu",
+      "address": null,
+      "lat": 40.4573508,
+      "lon": 31.2822851,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/905383053",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 11987.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:96686631",
+      "name": "Abant Köşk Hotel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Mudurnu",
+      "address": null,
+      "lat": 40.6010743,
+      "lon": 31.2753973,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/96686631",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1800.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:96686769",
+      "name": "Büyük Abant Hotel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Mudurnu",
+      "address": null,
+      "lat": 40.6124337,
+      "lon": 31.2826235,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/96686769",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 458.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:96686793",
+      "name": "Abant Palace Hotel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Bolu",
+      "district": "Mudurnu",
+      "address": null,
+      "lat": 40.6110015,
+      "lon": 31.2749466,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/96686793",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 725.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    }
+  ]
+}

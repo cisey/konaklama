@@ -74,3 +74,6 @@
 
 - [x] Kullanıcı kalan 70 il için toplu kapsam/yayın onayı verdi.
 - [ ] Ulusal aday ve birleşik kalite kontrolü, staged commit, pilot QA/Pages.
+
+- [x] 81 il aday veri toplama, kalite kapısı ve hash bağlı staged aktarım (10274 ham kayıt); yayın öncesi CI.
+- [ ] Pilot ref ve Pages yayın doğrulaması, gerçek cihaz ve saha teyidi.

@@ -103,3 +103,19 @@ Grup 02 aktarım dersi: 2,59 MB İstanbul JSON dosyasını minify veya parçalı
 Ege 01 dersi: ikinci bölge kaynak adı `aegean` doğrulandı; seçili il poligonları ve ayrı ODbL kaynak bölgesi aynı adaptörle çalıştı. 90.628.927 bayt PBF, 3,43 s indirme, 3,10 s tags-filter (1.507.420 KiB), 2,469 s Python / 42.044 KiB. 1968 aday ve 0 engel. En büyük il 1132 kayıt, 2108 İstanbul ölçek kanıtının altında; yeni ölçek testi yalnız yeni rekor/belirgin risk durumunda. İzinli OSM alanlarının seyrekliği il bazında ölçülür, eksik alanlar uydurulmaz.
 
 Ulusal toplu koşu: `national_rollout.py` 81 il kodunun tam ve tekrarsız kapsamını kontrol eder; her bölge ayrı aday/manifest/rapor artefaktı, mevcut Ege artefaktı yeniden kullanılır. Kaynak slug alt çizgi desteği OSM France resmi dizinindeki central_anatolia, black_sea, eastern_anatolia ve southeastern_anatolia adları için, yol ayracı yasak. Aday ve mevcut baz SHA, kaynak/boundary doğrulaması, birleşik audit/global ID, tam üretim audit, Git hash köprü ve UI kapıları. Geçici staging dalı yalnız bütün kontroller geçerse; pilot ref ayrı doğrulanarak güncellenir. Main ve diğer atlaslar değişmez.
+
+
+### 81 il — toplu kontrollü aktarım
+
+Kullanıcının toplu kapsam/yayın onayıyla 81 il adayları doğrulandı. 10274 ham, 10273 görünür kaynak adayı; 657 mükerrer çift, 196 ilçe uyarısı, 0 sert engel. Mevcut 11 ilin kaynak baytları korunur. Kaynaklar ODbL, saha doğrulanmadı; askerî konaklama kapsam dışı, polisevi çalışması askıda. [Toplu koşu](https://github.com/cisey/konaklama/actions/runs/51429935271). Staged commit gerçek pilot ref onayı ve Pages sonucuna kadar yayında değildir.
+
+| Bölge | Yeni kaynak adayı | İlçe uyarısı | Mükerrer çift |
+|---|---:|---:|---:|
+| Ege | 1968 | 64 | 90 |
+| Akdeniz | 2669 | 34 | 216 |
+| İç Anadolu | 1021 | 8 | 44 |
+| Karadeniz | 741 | 15 | 28 |
+| Doğu Anadolu | 284 | 2 | 10 |
+| Güneydoğu Anadolu | 239 | 7 | 2 |
+
+Birleşik kalite raporu SHA-256: `52c2946ad02b1588551cec9341cfc13cb993c03f117efc2996fde53fb1a887da`.

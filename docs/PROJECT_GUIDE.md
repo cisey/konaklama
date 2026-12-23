@@ -141,3 +141,19 @@ Tesis olanağı seçicisi: Wi-Fi, genel internet (Wi-Fi dahil), tam/sınırlı s
 **Ege sonuç:** 1968 aday / 8 il, 0 sert engel, 90 mükerrer çift, 64 ilçe uyarısı. Aday ve 11 baz hash'leri doğrulandı, promote dry run başarılı. 90,6 MB PBF / ~1,44 GiB pik RSS. [Actions 51427422819](https://github.com/cisey/konaklama/actions/runs/51427422819), ayrıntı STATUS.md. Ayrı yayın onayı bekleniyor; mevcut 11 il ve diğer atlaslar değişmedi.
 
 **Güncel iş:** Kullanıcı kalan 70 il için toplu aday ve kaliteye bağlı pilot yayın onayı verdi. Ege yeniden indirilmez; beş bölge paralel aday çıkarım, ulusal birleşik rapor ve 81 il QA. `national-rollout.yml` sadece tek seferli açık commit koşusunda. Üretim ref şimdilik 11 il, main ve Türkiye Atlası değişmez.
+
+
+### 81 il — toplu kontrollü aktarım
+
+Kullanıcının toplu kapsam/yayın onayıyla 81 il adayları doğrulandı. 10274 ham, 10273 görünür kaynak adayı; 657 mükerrer çift, 196 ilçe uyarısı, 0 sert engel. Mevcut 11 ilin kaynak baytları korunur. Kaynaklar ODbL, saha doğrulanmadı; askerî konaklama kapsam dışı, polisevi çalışması askıda. [Toplu koşu](https://github.com/cisey/konaklama/actions/runs/51429935271). Staged commit gerçek pilot ref onayı ve Pages sonucuna kadar yayında değildir.
+
+| Bölge | Yeni kaynak adayı | İlçe uyarısı | Mükerrer çift |
+|---|---:|---:|---:|
+| Ege | 1968 | 64 | 90 |
+| Akdeniz | 2669 | 34 | 216 |
+| İç Anadolu | 1021 | 8 | 44 |
+| Karadeniz | 741 | 15 | 28 |
+| Doğu Anadolu | 284 | 2 | 10 |
+| Güneydoğu Anadolu | 239 | 7 | 2 |
+
+Birleşik kalite raporu SHA-256: `52c2946ad02b1588551cec9341cfc13cb993c03f117efc2996fde53fb1a887da`.

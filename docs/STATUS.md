@@ -173,3 +173,19 @@ Kullanıcı Ege'nin sekiz ilinde aday toplama onayı verdi: Afyonkarahisar (03),
 ### Kullanıcı toplu kapsam onayı
 
 Kullanıcı kalan işleri tek tek onay istemeden tamamlamamızı istedi. Bu onay yalnız mevcut ODbL konaklama kapsamının 81 ile aday toplama ve kalite kapısından geçen yayın aktarımı içindir. Main, Türkiye Atlası ve diğer depolar değişmeyecek; askerî konaklama kapsam dışı, polisevi çalışması askıda. Ege artefaktı yeniden kullanılır, diğer beş bölgede bir PBF/region, 62 yeni il ve sekiz Ege adayı; ulusal birleşik denetim, eski 11 il hash kontrolü, tek staging ve ref doğrulaması. Başarısız kalite kapısı yayın engelidir.
+
+
+### 81 il — toplu kontrollü aktarım
+
+Kullanıcının toplu kapsam/yayın onayıyla 81 il adayları doğrulandı. 10274 ham, 10273 görünür kaynak adayı; 657 mükerrer çift, 196 ilçe uyarısı, 0 sert engel. Mevcut 11 ilin kaynak baytları korunur. Kaynaklar ODbL, saha doğrulanmadı; askerî konaklama kapsam dışı, polisevi çalışması askıda. [Toplu koşu](https://github.com/cisey/konaklama/actions/runs/51429935271). Staged commit gerçek pilot ref onayı ve Pages sonucuna kadar yayında değildir.
+
+| Bölge | Yeni kaynak adayı | İlçe uyarısı | Mükerrer çift |
+|---|---:|---:|---:|
+| Ege | 1968 | 64 | 90 |
+| Akdeniz | 2669 | 34 | 216 |
+| İç Anadolu | 1021 | 8 | 44 |
+| Karadeniz | 741 | 15 | 28 |
+| Doğu Anadolu | 284 | 2 | 10 |
+| Güneydoğu Anadolu | 239 | 7 | 2 |
+
+Birleşik kalite raporu SHA-256: `52c2946ad02b1588551cec9341cfc13cb993c03f117efc2996fde53fb1a887da`.

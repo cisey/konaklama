@@ -20,6 +20,124 @@
         "34",
         "39"
       ]
+    },
+    "aegean": {
+      "provider": "osm-france-extract",
+      "label": "Ege",
+      "license": "ODbL-1.0",
+      "source_slug": "aegean",
+      "approved_provinces": [
+        "03",
+        "09",
+        "20",
+        "35",
+        "43",
+        "45",
+        "48",
+        "64"
+      ]
+    },
+    "mediterranean": {
+      "provider": "osm-france-extract",
+      "label": "Akdeniz",
+      "license": "ODbL-1.0",
+      "source_slug": "mediterranean",
+      "approved_provinces": [
+        "01",
+        "07",
+        "15",
+        "31",
+        "32",
+        "33",
+        "46",
+        "80"
+      ]
+    },
+    "central_anatolia": {
+      "provider": "osm-france-extract",
+      "label": "İç Anadolu",
+      "license": "ODbL-1.0",
+      "source_slug": "central_anatolia",
+      "approved_provinces": [
+        "06",
+        "18",
+        "26",
+        "38",
+        "40",
+        "42",
+        "50",
+        "51",
+        "58",
+        "66",
+        "68",
+        "70",
+        "71"
+      ]
+    },
+    "black_sea": {
+      "provider": "osm-france-extract",
+      "label": "Karadeniz",
+      "license": "ODbL-1.0",
+      "source_slug": "black_sea",
+      "approved_provinces": [
+        "05",
+        "08",
+        "14",
+        "19",
+        "28",
+        "29",
+        "37",
+        "52",
+        "53",
+        "55",
+        "57",
+        "60",
+        "61",
+        "67",
+        "69",
+        "74",
+        "78",
+        "81"
+      ]
+    },
+    "eastern_anatolia": {
+      "provider": "osm-france-extract",
+      "label": "Doğu Anadolu",
+      "license": "ODbL-1.0",
+      "source_slug": "eastern_anatolia",
+      "approved_provinces": [
+        "04",
+        "12",
+        "13",
+        "23",
+        "24",
+        "25",
+        "30",
+        "36",
+        "44",
+        "49",
+        "62",
+        "65",
+        "75",
+        "76"
+      ]
+    },
+    "southeastern_anatolia": {
+      "provider": "osm-france-extract",
+      "label": "Güneydoğu Anadolu",
+      "license": "ODbL-1.0",
+      "source_slug": "southeastern_anatolia",
+      "approved_provinces": [
+        "02",
+        "21",
+        "27",
+        "47",
+        "56",
+        "63",
+        "72",
+        "73",
+        "79"
+      ]
     }
   }
 }

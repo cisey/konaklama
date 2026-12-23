@@ -288,5 +288,1660 @@
     "osm_available": true,
     "demo_available": false,
     "review_available": false
+  },
+  "01": {
+    "name": "Adana",
+    "districts": [
+      "Aladağ",
+      "Ceyhan",
+      "Feke",
+      "Karaisalı",
+      "Karataş",
+      "Kozan",
+      "Pozantı",
+      "Saimbeyli",
+      "Sarıçam",
+      "Seyhan",
+      "Tufanbeyli",
+      "Yumurtalık",
+      "Yüreğir",
+      "Çukurova",
+      "İmamoğlu"
+    ],
+    "center": [
+      37.47171,
+      35.58966
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "02": {
+    "name": "Adıyaman",
+    "districts": [
+      "Besni",
+      "Gerger",
+      "Gölbaşı",
+      "Kâhta",
+      "Merkez",
+      "Samsat",
+      "Sincik",
+      "Tut",
+      "Çelikhan"
+    ],
+    "center": [
+      37.80988,
+      38.34815
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "03": {
+    "name": "Afyonkarahisar",
+    "districts": [
+      "Bayat",
+      "Başmakçı",
+      "Bolvadin",
+      "Dazkırı",
+      "Dinar",
+      "Emirdağ",
+      "Evciler",
+      "Hocalar",
+      "Kızılören",
+      "Merkez",
+      "Sandıklı",
+      "Sinanpaşa",
+      "Sultandağı",
+      "Çay",
+      "Çobanlar",
+      "İhsaniye",
+      "İscehisar",
+      "Şuhut"
+    ],
+    "center": [
+      38.52417,
+      30.69544
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "04": {
+    "name": "Ağrı",
+    "districts": [
+      "Diyadin",
+      "Doğubayazıt",
+      "Eleşkirt",
+      "Hamur",
+      "Merkez",
+      "Panos",
+      "Taşlıçay",
+      "Tutak"
+    ],
+    "center": [
+      39.46614,
+      43.38305
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "05": {
+    "name": "Amasya",
+    "districts": [
+      "Amasya",
+      "Göynücek",
+      "Gümüşhacıköy",
+      "Hamamözü",
+      "Merzifon",
+      "Suluova",
+      "Taşova"
+    ],
+    "center": [
+      40.6553,
+      35.74555
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "06": {
+    "name": "Ankara",
+    "districts": [
+      "Akyurt",
+      "Altındağ",
+      "Ayaş",
+      "Balâ",
+      "Beypazarı",
+      "Elmadağ",
+      "Etimesgut",
+      "Evren",
+      "Gölbaşı",
+      "Güdül",
+      "Haymana",
+      "Kahramankazan",
+      "Kalecik",
+      "Keçiören",
+      "Kızılcahamam",
+      "Mamak",
+      "Nallıhan",
+      "Polatlı",
+      "Pursaklar",
+      "Sincan",
+      "Yenimahalle",
+      "Çamlıdere",
+      "Çankaya",
+      "Çubuk",
+      "Şereflikoçhisar"
+    ],
+    "center": [
+      39.71457,
+      32.35381
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "07": {
+    "name": "Antalya",
+    "districts": [
+      "Akseki",
+      "Aksu",
+      "Alanya",
+      "Demre",
+      "Döşemealtı",
+      "Elmalı",
+      "Finike",
+      "Gazipaşa",
+      "Gündoğmuş",
+      "Kaş",
+      "Kemer",
+      "Kepez",
+      "Konyaaltı",
+      "Korkuteli",
+      "Kumluca",
+      "Manavgat",
+      "Muratpaşa",
+      "Serik",
+      "İbradı"
+    ],
+    "center": [
+      36.77496,
+      30.9443
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "08": {
+    "name": "Artvin",
+    "districts": [
+      "Ardanuç",
+      "Arhavi",
+      "Borçka",
+      "Hopa",
+      "Kemalpaşa",
+      "Merkez",
+      "Murgul",
+      "Yusufeli",
+      "Şavşat"
+    ],
+    "center": [
+      41.04088,
+      41.86714
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "09": {
+    "name": "Aydın",
+    "districts": [
+      "Bozdoğan",
+      "Buharkent",
+      "Didim",
+      "Efeler",
+      "Germencik",
+      "Karacasu",
+      "Karpuzlu",
+      "Koçarlı",
+      "Kuyucak",
+      "Kuşadası",
+      "Köşk",
+      "Nazilli",
+      "Sultanhisar",
+      "Söke",
+      "Yenipazar",
+      "Çine",
+      "İncirliova"
+    ],
+    "center": [
+      37.73141,
+      27.94063
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "12": {
+    "name": "Bingöl",
+    "districts": [
+      "Adaklı",
+      "Genç",
+      "Karlıova",
+      "Kiğı",
+      "Merkez",
+      "Solhan",
+      "Yayladere",
+      "Yedisu"
+    ],
+    "center": [
+      39.02086,
+      40.59477
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "13": {
+    "name": "Bitlis",
+    "districts": [
+      "Adilcevaz",
+      "Ahlat",
+      "Güroymak",
+      "Hizan",
+      "Merkez",
+      "Mutki",
+      "Tatvan"
+    ],
+    "center": [
+      38.49665,
+      42.34409
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "14": {
+    "name": "Bolu",
+    "districts": [
+      "Dörtdivan",
+      "Gerede",
+      "Göynük",
+      "Kıbrıscık",
+      "Mengen",
+      "Merkez",
+      "Mudurnu",
+      "Seben",
+      "Yeniçağa"
+    ],
+    "center": [
+      40.61624,
+      31.57229
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "15": {
+    "name": "Burdur",
+    "districts": [
+      "Altınyayla",
+      "Ağlasun",
+      "Bucak",
+      "Gölhisar",
+      "Karamanlı",
+      "Kemer",
+      "Merkez",
+      "Tefenni",
+      "Yeşilova",
+      "Çavdır",
+      "Çeltikçi"
+    ],
+    "center": [
+      37.31542,
+      30.15725
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "18": {
+    "name": "Çankırı",
+    "districts": [
+      "Atkaracalar",
+      "Bayramören",
+      "Eldivan",
+      "Ilgaz",
+      "Korgun",
+      "Kurşunlu",
+      "Kızılırmak",
+      "Merkez",
+      "Orta",
+      "Yapraklı",
+      "Çerkeş",
+      "Şabanözü"
+    ],
+    "center": [
+      40.67323,
+      33.36695
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "19": {
+    "name": "Çorum",
+    "districts": [
+      "Alaca",
+      "Bayat",
+      "Boğazkale",
+      "Dodurga",
+      "Kargı",
+      "Laçin",
+      "Mecitözü",
+      "Merkez",
+      "Ortaköy",
+      "Osmancık",
+      "Oğuzlar",
+      "Sungurlu",
+      "Uğurludağ",
+      "İskilip"
+    ],
+    "center": [
+      40.64348,
+      34.74492
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "20": {
+    "name": "Denizli",
+    "districts": [
+      "Acıpayam",
+      "Babadağ",
+      "Baklan",
+      "Bekilli",
+      "Beyağaç",
+      "Bozkurt",
+      "Buldan",
+      "Güney",
+      "Honaz",
+      "Kale",
+      "Merkezefendi",
+      "Pamukkale",
+      "Sarayköy",
+      "Serinhisar",
+      "Tavas",
+      "Çal",
+      "Çameli",
+      "Çardak",
+      "Çivril"
+    ],
+    "center": [
+      37.66034,
+      29.32612
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "21": {
+    "name": "Diyarbakır",
+    "districts": [
+      "Bağlar",
+      "Bismil",
+      "Dicle",
+      "Ergani",
+      "Eğil",
+      "Hani",
+      "Hazro",
+      "Kayapınar",
+      "Kocaköy",
+      "Kulp",
+      "Lice",
+      "Silvan",
+      "Sur",
+      "Yenişehir",
+      "Çermik",
+      "Çüngüş",
+      "Çınar"
+    ],
+    "center": [
+      38.11371,
+      40.23656
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "23": {
+    "name": "Elazığ",
+    "districts": [
+      "Alacakaya",
+      "Arıcak",
+      "Ağın",
+      "Baskil",
+      "Karakoçan",
+      "Keban",
+      "Kovancılar",
+      "Maden",
+      "Merkez",
+      "Palu",
+      "Sivrice"
+    ],
+    "center": [
+      38.71574,
+      39.35449
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "24": {
+    "name": "Erzincan",
+    "districts": [
+      "Kemah",
+      "Kemaliye",
+      "Merkez",
+      "Otlukbeli",
+      "Refahiye",
+      "Tercan",
+      "Çayırlı",
+      "Üzümlü",
+      "İliç"
+    ],
+    "center": [
+      39.54615,
+      39.51865
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "25": {
+    "name": "Erzurum",
+    "districts": [
+      "Aziziye",
+      "Aşkale",
+      "Horasan",
+      "Hınıs",
+      "Karayazı",
+      "Karaçoban",
+      "Köprüköy",
+      "Narman",
+      "Oltu",
+      "Olur",
+      "Palandöken",
+      "Pasinler",
+      "Pazaryolu",
+      "Tekman",
+      "Tortum",
+      "Uzundere",
+      "Yakutiye",
+      "Çat",
+      "İspir",
+      "Şenkaya"
+    ],
+    "center": [
+      40.06405,
+      41.43311
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "26": {
+    "name": "Eskişehir",
+    "districts": [
+      "Alpu",
+      "Beylikova",
+      "Günyüzü",
+      "Han",
+      "Mahmudiye",
+      "Mihalgazi",
+      "Mihalıççık",
+      "Odunpazarı",
+      "Sarıcakaya",
+      "Seyitgazi",
+      "Sivrihisar",
+      "Tepebaşı",
+      "Çifteler",
+      "İnönü"
+    ],
+    "center": [
+      39.61107,
+      30.99995
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "27": {
+    "name": "Gaziantep",
+    "districts": [
+      "Araban",
+      "Karkamış",
+      "Nizip",
+      "Nurdağı",
+      "Oğuzeli",
+      "Yavuzeli",
+      "İslahiye",
+      "Şahinbey",
+      "Şehitkamil"
+    ],
+    "center": [
+      37.12063,
+      37.26423
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "28": {
+    "name": "Giresun",
+    "districts": [
+      "Alucra",
+      "Bulancak",
+      "Dereli",
+      "Doğankent",
+      "Espiye",
+      "Eynesil",
+      "Görele",
+      "Güce",
+      "Keşap",
+      "Merkez",
+      "Piraziz",
+      "Tirebolu",
+      "Yağlıdere",
+      "Çamoluk",
+      "Çanakçı",
+      "Şebinkarahisar"
+    ],
+    "center": [
+      40.56255,
+      38.57108
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "29": {
+    "name": "Gümüşhane",
+    "districts": [
+      "Kelkit",
+      "Köse",
+      "Kürtün",
+      "Merkez",
+      "Torul",
+      "Şiran"
+    ],
+    "center": [
+      40.33676,
+      39.42692
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "30": {
+    "name": "Hakkâri",
+    "districts": [
+      "Derecik",
+      "Merkez",
+      "Yüksekova",
+      "Çukurca",
+      "Şemdinli"
+    ],
+    "center": [
+      37.38674,
+      44.06084
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "31": {
+    "name": "Hatay",
+    "districts": [
+      "Altınözü",
+      "Antakya",
+      "Arsuz",
+      "Belen",
+      "Defne",
+      "Dörtyol",
+      "Erzin",
+      "Hassa",
+      "Kumlu",
+      "Kırıkhan",
+      "Payas",
+      "Reyhanlı",
+      "Samandağ",
+      "Yayladağı",
+      "İskenderun"
+    ],
+    "center": [
+      36.41995,
+      36.24245
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "32": {
+    "name": "Isparta",
+    "districts": [
+      "Aksu",
+      "Atabey",
+      "Eğirdir",
+      "Gelendost",
+      "Gönen",
+      "Keçiborlu",
+      "Merkez",
+      "Senirkent",
+      "Sütçüler",
+      "Uluborlu",
+      "Yalvaç",
+      "Yenişarbademli",
+      "Şarkikaraağaç"
+    ],
+    "center": [
+      37.9242,
+      30.83067
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "33": {
+    "name": "Mersin",
+    "districts": [
+      "Akdeniz",
+      "Anamur",
+      "Aydıncık",
+      "Bozyazı",
+      "Erdemli",
+      "Gülnar",
+      "Mezitli",
+      "Mut",
+      "Silifke",
+      "Tarsus",
+      "Toroslar",
+      "Yenişehir",
+      "Çamlıyayla"
+    ],
+    "center": [
+      36.72253,
+      33.8446
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "35": {
+    "name": "İzmir",
+    "districts": [
+      "Aliağa",
+      "Balçova",
+      "Bayraklı",
+      "Bayındır",
+      "Bergama",
+      "Beydağ",
+      "Bornova",
+      "Buca",
+      "Dikili",
+      "Foça",
+      "Gaziemir",
+      "Güzelbahçe",
+      "Karabağlar",
+      "Karaburun",
+      "Karşıyaka",
+      "Kemalpaşa",
+      "Kiraz",
+      "Konak",
+      "Kınık",
+      "Menderes",
+      "Menemen",
+      "Narlıdere",
+      "Seferihisar",
+      "Selçuk",
+      "Tire",
+      "Torbalı",
+      "Urla",
+      "Çeşme",
+      "Çiğli",
+      "Ödemiş"
+    ],
+    "center": [
+      38.60036,
+      27.34354
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "36": {
+    "name": "Kars",
+    "districts": [
+      "Akyaka",
+      "Arpaçay",
+      "Digor",
+      "Kağızman",
+      "Merkez",
+      "Sarıkamış",
+      "Selim",
+      "Susuz"
+    ],
+    "center": [
+      40.51556,
+      42.92531
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "37": {
+    "name": "Kastamonu",
+    "districts": [
+      "Abana",
+      "Araç",
+      "Azdavay",
+      "Ağlı",
+      "Bozkurt",
+      "Cide",
+      "Daday",
+      "Devrekani",
+      "Doğanyurt",
+      "Hanönü",
+      "Küre",
+      "Merkez",
+      "Pınarbaşı",
+      "Seydiler",
+      "Taşköprü",
+      "Tosya",
+      "Çatalzeytin",
+      "İhsangazi",
+      "İnebolu",
+      "Şenpazar"
+    ],
+    "center": [
+      41.41647,
+      33.67677
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "38": {
+    "name": "Kayseri",
+    "districts": [
+      "Akkışla",
+      "Bünyan",
+      "Develi",
+      "Felahiye",
+      "Hacılar",
+      "Kocasinan",
+      "Melikgazi",
+      "Pınarbaşı",
+      "Sarıoğlan",
+      "Sarız",
+      "Talas",
+      "Tomarza",
+      "Yahyalı",
+      "Yeşilhisar",
+      "Özvatan",
+      "İncesu"
+    ],
+    "center": [
+      38.50688,
+      35.90335
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "40": {
+    "name": "Kırşehir",
+    "districts": [
+      "Akpınar",
+      "Akçakent",
+      "Boztepe",
+      "Kaman",
+      "Merkez",
+      "Mucur",
+      "Çiçekdağı"
+    ],
+    "center": [
+      39.30935,
+      34.06274
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "42": {
+    "name": "Konya",
+    "districts": [
+      "Ahırlı",
+      "Akören",
+      "Akşehir",
+      "Altınekin",
+      "Beyşehir",
+      "Bozkır",
+      "Cihanbeyli",
+      "Derbent",
+      "Derebucak",
+      "Doğanhisar",
+      "Emirgazi",
+      "Ereğli",
+      "Güneysınır",
+      "Hadim",
+      "Halkapınar",
+      "Hüyük",
+      "Ilgın",
+      "Kadınhanı",
+      "Karapınar",
+      "Karatay",
+      "Kulu",
+      "Meram",
+      "Sarayönü",
+      "Selçuklu",
+      "Seydişehir",
+      "Taşkent",
+      "Tuzlukçu",
+      "Yalıhüyük",
+      "Yunak",
+      "Çeltik",
+      "Çumra"
+    ],
+    "center": [
+      38.02037,
+      32.84986
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "43": {
+    "name": "Kütahya",
+    "districts": [
+      "Altıntaş",
+      "Aslanapa",
+      "Domaniç",
+      "Dumlupınar",
+      "Emet",
+      "Gediz",
+      "Hisarcık",
+      "Merkez",
+      "Pazarlar",
+      "Simav",
+      "Tavşanlı",
+      "Çavdarhisar",
+      "Şaphane"
+    ],
+    "center": [
+      39.33467,
+      29.53614
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "44": {
+    "name": "Malatya",
+    "districts": [
+      "Akçadağ",
+      "Arapgir",
+      "Arguvan",
+      "Battalgazi",
+      "Darende",
+      "Doğanyol",
+      "Doğanşehir",
+      "Hekimhan",
+      "Kale",
+      "Kuluncak",
+      "Pütürge",
+      "Yazıhan",
+      "Yeşilyurt"
+    ],
+    "center": [
+      38.51473,
+      38.21351
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "45": {
+    "name": "Manisa",
+    "districts": [
+      "Ahmetli",
+      "Akhisar",
+      "Alaşehir",
+      "Demirci",
+      "Gölmarmara",
+      "Gördes",
+      "Kula",
+      "Köprübaşı",
+      "Kırkağaç",
+      "Salihli",
+      "Saruhanlı",
+      "Sarıgöl",
+      "Selendi",
+      "Soma",
+      "Turgutlu",
+      "Yunus Emre",
+      "Şehzadeler"
+    ],
+    "center": [
+      38.74531,
+      28.11552
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "46": {
+    "name": "Kahramanmaraş",
+    "districts": [
+      "Afşin",
+      "Andırın",
+      "Dulkadiroğlu",
+      "Ekinözü",
+      "Elbistan",
+      "Göksun",
+      "Nurhak",
+      "Onikişubat",
+      "Pazarcık",
+      "Türkoğlu",
+      "Çağlayancerit"
+    ],
+    "center": [
+      37.90201,
+      36.97649
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "47": {
+    "name": "Mardin",
+    "districts": [
+      "Artuklu",
+      "Dargeçit",
+      "Derik",
+      "Kızıltepe",
+      "Mazıdağı",
+      "Midyat",
+      "Nusaybin",
+      "Savur",
+      "Yeşilli",
+      "Ömerli"
+    ],
+    "center": [
+      37.32495,
+      40.89067
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "48": {
+    "name": "Muğla",
+    "districts": [
+      "Bodrum",
+      "Dalaman",
+      "Datça",
+      "Fethiye",
+      "Kavaklıdere",
+      "Köyceğiz",
+      "Marmaris",
+      "Menteşe",
+      "Milas",
+      "Ortaca",
+      "Seydikemer",
+      "Ula",
+      "Yatağan"
+    ],
+    "center": [
+      36.94745,
+      28.4867
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "49": {
+    "name": "Muş",
+    "districts": [
+      "Bulanık",
+      "Hasköy",
+      "Korkut",
+      "Malazgirt",
+      "Merkez",
+      "Varto"
+    ],
+    "center": [
+      39.01062,
+      41.90855
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "50": {
+    "name": "Nevşehir",
+    "districts": [
+      "Acıgöl",
+      "Avanos",
+      "Derinkuyu",
+      "Gülşehir",
+      "Hacıbektaş",
+      "Kozaklı",
+      "Merkez",
+      "Ürgüp"
+    ],
+    "center": [
+      38.83695,
+      34.7026
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "51": {
+    "name": "Niğde",
+    "districts": [
+      "Altunhisar",
+      "Bor",
+      "Merkez",
+      "Ulukışla",
+      "Çamardı",
+      "Çiftlik"
+    ],
+    "center": [
+      37.87841,
+      34.64332
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "52": {
+    "name": "Ordu",
+    "districts": [
+      "Akkuş",
+      "Altınordu",
+      "Aybastı",
+      "Fatsa",
+      "Gölköy",
+      "Gülyalı",
+      "Gürgentepe",
+      "Kabadüz",
+      "Kabataş",
+      "Korgan",
+      "Kumru",
+      "Mesudiye",
+      "Perşembe",
+      "Ulubey",
+      "Çamaş",
+      "Çatalpınar",
+      "Çaybaşı",
+      "Ünye",
+      "İkizce"
+    ],
+    "center": [
+      40.7391,
+      37.42033
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "53": {
+    "name": "Rize",
+    "districts": [
+      "Ardeşen",
+      "Derepazarı",
+      "Fındıklı",
+      "Güneysu",
+      "Hemşin",
+      "Kalkandere",
+      "Merkez",
+      "Pazar",
+      "Çamlıhemşin",
+      "Çayeli",
+      "İkizdere",
+      "İyidere"
+    ],
+    "center": [
+      40.92102,
+      40.87848
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "55": {
+    "name": "Samsun",
+    "districts": [
+      "19 Mayıs",
+      "Alaçam",
+      "Asarcık",
+      "Atakum",
+      "Ayvacık",
+      "Bafra",
+      "Canik",
+      "Havza",
+      "Kavak",
+      "Ladik",
+      "Salıpazarı",
+      "Tekkeköy",
+      "Terme",
+      "Vezirköprü",
+      "Yakakent",
+      "Çarşamba",
+      "İlkadım"
+    ],
+    "center": [
+      41.27994,
+      36.02398
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "56": {
+    "name": "Siirt",
+    "districts": [
+      "Baykan",
+      "Eruh",
+      "Kurtalan",
+      "Pervari",
+      "Siirt",
+      "Tillo",
+      "Şirvan"
+    ],
+    "center": [
+      37.9257,
+      42.12093
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "57": {
+    "name": "Sinop",
+    "districts": [
+      "Ayancık",
+      "Boyabat",
+      "Dikmen",
+      "Durağan",
+      "Erfelek",
+      "Gerze",
+      "Merkez",
+      "Saraydüzü",
+      "Türkeli"
+    ],
+    "center": [
+      41.65443,
+      34.851
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "58": {
+    "name": "Sivas",
+    "districts": [
+      "Akıncılar",
+      "Altınyayla",
+      "Divriği",
+      "Doğanşar",
+      "Gemerek",
+      "Gölova",
+      "Gürün",
+      "Hafik",
+      "Kangal",
+      "Koyulhisar",
+      "Merkez",
+      "Suşehri",
+      "Ulaş",
+      "Yıldızeli",
+      "Zara",
+      "İmranlı",
+      "Şarkışla"
+    ],
+    "center": [
+      39.53201,
+      37.30582
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "60": {
+    "name": "Tokat",
+    "districts": [
+      "Almus",
+      "Artova",
+      "Başçiftlik",
+      "Erbaa",
+      "Niksar",
+      "Pazar",
+      "Reşadiye",
+      "Sulusaray",
+      "Tokat",
+      "Turhal",
+      "Yeşilyurt",
+      "Zile"
+    ],
+    "center": [
+      40.38621,
+      36.53102
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "61": {
+    "name": "Trabzon",
+    "districts": [
+      "Akçaabat",
+      "Araklı",
+      "Arsin",
+      "Beşikdüzü",
+      "Dernekpazarı",
+      "Düzköy",
+      "Hayrat",
+      "Köprübaşı",
+      "Maçka",
+      "Of",
+      "Ortahisar",
+      "Sürmene",
+      "Tonya",
+      "Vakfıkebir",
+      "Yomra",
+      "Çarşıbaşı",
+      "Çaykara",
+      "Şalpazarı"
+    ],
+    "center": [
+      40.81059,
+      39.81555
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "62": {
+    "name": "Tunceli",
+    "districts": [
+      "Hozat",
+      "Mazgirt",
+      "Merkez",
+      "Nazmiye",
+      "Ovacık",
+      "Pertek",
+      "Pülümür",
+      "Çemişgezek"
+    ],
+    "center": [
+      39.18908,
+      39.56788
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "63": {
+    "name": "Şanlıurfa",
+    "districts": [
+      "Akçakale",
+      "Birecik",
+      "Bozova",
+      "Ceylanpınar",
+      "Eyyübiye",
+      "Halfeti",
+      "Haliliye",
+      "Harran",
+      "Hilvan",
+      "Karaköprü",
+      "Siverek",
+      "Suruç",
+      "Viranşehir"
+    ],
+    "center": [
+      37.34469,
+      39.03687
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "64": {
+    "name": "Uşak",
+    "districts": [
+      "Banaz",
+      "Eşme",
+      "Karahallı",
+      "Sivaslı",
+      "Ulubey",
+      "Uşak"
+    ],
+    "center": [
+      38.55716,
+      29.38423
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "65": {
+    "name": "Van",
+    "districts": [
+      "Bahçesaray",
+      "Başkale",
+      "Edremit",
+      "Erciş",
+      "Gevaş",
+      "Gürpınar",
+      "Muradiye",
+      "Saray",
+      "Tuşba",
+      "Çaldıran",
+      "Çatak",
+      "Özalp",
+      "İpekyolu"
+    ],
+    "center": [
+      38.54553,
+      43.58737
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "66": {
+    "name": "Yozgat",
+    "districts": [
+      "Akdağmadeni",
+      "Aydıncık",
+      "Boğazlıyan",
+      "Kadışehri",
+      "Merkez",
+      "Saraykent",
+      "Sarıkaya Deresi",
+      "Sorgun",
+      "Yenifakılı",
+      "Yerköy",
+      "Çandır",
+      "Çayıralan",
+      "Çekerek",
+      "Şefaatli"
+    ],
+    "center": [
+      39.62055,
+      35.11211
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "67": {
+    "name": "Zonguldak",
+    "districts": [
+      "Alaplı",
+      "Devrek",
+      "Ereğli",
+      "Gökçebey",
+      "Kilimli",
+      "Kozlu",
+      "Merkez",
+      "Çaycuma"
+    ],
+    "center": [
+      41.29948,
+      31.78877
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "68": {
+    "name": "Aksaray",
+    "districts": [
+      "Ağaçören",
+      "Eskil",
+      "Gülağaç",
+      "Güzelyurt",
+      "Merkez",
+      "Ortaköy",
+      "Sarıyahşi",
+      "Sultanhanı"
+    ],
+    "center": [
+      38.51396,
+      33.83275
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "69": {
+    "name": "Bayburt",
+    "districts": [
+      "Aydıntepe",
+      "Demirözü",
+      "Merkez"
+    ],
+    "center": [
+      40.24775,
+      40.17746
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "70": {
+    "name": "Karaman",
+    "districts": [
+      "Ayrancı",
+      "Başyayla",
+      "Ermenek",
+      "Kazımkarabekir",
+      "Merkez",
+      "Sarıveliler"
+    ],
+    "center": [
+      37.00078,
+      33.3621
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "71": {
+    "name": "Kırıkkale",
+    "districts": [
+      "Bahşılı",
+      "Balışıh",
+      "Delice",
+      "Karakeçili",
+      "Keskin",
+      "Merkez",
+      "Sulakyurt",
+      "Yahşihan",
+      "Çelebi"
+    ],
+    "center": [
+      39.86958,
+      33.69695
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "72": {
+    "name": "Batman",
+    "districts": [
+      "Beşiri",
+      "Gercüş",
+      "Hasankeyf",
+      "Kozluk",
+      "Merkez",
+      "Sason"
+    ],
+    "center": [
+      38.01864,
+      41.40418
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "73": {
+    "name": "Şırnak",
+    "districts": [
+      "Beytüşşebap",
+      "Cizre",
+      "Güçlükonak",
+      "Merkez",
+      "Silopi",
+      "Uludere",
+      "İdil"
+    ],
+    "center": [
+      37.4384,
+      42.52234
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "74": {
+    "name": "Bartın",
+    "districts": [
+      "Amasra",
+      "Kurucaşile",
+      "Merkez",
+      "Ulus"
+    ],
+    "center": [
+      41.57609,
+      32.51695
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "75": {
+    "name": "Ardahan",
+    "districts": [
+      "Damal",
+      "Göle",
+      "Hanak",
+      "Merkez",
+      "Posof",
+      "Çıldır"
+    ],
+    "center": [
+      41.11472,
+      42.89503
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "76": {
+    "name": "Iğdır",
+    "districts": [
+      "Aralık",
+      "Iğdır",
+      "Karakoyunlu",
+      "Tuzluca"
+    ],
+    "center": [
+      39.87946,
+      44.05097
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "78": {
+    "name": "Karabük",
+    "districts": [
+      "Eflani",
+      "Eskipazar",
+      "Merkez",
+      "Ovacık",
+      "Safranbolu",
+      "Yenice"
+    ],
+    "center": [
+      41.19268,
+      32.62265
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "79": {
+    "name": "Kilis",
+    "districts": [
+      "Elbeyli",
+      "Merkez",
+      "Musabeyli",
+      "Polateli"
+    ],
+    "center": [
+      36.83521,
+      37.14136
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "80": {
+    "name": "Osmaniye",
+    "districts": [
+      "Bahçe",
+      "Düziçi",
+      "Hasanbeyli",
+      "Kadirli",
+      "Merkez",
+      "Sumbas",
+      "Toprakkale"
+    ],
+    "center": [
+      37.33983,
+      36.30022
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
+  },
+  "81": {
+    "name": "Düzce",
+    "districts": [
+      "Akçakoca",
+      "Cumayeri",
+      "Gölyaka",
+      "Gümüşova",
+      "Kaynaşlı",
+      "Merkez",
+      "Yığılca",
+      "Çilimli"
+    ],
+    "center": [
+      40.86724,
+      31.31403
+    ],
+    "osm_available": true,
+    "demo_available": false,
+    "review_available": false
   }
 }
