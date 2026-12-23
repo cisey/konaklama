@@ -1,0 +1,48 @@
+{
+  "41": {
+    "name": "Kocaeli",
+    "districts": [
+      "Başiskele",
+      "Çayırova",
+      "Darıca",
+      "Derince",
+      "Dilovası",
+      "Gebze",
+      "Gölcük",
+      "İzmit",
+      "Kandıra",
+      "Karamürsel",
+      "Kartepe",
+      "Körfez"
+    ],
+    "center": [
+      40.81,
+      29.98
+    ]
+  },
+  "54": {
+    "name": "Sakarya",
+    "districts": [
+      "Adapazarı",
+      "Akyazı",
+      "Arifiye",
+      "Erenler",
+      "Ferizli",
+      "Geyve",
+      "Hendek",
+      "Karapürçek",
+      "Karasu",
+      "Kaynarca",
+      "Kocaali",
+      "Pamukova",
+      "Sapanca",
+      "Serdivan",
+      "Söğütlü",
+      "Taraklı"
+    ],
+    "center": [
+      40.77,
+      30.4
+    ]
+  }
+}

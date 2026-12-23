@@ -1,0 +1,19 @@
+# Konaklama veri sözleşmesi v1
+
+Her il bir JSON nesnesi: schema_version, province_code, province, dataset, retrieved_at, records. OSM ve demo ayrı. İleri entegrasyonda `category=konaklama`, id, name, province, district, lat, lon, source.url ile adaptör; demo asla aktarılmaz.
+
+Kimlik OSM için osm:node/way/relation:ID. OSM geometrisi değişirse kimlik değişebilir; ileride manuel alias kaydı, favorileri koruyacak. Kaynaklar arası kimlikler otomatik birleştirilmez. Konum durumları unknown/source_unverified/verified; verified yalnız belgeli fiziksel doğrulama ile. Null bilinmiyor, boolean false olumsuz doğrulanmış bilgi; civilian_access unknown/public/restricted. Belge ve açık olma farklıdır. last_verified sadece gerçek doğrulama tarihi, retrieved_at yalnız veri çekim zamanı. Telefon ve site kamusal kurumsal kaynakta mevcutsa; kişisel iletişim/şüpheli bağlantıları yayımlamadan önce temizle. OSM atfı ve lisansı her veri katmanında belirtilir. İlçe isimleri Türkçe normalize edilerek kanonik seçici değerlerine eşlenir.
+
+OSM adaylarında `duplicate_review=true` aynı normalize ad ve ilçe kümesinde birden çok kaynak nesnesi bulunduğunu gösterir. Her biri kendi kaynak kimliğini korur; gerçek aynı tesis olup olmadığı manuel doğrulanır.
+
+## Alan kaynağı ve idari eşleştirme
+OSM adaptörü (`scripts/adapters/osm.py`) yalnız tesis nesnesindeki seçili etiketleri okur. `field_sources` adres/telefon/site için kullanılan OSM etiketlerinin listesidir. `district_source` dosya düzeyinde ODbL Topografya sürümü; `district_assignment` kayıt düzeyinde polygon_match / boundary_review / outside_boundary / unknown, sınıra uzaklık, varsa OSM ilçe etiketi ve çelişki işareti. 30 m çevresinde veya dışarıda kesin ilçe atanmaz. Giriş konumu doğrulanmış sayılmaz. Resmî bağlantılar `data/official-links.json` ve salt bağlantı adaptöründe; tesis deposuna kopyalanmaz. Demo ayrı tutulur. Google Maps arama URL'si arayüzde OSM adı/adresi/ilçesinden üretilir; Google kimliği, puanı veya yorum sayısı alınmaz.
+
+PBF iletişim yenilemesinde `contact_source` dosya düzeyinde sağlayıcı, indirme URL'si, ODbL lisansı ve snapshot tarihi içerir; kayıt kaynağındaki OSM nesne kimliği ve konum alma tarihi değişmez. Adres alanı yalnız mevcut addr:* parçalarıdır, eksiksiz posta adresi garantisi değildir.
+
+### Pilot v0.3 alanları
+OSM kaydında `osm_tourism` orijinal kaynak sınıfıdır; `type: yurt` açık öğrenci yurdu/KYK ifadesi olan hostel kaydının atlas sınıfıdır. Kimliği ve misafir kabul durumu değişmez. `hotel_stars` null veya 1–5 tamsayı; `hotel_stars_source` null veya `osm:stars` (teyitsiz). Bütün mevcut kayıtlar yıldız bilgisi açısından bilinmiyor. Resmî sınıflandırma ile kullanıcı değerlendirme puanını karıştırma.
+
+### Pilot v0.4
+Açık tür adı (öğretmenevi, polisevi, misafirhane/konukevi, bungalov, apart otel, butik otel, pansiyon) alanı uygun kaynak türü ile birlikte aday atlas sınıfına dönüştürülebilir. Karma otel/pansiyon ifadesinde kaynak türü korunur. `osm_tourism` değişmez; sivil kabul ve belge durumu ad üzerinden tahmin edilmez. Yıldız alanı yalnız OSM hotel etiketi ve otel/butik/apart atlas türü için kabul edilir.
+Yıldız etiketi PBF anlık görüntüsünde 9 tesiste bulundu. `contact_source.snapshot` bu aday yenilemesinin de kaynak tarihidir. Kaynak OSM sınıflandırmasıdır; Bakanlık belge türü/durumu bundan çıkarılmaz.

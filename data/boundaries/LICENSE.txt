@@ -1,0 +1,8 @@
+District boundaries: Topografya Açık Veri, release v2026.10.0.
+© OpenStreetMap contributors — Open Database License (ODbL) 1.0.
+https://github.com/topografya/veri/tree/v2026.10.0
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+These are non-official, approximately 30 m simplified boundaries.
+41.topo.json Git blob 5846297376d5d313b8ce6885d371e0b9ced4f040
+54.topo.json Git blob da534f37b728bda955dff1f9cf6f052ce0df3ccc

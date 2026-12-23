@@ -1,0 +1,4441 @@
+{
+  "schema_version": 1,
+  "province_code": "41",
+  "province": "Kocaeli",
+  "dataset": "osm",
+  "retrieved_at": "2026-12-23T09:16:06Z",
+  "records": [
+    {
+      "id": "osm:node:10123727120",
+      "name": "Emex Otel",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "İzmit",
+      "address": null,
+      "lat": 40.7474532,
+      "lon": 29.9449622,
+      "location_status": "source_unverified",
+      "phone": "+902623354980",
+      "website": "https://www.emexotel.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/10123727120",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 244.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:10694848150",
+      "name": "Volens Hotel",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Gebze",
+      "address": null,
+      "lat": 40.7981558,
+      "lon": 29.4404749,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/10694848150",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": true,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2682.1,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:10790320897",
+      "name": "Karavan Park",
+      "type": "karavan",
+      "province": "Kocaeli",
+      "district": "Kartepe",
+      "address": null,
+      "lat": 40.7331934,
+      "lon": 30.1593606,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/10790320897",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2151.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "caravan_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:10820177344",
+      "name": "Gardenya Bungalov",
+      "type": "bungalov",
+      "province": "Kocaeli",
+      "district": "Kartepe",
+      "address": "4",
+      "lat": 40.707364,
+      "lon": 30.1329594,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": "https://www.gardenyabungalovmasukiye.com",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/10820177344",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1899.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:housenumber"
+        ],
+        "phone": [],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:10822278594",
+      "name": "Babil Bungalow Hotel",
+      "type": "bungalov",
+      "province": "Kocaeli",
+      "district": "Kartepe",
+      "address": "1",
+      "lat": 40.6964217,
+      "lon": 30.1360306,
+      "location_status": "source_unverified",
+      "phone": "+905382174141",
+      "website": "https://www.babilbungalowhotel.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/10822278594",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1892.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:housenumber"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:10823675491",
+      "name": "Lilyum Bungalows",
+      "type": "bungalov",
+      "province": "Kocaeli",
+      "district": "Kartepe",
+      "address": "106, 41295",
+      "lat": 40.698347,
+      "lon": 30.1293821,
+      "location_status": "source_unverified",
+      "phone": "+902623542230",
+      "website": "https://lilyumbungalows.com",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/10823675491",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2313.6,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:10914321519",
+      "name": "Volens hotel",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Gebze",
+      "address": null,
+      "lat": 40.7983054,
+      "lon": 29.440418,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/10914321519",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": true,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2689.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:11234424945",
+      "name": "sardala koyu ücretsiz , free camp alanı. no water",
+      "type": "kamp",
+      "province": "Kocaeli",
+      "district": null,
+      "address": null,
+      "lat": 41.1386468,
+      "lon": 29.9618863,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/11234424945",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "boundary_review",
+        "boundary_distance_m": 19.8,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "camp_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:12015897819",
+      "name": "Blue Pier Hotel",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Karamürsel",
+      "address": "306",
+      "lat": 40.6887427,
+      "lon": 29.5774523,
+      "location_status": "source_unverified",
+      "phone": "+902624521071",
+      "website": "https://bluepierhotel.com",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/12015897819",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 55.1,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:housenumber"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:12092289059",
+      "name": "OTEL SANCAK",
+      "type": "motel",
+      "province": "Kocaeli",
+      "district": "Derince",
+      "address": null,
+      "lat": 40.75576,
+      "lon": 29.8315693,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/12092289059",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 623.7,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "motel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:12110477507",
+      "name": "Ormanya",
+      "type": "kamp",
+      "province": "Kocaeli",
+      "district": "Kartepe",
+      "address": null,
+      "lat": 40.7328027,
+      "lon": 30.1625104,
+      "location_status": "source_unverified",
+      "phone": "+902623316611",
+      "website": "https://www.ormanya.com/en/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/12110477507",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2082.0,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "camp_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:12189607827",
+      "name": "Aziz Mahmud Hüdayi Vakfi Yükseköğreti̇m Erkek Öğrenci̇ Yurdu",
+      "type": "yurt",
+      "province": "Kocaeli",
+      "district": "Gebze",
+      "address": null,
+      "lat": 40.8054446,
+      "lon": 29.3660041,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": "https://hudayigebzeyurdu.com",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/12189607827",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 144.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hostel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:12246717801",
+      "name": "Azkoroz Otel",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "İzmit",
+      "address": null,
+      "lat": 40.7917309,
+      "lon": 29.9787995,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/12246717801",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 3462.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:12806059396",
+      "name": "KYK Nilüfer Hatun",
+      "type": "yurt",
+      "province": "Kocaeli",
+      "district": "Gebze",
+      "address": null,
+      "lat": 40.8063709,
+      "lon": 29.3635043,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/12806059396",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 377.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hostel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:13002773469",
+      "name": "Bağırganlı Kamp Alanı",
+      "type": "kamp",
+      "province": "Kocaeli",
+      "district": "Kandıra",
+      "address": null,
+      "lat": 41.1326222,
+      "lon": 30.0201203,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/13002773469",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 228.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "camp_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:13898817301",
+      "name": "ZERAY ESİL  KARTEPE",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Kartepe",
+      "address": null,
+      "lat": 40.7406718,
+      "lon": 30.0409058,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/13898817301",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2996.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:13912032201",
+      "name": "Yelkenkaya",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Darıca",
+      "address": "Yelkan Kaya Caddesi, 69",
+      "lat": 40.7775604,
+      "lon": 29.3528737,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": "https://www.otelyelkenkaya.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/13912032201",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 62.7,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:street",
+          "addr:housenumber"
+        ],
+        "phone": [],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:14074479656",
+      "name": "Weshotel",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "İzmit",
+      "address": null,
+      "lat": 40.7629629,
+      "lon": 29.9184203,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/14074479656",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 240.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:14505643238",
+      "name": "Karamanpark Karavan Parkı",
+      "type": "karavan",
+      "province": "Kocaeli",
+      "district": "Gebze",
+      "address": null,
+      "lat": 40.831152,
+      "lon": 29.5136709,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/14505643238",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": true,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 653.8,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "caravan_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:2379571788",
+      "name": "Anibal",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Gebze",
+      "address": "Hükümet Caddesi, 147",
+      "lat": 40.7973787,
+      "lon": 29.4396179,
+      "location_status": "source_unverified",
+      "phone": "+902626414415",
+      "website": "http://www.altintasturizm.com.tr/anibal.php",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/2379571788",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2571.2,
+        "osm_declared_district": "Gebze",
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:street",
+          "addr:housenumber"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": 2,
+      "hotel_stars_source": "osm:stars"
+    },
+    {
+      "id": "osm:node:2379571796",
+      "name": "Atasayan",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Gebze",
+      "address": "Hükümet Caddesi, 88",
+      "lat": 40.7973932,
+      "lon": 29.436001,
+      "location_status": "source_unverified",
+      "phone": "+902626412314",
+      "website": "https://atasayanotel.com.tr/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/2379571796",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2349.7,
+        "osm_declared_district": "Gebze",
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:street",
+          "addr:housenumber"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:2379571807",
+      "name": "Holiday Inn",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Gebze",
+      "address": "633/2. Sokak",
+      "lat": 40.7911417,
+      "lon": 29.4274989,
+      "location_status": "source_unverified",
+      "phone": "+902626443999",
+      "website": "http://www.holidayinn.com",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/2379571807",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1354.9,
+        "osm_declared_district": "Gebze",
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:street"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": 5,
+      "hotel_stars_source": "osm:stars"
+    },
+    {
+      "id": "osm:node:2906431733",
+      "name": "Sessiz Ev Çiftlik Otel",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Kartepe",
+      "address": "Dizdaroğlu caddesi, 14, 41000",
+      "lat": 40.6881255,
+      "lon": 30.084957,
+      "location_status": "source_unverified",
+      "phone": "+902623533313",
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/2906431733",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 6129.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:2912984096",
+      "name": "Güner Hotel",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Kartepe",
+      "address": null,
+      "lat": 40.7039036,
+      "lon": 30.0959498,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/2912984096",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 5009.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:4365935000",
+      "name": "Sardala Koyu Kamp Alanı",
+      "type": "kamp",
+      "province": "Kocaeli",
+      "district": null,
+      "address": null,
+      "lat": 41.1373162,
+      "lon": 29.959738,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/4365935000",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "boundary_review",
+        "boundary_distance_m": 13.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "camp_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:4385564759",
+      "name": "Kumcağız Apart Otel",
+      "type": "apart",
+      "province": "Kocaeli",
+      "district": "Kandıra",
+      "address": "Sahil Sokak",
+      "lat": 41.1638356,
+      "lon": 30.2278934,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/4385564759",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 84.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:street"
+        ],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:4387190656",
+      "name": "Beyoğlu Belediyesi Kefken Kampı",
+      "type": "kamp",
+      "province": "Kocaeli",
+      "district": "Kandıra",
+      "address": null,
+      "lat": 41.1659536,
+      "lon": 30.2281069,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/4387190656",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 82.6,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "camp_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:4388831195",
+      "name": "Liman Hotel",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": null,
+      "address": null,
+      "lat": 41.1684813,
+      "lon": 30.2259982,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/4388831195",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "boundary_review",
+        "boundary_distance_m": 26.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:4680654390",
+      "name": "doğa camping",
+      "type": "kamp",
+      "province": "Kocaeli",
+      "district": "Kandıra",
+      "address": null,
+      "lat": 41.1555188,
+      "lon": 30.1986243,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/4680654390",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 190.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "camp_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:5030238621",
+      "name": "Sardala",
+      "type": "kamp",
+      "province": "Kocaeli",
+      "district": "Kandıra",
+      "address": null,
+      "lat": 41.1301919,
+      "lon": 29.9617817,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/5030238621",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 811.8,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "camp_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:5293735516",
+      "name": "North Star",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Darıca",
+      "address": null,
+      "lat": 40.7873234,
+      "lon": 29.3577507,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/5293735516",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 828.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:5293735517",
+      "name": "ParLA VIENS",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Darıca",
+      "address": null,
+      "lat": 40.7864742,
+      "lon": 29.3567217,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/5293735517",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 709.1,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:5293735518",
+      "name": "Bayramoğlu Resort OTEL",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Darıca",
+      "address": null,
+      "lat": 40.7860217,
+      "lon": 29.353425,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/5293735518",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 437.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:5293754895",
+      "name": "Bayramoğlu Paradise İsland Resort",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Darıca",
+      "address": null,
+      "lat": 40.7885266,
+      "lon": 29.3428606,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/5293754895",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 131.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:5293882354",
+      "name": "City Light Otel",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": null,
+      "address": null,
+      "lat": 40.7925311,
+      "lon": 29.3384307,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/5293882354",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "boundary_review",
+        "boundary_distance_m": 29.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:5293882356",
+      "name": "Cuci Hotel di mare-Bayramoğlu",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Darıca",
+      "address": null,
+      "lat": 40.7892354,
+      "lon": 29.3455722,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/5293882356",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 91.7,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:5293882357",
+      "name": "Hotel Hegsagone",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Darıca",
+      "address": null,
+      "lat": 40.7892783,
+      "lon": 29.3462093,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/5293882357",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 92.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:5861013386",
+      "name": "Dedeman Kartepe Kocaeli",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Kartepe",
+      "address": "Özgürlük Caddesi, 4B, 41180",
+      "lat": 40.7495493,
+      "lon": 30.0418011,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": "https://www.dedeman.com/oteller/dedeman-kartepe-kocaeli",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/5861013386",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2086.5,
+        "osm_declared_district": "Kartepe",
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": 5,
+      "hotel_stars_source": "osm:stars"
+    },
+    {
+      "id": "osm:node:6596338817",
+      "name": "Hilton Garden Inn Kocaeli Sekerpinar",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Çayırova",
+      "address": "Cumhuriyet, Muhsin Yazıcıoğlu Cd., 117, 41420",
+      "lat": 40.8659638,
+      "lon": 29.3777081,
+      "location_status": "source_unverified",
+      "phone": "+902629992200",
+      "website": "https://www.hilton.com/en/hotels/vasksgi-hilton-garden-inn-kocaeli-sekerpinar/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/6596338817",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 361.6,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:7073599834",
+      "name": "wild camping",
+      "type": "kamp",
+      "province": "Kocaeli",
+      "district": null,
+      "address": null,
+      "lat": 41.1843109,
+      "lon": 30.2285385,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/7073599834",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "boundary_review",
+        "boundary_distance_m": 29.7,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "camp_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:7793720936",
+      "name": "Kocaeli Polis Evi",
+      "type": "polisevi",
+      "province": "Kocaeli",
+      "district": "İzmit",
+      "address": "Karabaş Mahallesi",
+      "lat": 40.7624648,
+      "lon": 29.9345267,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": "https://www.polisevi.com/kocaeli-polisevi/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/7793720936",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 585.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood"
+        ],
+        "phone": [],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "guest_house",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:8301120685",
+      "name": "Eyuboglu Hiking",
+      "type": "kamp",
+      "province": "Kocaeli",
+      "district": "Körfez",
+      "address": "Martılar Mevkii Küme Evler 94, 41780, Karayakuplu, Körfez/Kocaeli, Türkiye, 94",
+      "lat": 40.889028,
+      "lon": 29.7940528,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/8301120685",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2977.7,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:street",
+          "addr:housenumber"
+        ],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "camp_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:8509116118",
+      "name": "City House Suit & Aparts",
+      "type": "apart",
+      "province": "Kocaeli",
+      "district": "İzmit",
+      "address": null,
+      "lat": 40.7635754,
+      "lon": 29.9602403,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/8509116118",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 555.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "apartment",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:8512174917",
+      "name": "My Pasha Palas Hotel",
+      "type": "apart",
+      "province": "Kocaeli",
+      "district": "İzmit",
+      "address": null,
+      "lat": 40.7673633,
+      "lon": 29.9531074,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": "https://www.mypashapalas.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/8512174917",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1281.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "apartment",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:8512208617",
+      "name": "Şirin Kız Öğrenci Yurdu",
+      "type": "pansiyon",
+      "province": "Kocaeli",
+      "district": "İzmit",
+      "address": null,
+      "lat": 40.7686459,
+      "lon": 29.951687,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": "https://www.sirinogrenciyurdu.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/8512208617",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1457.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "guest_house",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:8512211343",
+      "name": "Özel Kocaeli Yüksek Öğrenim Erkek Öğrenci Yurdu",
+      "type": "pansiyon",
+      "province": "Kocaeli",
+      "district": "İzmit",
+      "address": null,
+      "lat": 40.7690961,
+      "lon": 29.9515646,
+      "location_status": "source_unverified",
+      "phone": "+902623257636",
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/8512211343",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1493.0,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [
+          "phone"
+        ],
+        "website": []
+      },
+      "osm_tourism": "guest_house",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:9610413561",
+      "name": "Aileena Hotel",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Kartepe",
+      "address": null,
+      "lat": 40.6967253,
+      "lon": 30.1124076,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/9610413561",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 3738.1,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:9777844533",
+      "name": "Otel Altınnal",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "İzmit",
+      "address": "11, 41040",
+      "lat": 40.762767,
+      "lon": 29.9285977,
+      "location_status": "source_unverified",
+      "phone": "+902623215472",
+      "website": "http://www.otelaltinnal.com",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/9777844533",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 373.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:9987700429",
+      "name": "Teona Otel",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "İzmit",
+      "address": null,
+      "lat": 40.7636182,
+      "lon": 29.9565022,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/9987700429",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 855.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": 3,
+      "hotel_stars_source": "osm:stars"
+    },
+    {
+      "id": "osm:node:9993298516",
+      "name": "Otel Efebey",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "İzmit",
+      "address": null,
+      "lat": 40.7624861,
+      "lon": 29.9231662,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/9993298516",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 266.0,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:9993304525",
+      "name": "Özgür Otel",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "İzmit",
+      "address": null,
+      "lat": 40.7624274,
+      "lon": 29.9235215,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/9993304525",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 264.8,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:relation:13641972",
+      "name": "Luxor Garden",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "İzmit",
+      "address": null,
+      "lat": 40.777494,
+      "lon": 29.9716617,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/relation/13641972",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1810.6,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1028435683",
+      "name": "Ramada Plaza by Wyndham Kocaeli",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "İzmit",
+      "address": "10",
+      "lat": 40.7703489,
+      "lon": 29.9700847,
+      "location_status": "source_unverified",
+      "phone": "+902623101111",
+      "website": "https://www.ramadaplazaizmit.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1028435683",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1009.6,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:housenumber"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": 5,
+      "hotel_stars_source": "osm:stars"
+    },
+    {
+      "id": "osm:way:1051494188",
+      "name": "Kavakçılık Misafirhanesi",
+      "type": "misafirhane",
+      "province": "Kocaeli",
+      "district": "Başiskele",
+      "address": "Ovacık mah.",
+      "lat": 40.7597634,
+      "lon": 29.9684955,
+      "location_status": "source_unverified",
+      "phone": "+902623121117",
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1051494188",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 165.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": []
+      },
+      "osm_tourism": "guest_house",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1060106910",
+      "name": "TRYP by Wyndam",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Başiskele",
+      "address": null,
+      "lat": 40.7147516,
+      "lon": 29.9190373,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1060106910",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 114.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1066707058",
+      "name": "Hegsagone Hotel Marine Asia",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Darıca",
+      "address": "Kaptan Sokak, 18",
+      "lat": 40.7894532,
+      "lon": 29.3478886,
+      "location_status": "source_unverified",
+      "phone": "+902626535959",
+      "website": "https://www.hegsagone.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1066707058",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 124.7,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:street",
+          "addr:housenumber"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1066710128",
+      "name": "Cuci Hotel di Mare",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Darıca",
+      "address": "Kaptan Sokak, 11/1",
+      "lat": 40.7888666,
+      "lon": 29.3471705,
+      "location_status": "source_unverified",
+      "phone": "+902626533030",
+      "website": "http://www.cucihotel.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1066710128",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 148.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:street",
+          "addr:housenumber"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1071068169",
+      "name": "Martı Otel",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Gölcük",
+      "address": "Cumhuriyet Caddesi, Kemal İnce Sokak, 3, 41950",
+      "lat": 40.7211926,
+      "lon": 29.7851714,
+      "location_status": "source_unverified",
+      "phone": "+902624260404",
+      "website": "http://www.martihotel.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1071068169",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 61.4,
+        "osm_declared_district": "Gölcük",
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1073564253",
+      "name": "Kocaeli Üniversitesi Konuk Evi",
+      "type": "misafirhane",
+      "province": "Kocaeli",
+      "district": "İzmit",
+      "address": null,
+      "lat": 40.7650593,
+      "lon": 29.9397666,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1073564253",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1006.0,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "guest_house",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1090870769",
+      "name": "Orduevi",
+      "type": "pansiyon",
+      "province": "Kocaeli",
+      "district": "İzmit",
+      "address": null,
+      "lat": 40.7644962,
+      "lon": 29.9142169,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1090870769",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 387.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "guest_house",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1146824389",
+      "name": "Askeri Misafirhane",
+      "type": "misafirhane",
+      "province": "Kocaeli",
+      "district": "İzmit",
+      "address": null,
+      "lat": 40.7672862,
+      "lon": 29.90984,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1146824389",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 780.8,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "guest_house",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1161207808",
+      "name": "Cevizdibi Butik Otel",
+      "type": "butik",
+      "province": "Kocaeli",
+      "district": "Kartepe",
+      "address": "826",
+      "lat": 40.6973967,
+      "lon": 30.1547294,
+      "location_status": "source_unverified",
+      "phone": "+902623543668",
+      "website": "https://cevizdibi.com.tr",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1161207808",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 465.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:housenumber"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1163452637",
+      "name": "Elgarden Otel",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Kartepe",
+      "address": "43, 41250",
+      "lat": 40.7000106,
+      "lon": 30.1350822,
+      "location_status": "source_unverified",
+      "phone": "+902623543535",
+      "website": "http://www.elgardenotel.com",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1163452637",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1798.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1163661232",
+      "name": "Kartepe Köşkü",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Kartepe",
+      "address": "4",
+      "lat": 40.6992876,
+      "lon": 30.1329179,
+      "location_status": "source_unverified",
+      "phone": "+902623542600",
+      "website": "https://kartepekosku.com.tr/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1163661232",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1997.6,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:housenumber"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1163798030",
+      "name": "My Green Butik Otel",
+      "type": "butik",
+      "province": "Kocaeli",
+      "district": "Kartepe",
+      "address": "86",
+      "lat": 40.6991265,
+      "lon": 30.1309925,
+      "location_status": "source_unverified",
+      "phone": "+902623332222",
+      "website": "https://www.mygreen.com.tr",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1163798030",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2157.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:housenumber"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1163801701",
+      "name": "Sardunya Villa",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Kartepe",
+      "address": "2, 41295",
+      "lat": 40.6984103,
+      "lon": 30.1302425,
+      "location_status": "source_unverified",
+      "phone": "+905306975851",
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1163801701",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2242.8,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1163801731",
+      "name": "Beyaz Ev Butik Otel",
+      "type": "butik",
+      "province": "Kocaeli",
+      "district": "Kartepe",
+      "address": "110, 41295",
+      "lat": 40.698187,
+      "lon": 30.1291095,
+      "location_status": "source_unverified",
+      "phone": "+902623542022",
+      "website": "https://www.beyazevmasukiye.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1163801731",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2341.1,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1163801732",
+      "name": "Bizim Ev Pansiyon",
+      "type": "pansiyon",
+      "province": "Kocaeli",
+      "district": "Kartepe",
+      "address": null,
+      "lat": 40.6980224,
+      "lon": 30.1289394,
+      "location_status": "source_unverified",
+      "phone": "+902623542022",
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1163801732",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2360.8,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [
+          "phone"
+        ],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:122006380",
+      "name": "Otel Asya",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "İzmit",
+      "address": null,
+      "lat": 40.7618926,
+      "lon": 29.9234078,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/122006380",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 204.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1301288266",
+      "name": "Tahtalı Göleti Karavan Park Restorant",
+      "type": "dag_evi",
+      "province": "Kocaeli",
+      "district": "Derince",
+      "address": null,
+      "lat": 40.9086142,
+      "lon": 29.9060032,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1301288266",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1855.7,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "chalet",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1301288267",
+      "name": "İshakçılar",
+      "type": "dag_evi",
+      "province": "Kocaeli",
+      "district": "Derince",
+      "address": null,
+      "lat": 40.9084293,
+      "lon": 29.9057953,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1301288267",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1872.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "chalet",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1301288268",
+      "name": "Kaşıkcı",
+      "type": "dag_evi",
+      "province": "Kocaeli",
+      "district": "Derince",
+      "address": null,
+      "lat": 40.90836,
+      "lon": 29.9057933,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1301288268",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1872.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "chalet",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1301288269",
+      "name": "Tahtalı",
+      "type": "dag_evi",
+      "province": "Kocaeli",
+      "district": "Derince",
+      "address": null,
+      "lat": 40.9082663,
+      "lon": 29.9058287,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1301288269",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1868.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "chalet",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1301288270",
+      "name": "Davulcular",
+      "type": "dag_evi",
+      "province": "Kocaeli",
+      "district": "Derince",
+      "address": null,
+      "lat": 40.9080124,
+      "lon": 29.9065288,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1301288270",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1809.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "chalet",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1301288271",
+      "name": "Karabey",
+      "type": "dag_evi",
+      "province": "Kocaeli",
+      "district": "Derince",
+      "address": null,
+      "lat": 40.9080243,
+      "lon": 29.9064386,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1301288271",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1817.1,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "chalet",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1301288272",
+      "name": "Çınarlı",
+      "type": "dag_evi",
+      "province": "Kocaeli",
+      "district": "Derince",
+      "address": null,
+      "lat": 40.9080401,
+      "lon": 29.9063558,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1301288272",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1824.1,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "chalet",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1301288273",
+      "name": "Toylar",
+      "type": "dag_evi",
+      "province": "Kocaeli",
+      "district": "Derince",
+      "address": null,
+      "lat": 40.9082174,
+      "lon": 29.9058912,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1301288273",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1863.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "chalet",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1301288274",
+      "name": "Karagöllü",
+      "type": "dag_evi",
+      "province": "Kocaeli",
+      "district": "Derince",
+      "address": null,
+      "lat": 40.9080912,
+      "lon": 29.9061296,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1301288274",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1843.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "chalet",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1301288275",
+      "name": "Geredeli",
+      "type": "dag_evi",
+      "province": "Kocaeli",
+      "district": "Derince",
+      "address": null,
+      "lat": 40.9081195,
+      "lon": 29.9060328,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1301288275",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1851.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "chalet",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1301288276",
+      "name": "Çavuşlu",
+      "type": "dag_evi",
+      "province": "Kocaeli",
+      "district": "Derince",
+      "address": null,
+      "lat": 40.908151,
+      "lon": 29.9059523,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1301288276",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1858.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "chalet",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1301288277",
+      "name": "Terziler",
+      "type": "dag_evi",
+      "province": "Kocaeli",
+      "district": "Derince",
+      "address": null,
+      "lat": 40.9080643,
+      "lon": 29.9062205,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1301288277",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1835.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "chalet",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1311690393",
+      "name": "Kocaeli B.B. Geçici Karavan Park Alanı",
+      "type": "karavan",
+      "province": "Kocaeli",
+      "district": "İzmit",
+      "address": null,
+      "lat": 40.7588799,
+      "lon": 29.9284048,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1311690393",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 58.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "caravan_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1315099851",
+      "name": "Yakamoz Hotel",
+      "type": "motel",
+      "province": "Kocaeli",
+      "district": "Dilovası",
+      "address": null,
+      "lat": 40.7724374,
+      "lon": 29.5862664,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1315099851",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 63.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "motel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1374160150",
+      "name": "Oxygen Bungalov Konaklama Tesisi",
+      "type": "bungalov",
+      "province": "Kocaeli",
+      "district": "Gebze",
+      "address": null,
+      "lat": 40.9678834,
+      "lon": 29.5681576,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1374160150",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 3569.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1595910260",
+      "name": "Karamanpark Karavan Parkı",
+      "type": "karavan",
+      "province": "Kocaeli",
+      "district": "Gebze",
+      "address": null,
+      "lat": 40.8316746,
+      "lon": 29.5137004,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1595910260",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": true,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 638.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "caravan_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:205802683",
+      "name": "Baltürk Hotel",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "İzmit",
+      "address": null,
+      "lat": 40.7742382,
+      "lon": 29.9715889,
+      "location_status": "source_unverified",
+      "phone": "+902623112311",
+      "website": "https://www.balturkotel.com/balturkhotel-izmit-kocaeli",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/205802683",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1455.7,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": 4,
+      "hotel_stars_source": "osm:stars"
+    },
+    {
+      "id": "osm:way:288171561",
+      "name": "Life Port Istanbul",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Gebze",
+      "address": null,
+      "lat": 40.884236,
+      "lon": 29.4216541,
+      "location_status": "source_unverified",
+      "phone": "+902627513620",
+      "website": "https://lifeport.com.tr/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/288171561",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": true,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 666.7,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:288171562",
+      "name": "Life Port Istanbul",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Gebze",
+      "address": null,
+      "lat": 40.8844068,
+      "lon": 29.4214158,
+      "location_status": "source_unverified",
+      "phone": "+902627513620",
+      "website": "https://lifeport.com.tr/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/288171562",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": true,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 647.7,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:375754264",
+      "name": "Hotel",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Kandıra",
+      "address": null,
+      "lat": 41.1576053,
+      "lon": 30.1975839,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/375754264",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 145.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:386097284",
+      "name": "Kandıra Öğretmenevi",
+      "type": "ogretmenevi",
+      "province": "Kocaeli",
+      "district": "Kandıra",
+      "address": null,
+      "lat": 41.0701063,
+      "lon": 30.1529442,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/386097284",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 7596.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:401553705",
+      "name": "Kartepe Park Otel (Uygulama Oteli)",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Kartepe",
+      "address": null,
+      "lat": 40.7085787,
+      "lon": 30.1014988,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/401553705",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 4554.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:457940150",
+      "name": "Hisar Hotel",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Gebze",
+      "address": null,
+      "lat": 40.797857,
+      "lon": 29.4354214,
+      "location_status": "source_unverified",
+      "phone": "+905343572801",
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/457940150",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2353.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [
+          "phone"
+        ],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:467841124",
+      "name": "Donanma Otel ve Pansiyon",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Gölcük",
+      "address": "Merkez Mah., Donanma Cd., 9, 41650",
+      "lat": 40.7211163,
+      "lon": 29.8194652,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/467841124",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 412.9,
+        "osm_declared_district": "Gölcük",
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:591895488",
+      "name": "The NESS Hotel",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Başiskele",
+      "address": null,
+      "lat": 40.7025878,
+      "lon": 29.8827312,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/591895488",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 414.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:602546494",
+      "name": "The Green Park Kartepe Resort & Spa",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Kartepe",
+      "address": "Balaban Mah.",
+      "lat": 40.6540702,
+      "lon": 30.0961096,
+      "location_status": "source_unverified",
+      "phone": "+902623154700",
+      "website": "https://www.karteperesort.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/602546494",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 3985.2,
+        "osm_declared_district": "Kartepe",
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:604316982",
+      "name": "Hacının Mekanı",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": null,
+      "address": "Çayırova, Yavuz Sultan Selim Caddesi, 35, 41420",
+      "lat": 40.8142486,
+      "lon": 29.3718739,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/604316982",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "boundary_review",
+        "boundary_distance_m": 28.4,
+        "osm_declared_district": "Çayırova",
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:659500238",
+      "name": "Somya Otel",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Gebze",
+      "address": null,
+      "lat": 40.8003216,
+      "lon": 29.436226,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/659500238",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2602.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:846950535",
+      "name": "Hyatt House Gebze",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Gebze",
+      "address": "Tatlıkuyu Mahallesi, Güney Yanyol Caddesi, 1319/2. Sk. No:26/A, 41400",
+      "lat": 40.7945306,
+      "lon": 29.4420394,
+      "location_status": "source_unverified",
+      "phone": "+902626741234",
+      "website": "https://www.hyatt.com/hyatt-house/en-US/istxg-hyatt-house-gebze",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/846950535",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2548.0,
+        "osm_declared_district": "Gebze",
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": 4,
+      "hotel_stars_source": "osm:stars"
+    },
+    {
+      "id": "osm:way:866045615",
+      "name": "Hampton by Hilton Kocaeli Symbol",
+      "type": "otel",
+      "province": "Kocaeli",
+      "district": "Başiskele",
+      "address": "Ovacık, D-100 Karayolu, 41100",
+      "lat": 40.7570742,
+      "lon": 29.9793423,
+      "location_status": "source_unverified",
+      "phone": "+902623000300",
+      "website": "https://www.hilton.com/en/hotels/kcorehx-hampton-kocaeli-symbol/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/866045615",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 288.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:877590633",
+      "name": "Hanibaba Semt Konağı",
+      "type": "pansiyon",
+      "province": "Kocaeli",
+      "district": "Dilovası",
+      "address": null,
+      "lat": 40.7842768,
+      "lon": 29.5236832,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/877590633",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 636.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "guest_house",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    }
+  ],
+  "district_source": {
+    "provider": "topografya-osm",
+    "version": "v2026.10.0",
+    "license": "ODbL-1.0",
+    "url": "https://github.com/topografya/veri/blob/v2026.10.0/sinirlar/ilce/41.topo.json"
+  },
+  "contact_source": {
+    "provider": "osm-france-extract",
+    "url": "https://download.openstreetmap.fr/extracts/europe/turkey/marmara.osm.pbf",
+    "license": "ODbL-1.0",
+    "snapshot": "2026-12-23T03:02:50Z"
+  }
+}

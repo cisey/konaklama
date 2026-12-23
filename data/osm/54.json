@@ -1,0 +1,3165 @@
+{
+  "schema_version": 1,
+  "province_code": "54",
+  "province": "Sakarya",
+  "dataset": "osm",
+  "retrieved_at": "2026-12-23T09:16:06Z",
+  "records": [
+    {
+      "id": "osm:node:10000278571",
+      "name": "İpekyolu Hotel",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Sapanca",
+      "address": null,
+      "lat": 40.6919053,
+      "lon": 30.2690528,
+      "location_status": "source_unverified",
+      "phone": "+902645820404",
+      "website": "https://www.hotelipekyolu.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/10000278571",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2802.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:10802569485",
+      "name": "Room Room Hotel",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Sapanca",
+      "address": null,
+      "lat": 40.6901131,
+      "lon": 30.231392,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/10802569485",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2987.8,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:10858781793",
+      "name": "Çelik Saray Otel",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Pamukova",
+      "address": null,
+      "lat": 40.5030957,
+      "lon": 30.1589644,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/10858781793",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 3109.0,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:11166972387",
+      "name": "Kestane Dağ Evleri",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Sapanca",
+      "address": null,
+      "lat": 40.6794153,
+      "lon": 30.2246274,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": "https://www.instagram.com/kestane.dagevleri/?hl=tr",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/11166972387",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 4138.8,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:11656242714",
+      "name": "Vital Göl Sapanca",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Sapanca",
+      "address": "Yanık Mahallesi, Portakal Çiçeği Caddesi Garaj Yolu sk., 102, 54600",
+      "lat": 40.7090597,
+      "lon": 30.1604185,
+      "location_status": "source_unverified",
+      "phone": "+905323530885",
+      "website": "https://www.vitalgolsapanca.com.tr/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/11656242714",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 376.7,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "contact:website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:11780081745",
+      "name": "Ramada Otel Sakarya Hendek",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Hendek",
+      "address": null,
+      "lat": 40.7926476,
+      "lon": 30.7384497,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/11780081745",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 8165.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:11917731251",
+      "name": "My Resort Prive",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Sapanca",
+      "address": "Uzunkum Mahallesi, Köydışı Sokak, No.16, 54600",
+      "lat": 40.6915495,
+      "lon": 30.3174876,
+      "location_status": "source_unverified",
+      "phone": "+905497748354",
+      "website": "https://www.myresortprive.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/11917731251",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 835.2,
+        "osm_declared_district": "Sapanca",
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:11970003529",
+      "name": "Zenit Bungalov",
+      "type": "bungalov",
+      "province": "Sakarya",
+      "district": "Sapanca",
+      "address": "Gazipaşa Mahallesi, Balkaya 1 Caddesi, 1, 54600",
+      "lat": 40.6782601,
+      "lon": 30.2489027,
+      "location_status": "source_unverified",
+      "phone": "+905308866227",
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/11970003529",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 4374.9,
+        "osm_declared_district": "Sapanca",
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": []
+      },
+      "osm_tourism": "chalet",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:12018183369",
+      "name": "Poyrazlar Caravan Camping",
+      "type": "kamp",
+      "province": "Sakarya",
+      "district": "Adapazarı",
+      "address": null,
+      "lat": 40.8329023,
+      "lon": 30.4696009,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/12018183369",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1192.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "camp_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:12118085901",
+      "name": "Dennis Quality XL",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Sapanca",
+      "address": "Polat Merkez Sokak, 18, 54600",
+      "lat": 40.6645528,
+      "lon": 30.2852583,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/12118085901",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2644.7,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:12142165801",
+      "name": "Sapanca Fine Deluxe",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Sapanca",
+      "address": "Sedef Sokak, 37/1, 54600",
+      "lat": 40.6988189,
+      "lon": 30.2393491,
+      "location_status": "source_unverified",
+      "phone": "+905356595454",
+      "website": "https://www.sapancafinedeluxe.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/12142165801",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2062.1,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:12793934201",
+      "name": "Forest Lake Caravan Camping",
+      "type": "kamp",
+      "province": "Sakarya",
+      "district": "Adapazarı",
+      "address": null,
+      "lat": 40.8376482,
+      "lon": 30.4764589,
+      "location_status": "source_unverified",
+      "phone": "+905326747897",
+      "website": "http://forestlakecamping.com",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/12793934201",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 783.8,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "camp_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:12912857560",
+      "name": "Sapanca Resort Hotel",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Sapanca",
+      "address": null,
+      "lat": 40.7021387,
+      "lon": 30.1999261,
+      "location_status": "source_unverified",
+      "phone": "+902645922530",
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/12912857560",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1519.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [
+          "phone"
+        ],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:12985968737",
+      "name": "Filinta Erkek Ögrenci Yurdu",
+      "type": "yurt",
+      "province": "Sakarya",
+      "district": "Adapazarı",
+      "address": null,
+      "lat": 40.7759173,
+      "lon": 30.3972588,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/12985968737",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 920.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hostel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:13192527865",
+      "name": "Altınova Otel",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Serdivan",
+      "address": null,
+      "lat": 40.7664502,
+      "lon": 30.3733746,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/13192527865",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 678.0,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:13458184531",
+      "name": "Sertaç Otel",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Serdivan",
+      "address": "İstiklal, Muhsin Yazıcıoğlu Caddesi, 96, 54050",
+      "lat": 40.7694854,
+      "lon": 30.3782567,
+      "location_status": "source_unverified",
+      "phone": "+902647773400",
+      "website": "https://www.sertachotel.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/13458184531",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 516.9,
+        "osm_declared_district": "Serdivan",
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:13771351401",
+      "name": "Orman ve göl manzaralı Bungalov",
+      "type": "bungalov",
+      "province": "Sakarya",
+      "district": "Sapanca",
+      "address": null,
+      "lat": 40.6781835,
+      "lon": 30.2670006,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/13771351401",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 4328.1,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "apartment",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:13907802535",
+      "name": "Postoplu Huzur Kaplıca Evleri",
+      "type": "apart",
+      "province": "Sakarya",
+      "district": "Akyazı",
+      "address": null,
+      "lat": 40.6291461,
+      "lon": 30.6573164,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": "http://www.kuzulukhuzurkaplica.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/13907802535",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 6981.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "apartment",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:14214128884",
+      "name": "İncipark Otel",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Adapazarı",
+      "address": null,
+      "lat": 40.7920222,
+      "lon": 30.3728043,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": "https://www.inciparkhotel.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/14214128884",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 121.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:14226008435",
+      "name": "PERA NORTH HOTEL",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Kocaali",
+      "address": "Yalı Mahallesi, 249. Sokak",
+      "lat": 41.0764858,
+      "lon": 30.851944,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/14226008435",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 131.6,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood",
+          "addr:street"
+        ],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:14226008437",
+      "name": "Yasin Pansiyon",
+      "type": "pansiyon",
+      "province": "Sakarya",
+      "district": "Kocaali",
+      "address": "Yalı Mahallesi, 249. Sokak",
+      "lat": 41.0765056,
+      "lon": 30.8516172,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/14226008437",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": true,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 132.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood",
+          "addr:street"
+        ],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hostel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:14230295973",
+      "name": "Kocaali Karavan Parkı",
+      "type": "karavan",
+      "province": "Sakarya",
+      "district": "Kocaali",
+      "address": "Kadıköy Mahallesi, Sahil Yolu Caddesi",
+      "lat": 41.0720186,
+      "lon": 30.9359757,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/14230295973",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": true,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 75.9,
+        "osm_declared_district": "Kocaali",
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood",
+          "addr:street"
+        ],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "caravan_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:14500898801",
+      "name": "Bungalov",
+      "type": "bungalov",
+      "province": "Sakarya",
+      "district": "Sapanca",
+      "address": null,
+      "lat": 40.6741218,
+      "lon": 30.2858198,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/14500898801",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 3109.0,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:1557867294",
+      "name": "Hotel Limapark",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Serdivan",
+      "address": "İstiklal, 2. Cadde, 65, 54050",
+      "lat": 40.761322,
+      "lon": 30.3634106,
+      "location_status": "source_unverified",
+      "phone": "+902642114411",
+      "website": "https://www.limapark.com.tr/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/1557867294",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1207.5,
+        "osm_declared_district": "Serdivan",
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:2141724141",
+      "name": "Seçkin Hotel",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Erenler",
+      "address": null,
+      "lat": 40.7414248,
+      "lon": 30.4139217,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/2141724141",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 303.6,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:4283672789",
+      "name": "Kamalpaśa",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Serdivan",
+      "address": null,
+      "lat": 40.7478337,
+      "lon": 30.354365,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/4283672789",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1759.1,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:5296189646",
+      "name": "Arya",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Adapazarı",
+      "address": "Turan Caddesi, 24, 54000",
+      "lat": 40.7783398,
+      "lon": 30.4058955,
+      "location_status": "source_unverified",
+      "phone": "+902547772111",
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/5296189646",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1213.5,
+        "osm_declared_district": "Adapazarı",
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:5327741372",
+      "name": "Oba Otel",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Adapazarı",
+      "address": "Ankara Caddesi, 30, 54100",
+      "lat": 40.7791859,
+      "lon": 30.404364,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/5327741372",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1321.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:5327741373",
+      "name": "Baltürk Otel",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Adapazarı",
+      "address": "Ankara Caddesi, 39",
+      "lat": 40.7796683,
+      "lon": 30.4056876,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/5327741373",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1361.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:street",
+          "addr:housenumber"
+        ],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:5860898085",
+      "name": "Keskinoglu Tesisleri",
+      "type": "karavan",
+      "province": "Sakarya",
+      "district": "Hendek",
+      "address": null,
+      "lat": 40.7532342,
+      "lon": 30.6937333,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/5860898085",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 3753.0,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "caravan_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:6720447563",
+      "name": "Radisson BLU",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Arifiye",
+      "address": null,
+      "lat": 40.7216928,
+      "lon": 30.3821864,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/6720447563",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1494.1,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:7793939155",
+      "name": "Sakarya Polis Evi",
+      "type": "polisevi",
+      "province": "Sakarya",
+      "district": "Adapazarı",
+      "address": null,
+      "lat": 40.736187,
+      "lon": 30.3778048,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": "https://www.polisevi.com/sakarya-polisevi/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/7793939155",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 129.1,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "guest_house",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:7884252885",
+      "name": "Hippi House",
+      "type": "pansiyon",
+      "province": "Sakarya",
+      "district": "Adapazarı",
+      "address": "560., 20, 54100",
+      "lat": 40.749446,
+      "lon": 30.3820387,
+      "location_status": "source_unverified",
+      "phone": "+905548772706",
+      "website": "https://hippihouse.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/7884252885",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 432.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "guest_house",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:8414502069",
+      "name": "Karasu Akasya Apart",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Karasu",
+      "address": null,
+      "lat": 41.098057,
+      "lon": 30.6927015,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/8414502069",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1365.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:9032550862",
+      "name": "Mox Hotel Welness & Spa",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Sapanca",
+      "address": "çayiçi mah. izmit cad. no:44, izmit cad., 54200",
+      "lat": 40.6899773,
+      "lon": 30.2550605,
+      "location_status": "source_unverified",
+      "phone": "+902643101919",
+      "website": "https://www.moxhotel.com.tr/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/9032550862",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 3108.6,
+        "osm_declared_district": "Sapanca",
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:9075637886",
+      "name": "Merkez Otel",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Akyazı",
+      "address": null,
+      "lat": 40.6818463,
+      "lon": 30.6242777,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/9075637886",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 3547.8,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:9774753222",
+      "name": "Palmada",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Adapazarı",
+      "address": null,
+      "lat": 40.7717688,
+      "lon": 30.4094229,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/9774753222",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 506.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:9834974717",
+      "name": "Flat13 Sapanka",
+      "type": "apart",
+      "province": "Sakarya",
+      "district": "Sapanca",
+      "address": null,
+      "lat": 40.6788306,
+      "lon": 30.26119,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/9834974717",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 4334.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "apartment",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:9933682809",
+      "name": "Kastarcı Otel",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Sapanca",
+      "address": "Vehbibey Caddesi, 26",
+      "lat": 40.6923563,
+      "lon": 30.2681851,
+      "location_status": "source_unverified",
+      "phone": "+902645820485",
+      "website": "https://www.kastarciotel.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/9933682809",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2764.8,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:street",
+          "addr:housenumber"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:node:9966489042",
+      "name": "Göl Otel",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Sapanca",
+      "address": null,
+      "lat": 40.692825,
+      "lon": 30.2696385,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": "https://golotel.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/9966489042",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2694.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1082032356",
+      "name": "Sapanca Aqua Wellness SPA Hotel & Aqua Park",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Sapanca",
+      "address": null,
+      "lat": 40.6906005,
+      "lon": 30.2538698,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": "http://www.sapancaaquahotel.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1082032356",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 3034.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": [
+          "contact:website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1082733693",
+      "name": "Richmond Nua",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Sapanca",
+      "address": "Vakıf Caddesi, 7",
+      "lat": 40.6986045,
+      "lon": 30.265499,
+      "location_status": "source_unverified",
+      "phone": "+902645822100",
+      "website": "https://www.richmondnua.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1082733693",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2118.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:street",
+          "addr:housenumber"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": 5,
+      "hotel_stars_source": "osm:stars"
+    },
+    {
+      "id": "osm:way:1082739274",
+      "name": "Meca Deluxe Otel",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Sapanca",
+      "address": "Lokmanlar Caddesi, 9",
+      "lat": 40.6992793,
+      "lon": 30.2612213,
+      "location_status": "source_unverified",
+      "phone": "+902645821616",
+      "website": "https://mecadeluxeotel.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1082739274",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2101.8,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:street",
+          "addr:housenumber"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1084042796",
+      "name": "Natural Garden Kırkpınar",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Sapanca",
+      "address": null,
+      "lat": 40.6964088,
+      "lon": 30.2306079,
+      "location_status": "source_unverified",
+      "phone": "+905331535640",
+      "website": "https://www.naturalgardenkirkpinar.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1084042796",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2289.1,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1084643498",
+      "name": "Yankı Otel",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Sapanca",
+      "address": null,
+      "lat": 40.6934348,
+      "lon": 30.2667002,
+      "location_status": "source_unverified",
+      "phone": "+902645825222",
+      "website": "https://yankiotel.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1084643498",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2666.8,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1192261410",
+      "name": "Hampton by Hilton Sakarya",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Serdivan",
+      "address": "Arabacıalanı Mahallesi, Ünlü Sokak, 54050",
+      "lat": 40.7735168,
+      "lon": 30.3647058,
+      "location_status": "source_unverified",
+      "phone": "+902645290054",
+      "website": "https://www.hilton.com/en/hotels/kcoskhx-hampton-sakarya/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1192261410",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1275.5,
+        "osm_declared_district": "Serdivan",
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:133183778",
+      "name": "Termal Otel Kuzuluk",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Akyazı",
+      "address": null,
+      "lat": 40.6261726,
+      "lon": 30.6537405,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/133183778",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 6713.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1388017610",
+      "name": "Country Life Sapanca",
+      "type": "dag_evi",
+      "province": "Sakarya",
+      "district": "Sapanca",
+      "address": "Kırkpınar Soğuksu Mahallesi, Orkide 2, 20, 54600",
+      "lat": 40.700844,
+      "lon": 30.21541,
+      "location_status": "source_unverified",
+      "phone": "+905335038053",
+      "website": "https://clsvillas.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1388017610",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1731.4,
+        "osm_declared_district": "Sapanca",
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "chalet",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1429165991",
+      "name": "Taraklı Termal Park Otel",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Taraklı",
+      "address": null,
+      "lat": 40.3995125,
+      "lon": 30.4779366,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1429165991",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1811.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1441862205",
+      "name": "Sakarya Hotel",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Adapazarı",
+      "address": null,
+      "lat": 40.8011801,
+      "lon": 30.3681446,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1441862205",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 106.7,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1493363079",
+      "name": "A Diamond Hotel",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Sapanca",
+      "address": null,
+      "lat": 40.6862478,
+      "lon": 30.20458,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1493363079",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 3294.7,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1548547187",
+      "name": "the House Sapanca | 33",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Sapanca",
+      "address": "Kırkpınar, Tepebaşı, Sümbül 1 Sokak, 33",
+      "lat": 40.6876569,
+      "lon": 30.2103363,
+      "location_status": "source_unverified",
+      "phone": "+905016600099",
+      "website": "https://www.thehousesapanca.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1548547187",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 3164.9,
+        "osm_declared_district": "Sapanca",
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:housenumber"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1565090013",
+      "name": "Elite World Sapanca",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Sapanca",
+      "address": null,
+      "lat": 40.6890463,
+      "lon": 30.2966647,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1565090013",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2611.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1565405693",
+      "name": "Kocaali Karavan Parkı",
+      "type": "karavan",
+      "province": "Sakarya",
+      "district": "Kocaali",
+      "address": "Kadıköy Mahallesi, Sahil Yolu Caddesi",
+      "lat": 41.0722075,
+      "lon": 30.9361582,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1565405693",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": true,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 54.8,
+        "osm_declared_district": "Kocaali",
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood",
+          "addr:street"
+        ],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "caravan_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1568735977",
+      "name": "Ekşioğlu Apart Otel & Havuz",
+      "type": "apart",
+      "province": "Sakarya",
+      "district": "Kocaali",
+      "address": "Yalı Mahallesi, Fatih Sultan Mehmet Caddesi",
+      "lat": 41.0758123,
+      "lon": 30.8523896,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": "https://www.eksiogluapartotel.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1568735977",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 201.7,
+        "osm_declared_district": "Kocaali",
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood",
+          "addr:street"
+        ],
+        "phone": [],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1568735978",
+      "name": "Yasin Pansiyon",
+      "type": "pansiyon",
+      "province": "Sakarya",
+      "district": "Kocaali",
+      "address": "Yalı Mahallesi, 249. Sokak",
+      "lat": 41.07651,
+      "lon": 30.8516288,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1568735978",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": true,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 131.8,
+        "osm_declared_district": "Kocaali",
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood",
+          "addr:street"
+        ],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1568735979",
+      "name": "Pera North Horel",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Kocaali",
+      "address": "Yalı Mahallesi, 249. Sokak",
+      "lat": 41.0764415,
+      "lon": 30.8519226,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": "https://www.peranorthhotel.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1568735979",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 136.7,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood",
+          "addr:street"
+        ],
+        "phone": [],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1568735980",
+      "name": "KUZEY YILDIZI PANSİYON",
+      "type": "pansiyon",
+      "province": "Sakarya",
+      "district": "Kocaali",
+      "address": "Yalı Mahallesi, 204. Sokak",
+      "lat": 41.0761612,
+      "lon": 30.8514563,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": "https://travel.kocaali.com/kuzey-yildizi-pansiyon/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1568735980",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 171.6,
+        "osm_declared_district": "Kocaali",
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood",
+          "addr:street"
+        ],
+        "phone": [],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1569609405",
+      "name": "Saray Otel",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Kocaali",
+      "address": "Ağalar Mahallesi",
+      "lat": 41.0545623,
+      "lon": 30.8527976,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1569609405",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2339.2,
+        "osm_declared_district": "Kocaali",
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood"
+        ],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1569612376",
+      "name": "NEW ADA KONUK EVİ",
+      "type": "misafirhane",
+      "province": "Sakarya",
+      "district": "Kocaali",
+      "address": null,
+      "lat": 41.0539914,
+      "lon": 30.8516885,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1569612376",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2268.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1581340472",
+      "name": "Otel Ulusoy",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Erenler",
+      "address": null,
+      "lat": 40.7561022,
+      "lon": 30.4158125,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1581340472",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 810.0,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:1581340473",
+      "name": "Otel Evim",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Erenler",
+      "address": null,
+      "lat": 40.7601688,
+      "lon": 30.4146098,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1581340473",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 351.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:319019088",
+      "name": "Istanbul Mocamp",
+      "type": "kamp",
+      "province": "Sakarya",
+      "district": "Karasu",
+      "address": null,
+      "lat": 41.1137801,
+      "lon": 30.6832868,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/319019088",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 96.1,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "camp_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:389702255",
+      "name": "Sakarya Üniversitesi Kampüs Hotel",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Serdivan",
+      "address": null,
+      "lat": 40.7440196,
+      "lon": 30.3296504,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/389702255",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1491.7,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": 4,
+      "hotel_stars_source": "osm:stars"
+    },
+    {
+      "id": "osm:way:442569687",
+      "name": "Öğretmenevi",
+      "type": "ogretmenevi",
+      "province": "Sakarya",
+      "district": "Hendek",
+      "address": "Kemaliye Mah., Şehit Ali Gaffar Okkan Caddesi, 41",
+      "lat": 40.7954747,
+      "lon": 30.7445146,
+      "location_status": "source_unverified",
+      "phone": "+902646147955",
+      "website": "https://hendekogretmenevi.meb.k12.tr/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/442569687",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 7658.7,
+        "osm_declared_district": "Hendek",
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:housenumber"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:494925537",
+      "name": "Özkum",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Sapanca",
+      "address": null,
+      "lat": 40.6956236,
+      "lon": 30.2713221,
+      "location_status": "source_unverified",
+      "phone": "+902645822376",
+      "website": "https://www.ozkumpark.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/494925537",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2366.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:636610057",
+      "name": "TÜVASAŞ Misafirhanesi",
+      "type": "misafirhane",
+      "province": "Sakarya",
+      "district": "Serdivan",
+      "address": null,
+      "lat": 40.7573536,
+      "lon": 30.3731302,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/636610057",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 279.8,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "motel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:685876383",
+      "name": "Ramada",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Adapazarı",
+      "address": null,
+      "lat": 40.7612369,
+      "lon": 30.3925101,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/685876383",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 388.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:801359997",
+      "name": "Hotel Bonvie",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Adapazarı",
+      "address": null,
+      "lat": 40.7966914,
+      "lon": 30.3949114,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/801359997",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2048.1,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    },
+    {
+      "id": "osm:way:942466046",
+      "name": "Karasu KOC ***",
+      "type": "otel",
+      "province": "Sakarya",
+      "district": "Karasu",
+      "address": null,
+      "lat": 41.1095223,
+      "lon": 30.6906099,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/942466046",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "duplicate_review": false,
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 287.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
+    }
+  ],
+  "district_source": {
+    "provider": "topografya-osm",
+    "version": "v2026.10.0",
+    "license": "ODbL-1.0",
+    "url": "https://github.com/topografya/veri/blob/v2026.10.0/sinirlar/ilce/54.topo.json"
+  },
+  "contact_source": {
+    "provider": "osm-france-extract",
+    "url": "https://download.openstreetmap.fr/extracts/europe/turkey/marmara.osm.pbf",
+    "license": "ODbL-1.0",
+    "snapshot": "2026-12-23T03:02:50Z"
+  }
+}

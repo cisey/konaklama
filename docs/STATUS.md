@@ -1,0 +1,40 @@
+# Durum — 23.12.2026
+- Pilot: yalnız Kocaeli (41), Sakarya (54). KTB/MEB/EGM lisans incelemesi yapıldı; izin belirsiz kaynaklardan tesis verisi alınmadı.
+- İkinci [GitHub çekimi](https://github.com/cisey/konaklama/actions/runs/51295787412) başarılı: Kocaeli 100, Sakarya 70 OSM kaynak kaydı. Veri tarihi 23.12.2026 09:16:06 UTC. Toplam 170 **aday kayıt**; fiziksel teyit yok. Aday artefaktı 17645857987 indirildi, yerelde şema denetimi yapıldı ve pilot ODbL katmanına alındı; dört aynı ad/ilçe grubundaki sekiz kayıt olası tekrar olarak işaretlendi. Bunları otomatik birleştirmedik.
+- İlçe bilgisi eksik: Kocaeli 91/100, Sakarya 54/70. Koordinat mevcut: 170/170; tamamı kaynak konumu, doğrulanmadı. Adres, telefon, web sitesi, belge ve son fiziksel doğrulama alanları henüz işlenmedi (170/170 null); bunların kaynakta hiç olmadığı anlamına gelmez. Sivil kabul bilinmiyor.
+- Demo: Kocaeli 3, Sakarya 3; gerçek veri ile ayrı tutuldu.
+- Türkiye Atlası, Gezi, Yemek, Akaryakıt/Şarj README'leri; Türkiye Atlası mimari ve kaynak sözleşmesi salt okunur incelendi. İl bazlı JSON, kaynak kimliği, seçili il yükleme ve tarayıcı favorileri benimsendi. Var olan repo verisi aktarılmadı.
+- İlk CI: veri şeması ve JS geçti, Chromium runner uyumsuzluğu düzeltildi. [İkinci PR denetimi](https://github.com/cisey/konaklama/actions/runs/51295798217): veri, JS, önizleme ve Chromium smoke testi başarılı. Gerçek kayıt eklemesi sonrası güncel PR denetimi ayrıca çalışır.
+- Pilot PR kullanıcı onayına tabidir. Boş repo nedeniyle main'e sadece başlangıç README'si oluşturuldu. Uygulama dalda; yayın, merge, 81 il genişlemesi yok.
+
+## Pilot v0.2 — ilçe ve kaynak adaptörleri
+- Local Radar salt okunur inceleme: [classify.py](https://github.com/cisey/local-radar/blob/main/local_radar/classify.py) konaklama arama sözcükleri otel/pansiyon/apart, sınıflandırma öğretmenevi/konukevi/hostel/uygulama oteli de içerir; kamp gezi kuralında, polisevi ve bungalov ayrı kapsanmıyor. [ilce_ata.py](https://github.com/cisey/local-radar/blob/main/ilce_ata.py) geoBoundaries, STRtree, 250 m yakın/1000 m uzak eşiği ve onaylı yayın akışı. Google tabanlı çıktısı otomatik atlas girdisi yapılmaz. Gece taraması ve yemek yayını değiştirilmedi.
+- Topografya ODbL sınırları sabitlendi. Mevcut 170 kaynak noktasının 164 tanesi tek ilçe içinde ve 30 m dışında; 6 tanesi sınır incelemesi için ayrıldı. OSM iletişim etiketleri yeni aday çekiminde işlenir.
+- Pages için yayın kaynağı pilot-kocaeli-sakarya, /(root), .nojekyll; Settings → Pages ayarından etkinleştirilir. Ana dal ve Türkiye Atlası değişmez.
+- PR QA #8 başarıyla tamamlandı (5 adaptör/geometri testi, veri doğrulaması, uygulama sözdizimi, Chromium smoke). Overpass iletişim yenilemesi başarısız (HTTP/JSON erişim hatası); Marmara ODbL PBF alternatifine geçildi. Pages /index.html ve 41/54 JSON dosyaları HTTP 200 ile doğrulandı.
+
+- Marmara PBF aday aktarımı [Actions #9](https://github.com/cisey/konaklama/actions/runs/51299280039) başarılı; 170/170 kimlik ve ad/tür eşleşti. OSM kaynak anlık görüntüsü 2026-12-23T03:02:50Z. Kocaeli: adres 31, telefon 31, site 32; Sakarya: adres 28, telefon 22, site 28. Yerel doğrulama ardından kimlikler ve koordinatlar değişmeden ODbL katmanına alındı. Adresler kaynak parçası olabilir; iletişim sahipliği ve tesisin açık olması bağımsız doğrulanmadı.
+
+## Pilot v0.3 — telefon geri bildirimi
+- Favorilerin gerçek telefonda çalıştığı kullanıcı tarafından bildirildi.
+- OSM hostel kayıtlarından açık öğrenci yurdu veya KYK adlandırmalı üç kayıt (Kocaeli 2, Sakarya 1) yurt olarak ayrıldı. OSM özgün tourism etiketi korunur; 170 kimlik ve favoriler değişmez.
+- Leaflet 1.9.4 yerel BSD-2-Clause dosyaları; eski CDN CSS bütünlük özeti hatalıydı, ayrıca LayerGroup üzerinde bulunmayan getBounds çağrısı düzeltildi. Harita tercihi saklanır; OSM harita zemini internet bağlantısı gerektirir. Zemin hatası işaretçileri ve listeyi kaldırmaz.
+- Otel yıldızı alanı henüz tüm pilot kayıtlarında bilinmiyor; OSM stars adaptörü hazır, filtre doğrulanabilir veri geldiğinde açılacak.
+- Resmî kaynaklar dizini (resmi-konaklama.html) bağlantı tabanlı ilk aşama; tesis kataloğu izin incelemesine bağlı. Yol haritasında kalıcı olarak belirtildi.
+
+## Pilot v0.4 — liste ve sınıflandırma
+- Kullanıcı telefonunda harita görüntülendi. Liste açılışta 20 kartla sınırlı; "20 kayıt daha göster" ile artar. Filtre, il, Keşfet/Favoriler ve örnek modu değişince 20'ye döner. Harita ve arama bütün eşleşmeleri içerir.
+- 25 OSM kaydı, adındaki açık tesis türü ifadesiyle öğretmenevi, polisevi, misafirhane, bungalov, butik, apart veya pansiyon kategorisine ayrıldı. Kaynak tourism etiketi ve kimlik değişmedi; sivil kabul/işletme durumu hâlâ bilinmiyor. Karma "otel ve pansiyon" ifadesinde kaynak türü korundu. Bu kategoriler isimden türetilen aday sınıflardır, resmî sınıflandırma değildir.
+- Yıldız alanı için mevcut 170 kimlik üzerinden lisanslı PBF aday yenilemesi planlandı; sonuç doğrulanmadan canlı veriye aktarılmaz.
+
+### Yıldız adayları — 23.12.2026
+- [PBF aday yenilemesi #15](https://github.com/cisey/konaklama/actions/runs/51303225063), artefakt 17649274760: 170/170 kimlik, ad ve tür eşleşti. SHA256 8fbc488f712800225210c275ac5521d2d3e7aaef764c009d7643758b2f1eb496 doğrulandı. 9 kayıt stars etiketi içeriyor (Kocaeli 7, Sakarya 2; 5 yıldız 4, 4 yıldız 3, 3 ve 2 yıldız birer). Yalnız yıldız alanları değişti; eski kimlikler, iletişim, koordinatlar korunuyor. Kaynak anlık görüntüsü 2026-12-23T03:02:50Z. Resmî belge teyidi yok; kartlar OSM/teyitsiz etiketi taşır, diğer yıldızlar null kalır.
+
+## Yayılım otomasyonu hazırlığı
+- Ağsız kalite raporu (`scripts/audit.py`): 170 kayıt, 6 ilçe inceleme adayı, 5 aynı ad/ilçe çifti (10 kayıt); önceki dört grup ifadesi yerine güncel ölçüm beş gruptur. Silinen kimlik, boş il veya temel kimlik alanı değişimi aday yayını için inceleme gerektirir. Hiçbir kayıt birleştirilmedi/silinmedi.
+- GitHub Actions kalite raporu artefaktı ve aday/baz karşılaştırması eklendi; veri şeması denetimi Türkiye geneli kaba koordinat sınırını ve ilçe poligonunu ayrı denetler. Overpass kaynak zaman damgası yoksa aday alımı durur.
+- [Otomasyon sözleşmesi](AUTOMATION.md): bölgesel PBF ilk çıkarım, il seçici/genel konfigürasyon ve onaylı bölgesel yayılım planı. Yeni il çekilmedi, ana dala/Türkiye Atlası'na dokunulmadı.
+
+## Proje hafızası ve devir — 23.12.2026
+- [Proje rehberi](PROJECT_GUIDE.md) ve [geliştirme protokolü](../AGENTS.md) eklendi; README başından bağlantılı. Kararlar, öncelikli kalan işler, komutlar, kapsam/onay, kaynak ilkeleri ve her iş paketinde güncelleme kuralı kalıcıdır.
+- Önceki otomasyon PR QA [#20](https://github.com/cisey/konaklama/actions/runs/51304729457) başarılı. Bu iş yalnız dokümantasyon; tesis verisi ve arayüz değişmedi.
