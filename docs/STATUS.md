@@ -14,3 +14,10 @@
 - PR QA #8 başarıyla tamamlandı (5 adaptör/geometri testi, veri doğrulaması, uygulama sözdizimi, Chromium smoke). Overpass iletişim yenilemesi başarısız (HTTP/JSON erişim hatası); Marmara ODbL PBF alternatifine geçildi. Pages /index.html ve 41/54 JSON dosyaları HTTP 200 ile doğrulandı.
 
 - Marmara PBF aday aktarımı [Actions #9](https://github.com/cisey/konaklama/actions/runs/51299280039) başarılı; 170/170 kimlik ve ad/tür eşleşti. OSM kaynak anlık görüntüsü 2026-12-23T03:02:50Z. Kocaeli: adres 31, telefon 31, site 32; Sakarya: adres 28, telefon 22, site 28. Yerel doğrulama ardından kimlikler ve koordinatlar değişmeden ODbL katmanına alındı. Adresler kaynak parçası olabilir; iletişim sahipliği ve tesisin açık olması bağımsız doğrulanmadı.
+
+## Pilot v0.3 — telefon geri bildirimi
+- Favorilerin gerçek telefonda çalıştığı kullanıcı tarafından bildirildi.
+- OSM hostel kayıtlarından açık öğrenci yurdu veya KYK adlandırmalı üç kayıt (Kocaeli 2, Sakarya 1) yurt olarak ayrıldı. OSM özgün tourism etiketi korunur; 170 kimlik ve favoriler değişmez.
+- Leaflet 1.9.4 yerel BSD-2-Clause dosyaları; eski CDN CSS bütünlük özeti hatalıydı, ayrıca LayerGroup üzerinde bulunmayan getBounds çağrısı düzeltildi. Harita tercihi saklanır; OSM harita zemini internet bağlantısı gerektirir. Zemin hatası işaretçileri ve listeyi kaldırmaz.
+- Otel yıldızı alanı henüz tüm pilot kayıtlarında bilinmiyor; OSM stars adaptörü hazır, filtre doğrulanabilir veri geldiğinde açılacak.
+- Resmî kaynaklar dizini (resmi-konaklama.html) bağlantı tabanlı ilk aşama; tesis kataloğu izin incelemesine bağlı. Yol haritasında kalıcı olarak belirtildi.

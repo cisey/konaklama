@@ -1,7 +1,7 @@
 import sys,unittest,json
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
-from adapters.osm import phone_value,website_value,address_value,convert
+from adapters.osm import phone_value,website_value,address_value,convert,accommodation_type,hotel_stars
 from adapters.official import links
 from boundaries import DistrictIndex,inside,source
 P=json.loads((Path(__file__).resolve().parents[1]/'data/provinces.json').read_text())
@@ -16,6 +16,15 @@ class Adapters(unittest.TestCase):
     def test_address(self):
         self.assertEqual(address_value({'addr:street':'Test Caddesi','addr:housenumber':'12'}),('Test Caddesi, 12',['addr:street','addr:housenumber']))
         self.assertEqual(address_value({'addr:postcode':'41000'}),(None,[]))
+    def test_accommodation_type_and_stars(self):
+        self.assertEqual(accommodation_type({'tourism':'hostel','name':'Erkek Öğrenci Yurdu'}),'yurt')
+        self.assertEqual(accommodation_type({'tourism':'hostel','name':'KYK Nilüfer Hatun'}),'yurt')
+        self.assertEqual(accommodation_type({'tourism':'hostel','name':'Yasin Pansiyon'}),'hostel')
+        self.assertEqual(accommodation_type({'tourism':'hotel','name':'Yurt Otel'}),'otel')
+        self.assertEqual(hotel_stars({'stars':'4'},'otel'),4)
+        for value in ('4.5','6','0','4;5',None):
+            self.assertIsNone(hotel_stars({'stars':value},'otel'))
+        self.assertIsNone(hotel_stars({'stars':'5'},'yurt'))
     def test_geometry(self):
         ring=[(0,0),(10,0),(10,10),(0,10),(0,0)]
         hole=[(2,2),(4,2),(4,4),(2,4),(2,2)]

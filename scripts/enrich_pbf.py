@@ -3,7 +3,7 @@ Usage: ids <file> OR enrich <filtered.osm> <state.txt> <output-dir>.
 Raw extract/XML is never published; only allowed tags enter the ODbL records.
 """
 import pathlib,sys,json,xml.etree.ElementTree as ET
-from adapters.osm import TYPES,norm,pick,phone_value,website_value,address_value
+from adapters.osm import TYPES,accommodation_type,hotel_stars,norm,pick,phone_value,website_value,address_value
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 SOURCE='https://download.openstreetmap.fr/extracts/europe/turkey/marmara.osm.pbf'
 CODES=('41','54')
@@ -32,9 +32,10 @@ def enrich(xml,state,output):
         counts={'matched':0,'missing_or_changed':0,'address':0,'phone':0,'website':0}
         for r in d['records']:
             t=tags.get(r['id'])
-            if not t or not t.get('name') or norm(t['name'])!=norm(r['name']) or TYPES.get(t.get('tourism'))!=r['type']:
+            if not t or not t.get('name') or norm(t['name'])!=norm(r['name']) or t.get('tourism')!=r.get('osm_tourism',t.get('tourism')) or t.get('tourism') not in TYPES or accommodation_type(t)!=r['type']:
                 counts['missing_or_changed']+=1;continue
             counts['matched']+=1
+            r['hotel_stars']=hotel_stars(t,r['type']);r['hotel_stars_source']='osm:stars' if r['hotel_stars'] else None
             for field,result in [('address',address_value(t)),('phone',pick(t,['contact:phone','phone'],phone_value)),('website',pick(t,['contact:website','website'],website_value))]:
                 v,keys=result;r[field]=v;r['field_sources'][field]=keys;counts[field]+=bool(v)
         if not counts['matched']:raise RuntimeError(f'{code}: no matching OSM source objects')

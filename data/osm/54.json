@@ -46,7 +46,10 @@
         "website": [
           "website"
         ]
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:10802569485",
@@ -85,7 +88,10 @@
         "address": [],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:10858781793",
@@ -124,7 +130,10 @@
         "address": [],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:11166972387",
@@ -165,7 +174,10 @@
         "website": [
           "website"
         ]
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:11656242714",
@@ -213,7 +225,10 @@
         "website": [
           "contact:website"
         ]
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:11780081745",
@@ -252,7 +267,10 @@
         "address": [],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:11917731251",
@@ -300,7 +318,10 @@
         "website": [
           "website"
         ]
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:11970003529",
@@ -346,7 +367,10 @@
           "phone"
         ],
         "website": []
-      }
+      },
+      "osm_tourism": "chalet",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:12018183369",
@@ -385,7 +409,10 @@
         "address": [],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "camp_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:12118085901",
@@ -428,7 +455,10 @@
         ],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:12142165801",
@@ -475,7 +505,10 @@
         "website": [
           "website"
         ]
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:12793934201",
@@ -518,7 +551,10 @@
         "website": [
           "website"
         ]
-      }
+      },
+      "osm_tourism": "camp_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:12912857560",
@@ -559,12 +595,15 @@
           "phone"
         ],
         "website": []
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:12985968737",
       "name": "Filinta Erkek Ögrenci Yurdu",
-      "type": "hostel",
+      "type": "yurt",
       "province": "Sakarya",
       "district": "Adapazarı",
       "address": null,
@@ -598,7 +637,10 @@
         "address": [],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "hostel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:13192527865",
@@ -637,7 +679,10 @@
         "address": [],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:13458184531",
@@ -685,7 +730,10 @@
         "website": [
           "website"
         ]
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:13771351401",
@@ -724,7 +772,10 @@
         "address": [],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "apartment",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:13907802535",
@@ -765,7 +816,10 @@
         "website": [
           "website"
         ]
-      }
+      },
+      "osm_tourism": "apartment",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:14214128884",
@@ -806,7 +860,10 @@
         "website": [
           "website"
         ]
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:14226008435",
@@ -848,7 +905,10 @@
         ],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:14226008437",
@@ -890,7 +950,10 @@
         ],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "hostel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:14230295973",
@@ -932,7 +995,10 @@
         ],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "caravan_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:14500898801",
@@ -971,7 +1037,10 @@
         "address": [],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:1557867294",
@@ -1019,7 +1088,10 @@
         "website": [
           "website"
         ]
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:2141724141",
@@ -1058,7 +1130,10 @@
         "address": [],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:4283672789",
@@ -1097,7 +1172,10 @@
         "address": [],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:5296189646",
@@ -1142,7 +1220,10 @@
           "phone"
         ],
         "website": []
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:5327741372",
@@ -1185,7 +1266,10 @@
         ],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:5327741373",
@@ -1227,7 +1311,10 @@
         ],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:5860898085",
@@ -1266,7 +1353,10 @@
         "address": [],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "caravan_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:6720447563",
@@ -1305,7 +1395,10 @@
         "address": [],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:7793939155",
@@ -1346,7 +1439,10 @@
         "website": [
           "website"
         ]
-      }
+      },
+      "osm_tourism": "guest_house",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:7884252885",
@@ -1393,7 +1489,10 @@
         "website": [
           "website"
         ]
-      }
+      },
+      "osm_tourism": "guest_house",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:8414502069",
@@ -1432,7 +1531,10 @@
         "address": [],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:9032550862",
@@ -1479,7 +1581,10 @@
         "website": [
           "website"
         ]
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:9075637886",
@@ -1518,7 +1623,10 @@
         "address": [],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:9774753222",
@@ -1557,7 +1665,10 @@
         "address": [],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:9834974717",
@@ -1596,7 +1707,10 @@
         "address": [],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "apartment",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:9933682809",
@@ -1642,7 +1756,10 @@
         "website": [
           "website"
         ]
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:node:9966489042",
@@ -1683,7 +1800,10 @@
         "website": [
           "website"
         ]
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:way:1082032356",
@@ -1724,7 +1844,10 @@
         "website": [
           "contact:website"
         ]
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:way:1082733693",
@@ -1770,7 +1893,10 @@
         "website": [
           "website"
         ]
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:way:1082739274",
@@ -1816,7 +1942,10 @@
         "website": [
           "website"
         ]
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:way:1084042796",
@@ -1859,7 +1988,10 @@
         "website": [
           "website"
         ]
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:way:1084643498",
@@ -1902,7 +2034,10 @@
         "website": [
           "website"
         ]
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:way:1192261410",
@@ -1949,7 +2084,10 @@
         "website": [
           "website"
         ]
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:way:133183778",
@@ -1988,7 +2126,10 @@
         "address": [],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:way:1388017610",
@@ -2036,7 +2177,10 @@
         "website": [
           "website"
         ]
-      }
+      },
+      "osm_tourism": "chalet",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:way:1429165991",
@@ -2075,7 +2219,10 @@
         "address": [],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:way:1441862205",
@@ -2114,7 +2261,10 @@
         "address": [],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:way:1493363079",
@@ -2153,7 +2303,10 @@
         "address": [],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:way:1548547187",
@@ -2200,7 +2353,10 @@
         "website": [
           "website"
         ]
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:way:1565090013",
@@ -2239,7 +2395,10 @@
         "address": [],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:way:1565405693",
@@ -2281,7 +2440,10 @@
         ],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "caravan_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:way:1568735977",
@@ -2325,7 +2487,10 @@
         "website": [
           "website"
         ]
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:way:1568735978",
@@ -2367,7 +2532,10 @@
         ],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:way:1568735979",
@@ -2411,7 +2579,10 @@
         "website": [
           "website"
         ]
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:way:1568735980",
@@ -2455,7 +2626,10 @@
         "website": [
           "website"
         ]
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:way:1569609405",
@@ -2496,7 +2670,10 @@
         ],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:way:1569612376",
@@ -2535,7 +2712,10 @@
         "address": [],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:way:1581340472",
@@ -2574,7 +2754,10 @@
         "address": [],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:way:1581340473",
@@ -2613,7 +2796,10 @@
         "address": [],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:way:319019088",
@@ -2652,7 +2838,10 @@
         "address": [],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "camp_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:way:389702255",
@@ -2691,7 +2880,10 @@
         "address": [],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:way:442569687",
@@ -2738,7 +2930,10 @@
         "website": [
           "website"
         ]
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:way:494925537",
@@ -2781,7 +2976,10 @@
         "website": [
           "website"
         ]
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:way:636610057",
@@ -2820,7 +3018,10 @@
         "address": [],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "motel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:way:685876383",
@@ -2859,7 +3060,10 @@
         "address": [],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:way:801359997",
@@ -2898,7 +3102,10 @@
         "address": [],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     },
     {
       "id": "osm:way:942466046",
@@ -2937,7 +3144,10 @@
         "address": [],
         "phone": [],
         "website": []
-      }
+      },
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null
     }
   ],
   "district_source": {

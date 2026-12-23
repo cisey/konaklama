@@ -4,6 +4,15 @@ from collections import Counter
 TYPES={'hotel':'otel','motel':'motel','guest_house':'pansiyon','hostel':'hostel','apartment':'apart','chalet':'dag_evi','camp_site':'kamp','caravan_site':'karavan','resort':'tatil_koyu'}
 def norm(s):
     return ''.join(c for c in unicodedata.normalize('NFD',s.lower().replace('ı','i')) if not unicodedata.combining(c))
+def accommodation_type(tags):
+    raw=tags.get('tourism')
+    name=norm(tags.get('name',''))
+    if raw=='hostel' and (tags.get('amenity')=='student_accommodation' or re.search(r'\bogrenci\s+yurd(?:u|lari)?\b|\bkyk\b',name)):
+        return 'yurt'
+    return TYPES[raw]
+def hotel_stars(tags,kind):
+    value=tags.get('stars')
+    return int(value) if kind=='otel' and isinstance(value,str) and re.fullmatch(r'[1-5]',value) else None
 def clean(value):
     if not isinstance(value,str):return None
     value=' '.join(value.split())
@@ -52,7 +61,7 @@ def convert(e,p,index):
     phone,phone_tags=pick(t,['contact:phone','phone'],phone_value)
     website,website_tags=pick(t,['contact:website','website'],website_value)
     src={'provider':'osm','url':f"https://www.openstreetmap.org/{e['type']}/{e['id']}",'license':'ODbL-1.0'}
-    return dict(id=f"osm:{e['type']}:{e['id']}",name=t['name'],type=TYPES[t['tourism']],province=p['name'],district=district,address=address,lat=lat,lon=lon,location_status='source_unverified' if lat is not None else 'unknown',phone=phone,website=website,certificate_type=None,certificate_status=None,civilian_access='unknown',features=dict(parking=None,accessibility=None,family=None),source=src,last_verified=None,field_sources={'address':address_tags,'phone':phone_tags,'website':website_tags},district_assignment={'status':status,'boundary_distance_m':distance,'osm_declared_district':declared,'conflict':bool(declared and district and declared!=district)})
+    return dict(id=f"osm:{e['type']}:{e['id']}",name=t['name'],type=accommodation_type(t),osm_tourism=t['tourism'],hotel_stars=hotel_stars(t,accommodation_type(t)),hotel_stars_source='osm:stars' if hotel_stars(t,accommodation_type(t)) else None,province=p['name'],district=district,address=address,lat=lat,lon=lon,location_status='source_unverified' if lat is not None else 'unknown',phone=phone,website=website,certificate_type=None,certificate_status=None,civilian_access='unknown',features=dict(parking=None,accessibility=None,family=None),source=src,last_verified=None,field_sources={'address':address_tags,'phone':phone_tags,'website':website_tags},district_assignment={'status':status,'boundary_distance_m':distance,'osm_declared_district':declared,'conflict':bool(declared and district and declared!=district)})
 def annotate_duplicates(records):
     same=Counter((norm(x['name']),norm(x['district'] or '')) for x in records)
     for x in records:x['duplicate_review']=same[(norm(x['name']),norm(x['district'] or ''))]>1

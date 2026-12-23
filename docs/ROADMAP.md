@@ -4,3 +4,10 @@
 2. KTB/MEB/EGM ile izinli tesis listesi ve sivil müşteri kabulü koşullarını teyit et. Kaynaklar arası aday eşleşmeleri manuel onayla.
 3. Pilot arayüzü gerçek telefonda dene; filtre, favori, erişim durumu, harita, kaynak ve veri hatalarını kontrol et. Kullanıcı onayı olmadan merge/yayın yok.
 4. Pilot onaylandıktan sonra 81 il için parçalı yayın ve sürümleme; Türkiye Atlası için ayrı PR ve uyumluluk incelemesi. Rezervasyon, fiyat tahmini veya puan sistemi yok.
+
+## Kullanıcı geri bildirimi — 23.12.2026
+- [x] Öğrenci yurtlarını hostel kategorisinden ayır; açık öğrenci yurdu/KYK ifadesi olan mevcut üç kayıt, kimlik korunarak ayrıldı. Genel misafir kabulü bilinmiyor.
+- [x] Harita: yerel Leaflet, FeatureGroup, yenileme tercihi, zemin bağlantı hatasında tekrar deneme.
+- [ ] Otel yıldızları (1–5 ve bilinmiyor): şema ve OSM stars etiketi adaptörü hazır. İzinli kaynaklardan sınıflandırma ve güncellik kontrolü yap; Bakanlık belgesiyle mümkünse teyit et. Kullanışlı veri oluşunca ayrı yıldız filtresi aç. Otel yıldızı Google yorum puanı değildir.
+- [x] Kültür Portalı mantığındaki resmî kaynak dizininin ilk aşaması: resmi-konaklama.html, il/kaynak türü/arama ile yalnızca resmî bağlantılar.
+- [ ] Resmî konaklama tesis kataloğu: Gezi Atlası kültur-portali.html örneğindeki il, tür, arama ve bağımsız kaynak kartları; ancak tesis bazlı veriyi izinli kaynağa ve güncellik doğrulamasına bağla. İzin yoksa dizin bağlantı düzeyinde kalır. Ana atlas entegrasyonu ve 81 il, pilot onayından sonra.
