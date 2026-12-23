@@ -98,3 +98,7 @@ Bölge seçimi `data/regions.json`, plan ve kapsam kontrolü `scripts/regions.py
 ### Güncel devir notu — yayın incelemesi
 
 İl grubu için tek Markdown özeti ve JSON fark/ SHA-256 raporu; kaynak metadata, alan kaybı, eski/karışık snapshot ve üretim dizini koruması hazır. 27 yerel test, eski gerçek adayla 170 kayıt / 0 kimlik ve alan değeri farkı / 0 sert engel. Yeni il çekmeden önce açık kullanıcı onayı gerekli. Onay geldiğinde izinli sınır/kaynak doğrulama ve ilk grup aday koşusu. Ayrıntı [AUTOMATION.md](AUTOMATION.md).
+
+### Genişleme öncesi uyumluluk denetimi
+
+[INTEGRATION_AUDIT.md](INTEGRATION_AUDIT.md): Türkiye Atlası salt okunur sözleşme farkları ve çözüm. Ortak nötr temalar, footer, masaüstü yan harita, favori çoklu sekme kilidi; aday köprü 170 ham/169 aday/0 doğrulanmış rota. Türkiye Atlası entegrasyonu gerçekleşmedi, yalnız yerel prova. Kullanıcı pilot onayı bekleniyor.

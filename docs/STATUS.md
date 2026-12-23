@@ -62,3 +62,7 @@
 ## Yayın inceleme paketi — 23.12.2026
 
 Önceki [bölgesel QA](https://github.com/cisey/konaklama/actions/runs/51317878829) başarılı. Bu pakette kaynak alanı kaybı / eski anlık görüntü / karışık checksum kontrolleri, PBF metadata ve OSM etiket izin kontrolü, doğrulanmamış iddia koruması, üretim yollarına yazma engeli ve SHA-256 bağlı Markdown + JSON inceleme özeti eklendi. 27 yerel test ve önceki gerçek aday artefaktı ile ağsız şema/fark kontrolü başarılı: 170 kayıt, 0 kimlik ve iletişim/yıldız değeri farkı, 14 yuvarlama, 6 ilçe ve 5 tekrar adayı, 0 sert engel. Yeni indirme ve yayın yapılmadı; veri/UI değişmedi. İlk grup genişleme onayı ve büyük grup ölçümü açık. Polisevleri ayrı sonraki çalışma.
+
+## Genişleme öncesi entegrasyon ve arayüz denetimi — 23.12.2026
+
+[INTEGRATION_AUDIT.md](INTEGRATION_AUDIT.md) ayrıntıları. Türkiye Atlası aktif c50fef7 ve diğer atlaslar salt okunur incelendi. Nötr açık/koyu renkler, kompakt kart, masaüstü sağ harita, iki sayfada ortak footer, Web Locks ile favori veri kaybı engeli, bozuk depoda yazma koruması, il/katman şema kontrolü. Ayrı yayın kapalı entegrasyon provası 170 ham / 169 aday / 0 doğrulanmış rota hedefi; 29 yerel birim testi, JS sözdizimi ve önizleme üretimi başarılı. Yerel Chromium binary eksik; tam tarayıcı testi Actions ile. Canlı tesis JSON, main ve diğer atlaslar değiştirilmedi.

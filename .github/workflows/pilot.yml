@@ -20,7 +20,7 @@ permissions:
   contents: read
 jobs:
   qa:
-    if: github.event_name != 'push' || (contains(github.event.head_commit.message, 'PBF discovery') || contains(github.event.head_commit.message, 'regional plan QA') || contains(github.event.head_commit.message, 'data quality QA'))
+    if: github.event_name != 'push' || (contains(github.event.head_commit.message, 'PBF discovery') || contains(github.event.head_commit.message, 'regional plan QA') || contains(github.event.head_commit.message, 'data quality QA') || contains(github.event.head_commit.message, 'integration audit QA'))
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v5
@@ -33,7 +33,12 @@ jobs:
           path: |
             quality-report.json
             quality-review.md
-      - run: node --check app.js
+      - run: node --check app.js && node --check official.js
+      - run: python3 scripts/atlas_bridge.py --output atlas-integration-candidates.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: atlas-integration-audit
+          path: atlas-integration-candidates.json
       - run: python3 scripts/preview.py konaklama-pilot.html
       - uses: actions/upload-artifact@v4
         with:
@@ -48,6 +53,7 @@ jobs:
           python3 -m http.server 8000 >/tmp/atlas-server.log 2>&1 &
           for i in {1..20}; do curl -fs http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
           node tests/ui.cjs
+          node tests/audit-ui.cjs
   osm-candidates:
     if: (github.event_name == 'workflow_dispatch' && inputs.mode == 'overpass') || (github.event_name == 'push' && contains(github.event.head_commit.message, 'retry OSM'))
     runs-on: ubuntu-24.04

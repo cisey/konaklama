@@ -1,0 +1,20 @@
+import sys,unittest,json,hashlib
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'scripts'))
+from atlas_bridge import bridge
+class BridgeTests(unittest.TestCase):
+    def test_candidate_only_and_favorite_identity(self):
+        rev='a'*40;doc=bridge(rev);self.assertFalse(doc['publication_approved'])
+        rows=[r for p in doc['parts'] for r in p['records']]
+        excluded={r['id'] for f in (ROOT/'data/reviews').glob('*.json') for r in json.loads(f.read_text())['reviews']}
+        total=sum(p['raw_count'] for p in doc['parts'])
+        self.assertEqual(doc['summary'],{'raw':total,'excluded':len(excluded),'candidates':total-len(excluded),'route_eligible':0})
+        self.assertFalse(excluded&{r['source_id'] for r in rows});self.assertEqual(len({r['source_id'] for r in rows}),total-len(excluded))
+        for r in rows:
+            self.assertEqual(r['source_ref'],['konaklama',r['province'],rev,r['source_id']])
+            self.assertIsNone(r['lat']);self.assertIsNone(r['lon']);self.assertFalse(r['route_eligible']);self.assertEqual(r['access_points'],[])
+            self.assertEqual(r['source_license'],'ODbL-1.0');self.assertFalse(r['source_id'].startswith('demo:'))
+        for p in doc['parts']:self.assertEqual(p['sha256'],hashlib.sha256((ROOT/p['path']).read_bytes()).hexdigest())
+    def test_requires_pinned_revision(self):
+        with self.assertRaises(ValueError):bridge('main')
+if __name__=='__main__':unittest.main()

@@ -28,3 +28,6 @@
 - [ ] Yeni yapılandırma ile onaylı ilk büyük grubun gerçek PBF koşusu ve toplam ağ/disk/RAM/süre ölçümü (henüz yapılmadı).
 
 - [x] Aday onay özeti: kaynak/faydalı alan kaybı kapısı, izinli metadata/etiket denetimi, SHA-256, üretim dizini koruması ve Markdown+JSON artefaktı; önceki gerçek pilot ile ağsız doğrulandı.
+
+- [x] Türkiye Atlası aktif okuyucu/hedef sözleşme farkları belgelenip yayın kapalı ODbL aday köprü provası hazırlandı; 169 aday/0 rota hedefi. Tema/footer uyumu ve çoklu sekme favori güvenliği uygulandı.
+- [ ] Kullanıcının mobil/masaüstü görünümü ve pilot onayı; ardından ilk yeni grup. Türkiye Atlası gerçek adaptör, rota ve favori taşıma ayrı onaylı PR.
