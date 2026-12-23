@@ -1,0 +1,23 @@
+# Kaynak uygunluğu — 23.12.2026
+
+| Kaynak | Bulgular | Pilot kararı |
+|---|---|---|
+| [KTB tesis sorgulama](https://www.ktb.gov.tr/genel/searchhotelgenel.aspx?lang=tr) | Ad, belge numarası/türü/durumu, tesis sınıfı, il, ilçe filtreleri. Sonuçlar dönemsel; güncel işletme durumunu garanti etmez. | Bağlantı, toplu veri aktarımı yok. |
+| [YİGM tesis yayımı](https://yigm.ktb.gov.tr/TR-456742/belgeli-tesis-bilgilerinin-yayimi.html) | Turizm İstatistikleri Sistemi kaynaklı sorguya yönlendiriyor. | Bağlantı. |
+| [KTB kullanım koşulları](https://www.ktb.gov.tr/TR-96808/site-kullanim-kosullari-yasal-uyari.html) | A.1 site eserlerinin izinsiz çoğaltım/yayımını sınırlıyor. Açık veri lisansı/yeniden dağıtım izni tespit edilmedi. | Yazılı izin alınana dek kazıma veya kopyalama yok. |
+| [YİGM aylık istatistikler](https://yigm.ktb.gov.tr/TR-275524/aylik-istatistikler.html) | XLS istatistik tabloları bulundu; tekil, yeniden dağıtılabilir güncel tesis envanteri olarak doğrulanmadı. | Kullanma. |
+| [TGA tesis entegrasyonu](https://tga.gov.tr/tesis-entegrasyon) | 2026/1 genelgesi, yetkilendirmeli işletme → merkez istatistik aktarımı; açık tesis okuma API'si değil. | Kullanma. |
+| [MEB öğretmenevi listesi](https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx) | İl, ilçe, kurum adı, telefon dizini; açık yeniden dağıtım lisansı doğrulanmadı. | Bağlantı; konaklama/civilian erişimini ayrıca teyit et. |
+| [Kocaeli Emniyet](https://kocaeli.pol.tr/kocaeli-polisevi) | Kurum sayfası ilde konaklama hizmeti veren polisevi olmadığını belirtiyor. | Konaklama olarak ekleme. |
+| [Sakarya Emniyet](https://sakarya.pol.tr/sosyal-tesisler) | Konaklama tarifesi ve rezervasyon koşulları yayımlanmış; yeniden kullanım lisansı doğrulanmadı. | Bağlantı; sivil erişim için koşulları doğrudan kontrol et. |
+| Diğer kamu misafirhaneleri | Kuruma özel konaklama ve sivil kabul koşulları, ortak açık lisanslı ulusal envanter doğrulanmadı. | Kurum bazında ayrı kaynak/izin araştırması; varsayım yok. |
+| [OSM lisansı](https://www.openstreetmap.org/copyright/tr) | ODbL 1.0, atıf ve türetilmiş veritabanı paylaşım yükümlülükleri. | Uygun; ayrı `data/osm/` katmanı. |
+| Google Haritalar ve ticari platformlar | İzinli toplu yeniden yayım kaynağı olarak kabul edilmedi. | Aktarım yok. |
+
+Bakanlığın **tesis bazlı**, açık izinli indirilebilir Excel/CSV veya belgelenmiş kamuya açık okuma API'si araştırmada doğrulanamadı; yokluğu kesinleşmiş değildir. Bakanlıktan anonim, tesis bazlı lisanslı veri ve yeniden dağıtım izni yazılı olarak sorulmalı (istatistik@ktb.gov.tr, sorgu sayfasındaki iletişim). Kamu sayfalarının HTML/telefon listeleri topluca alınmadı.
+
+## OSM yöntemi
+
+Overpass sorgusu ISO3166-2 TR-41 / TR-54 idari alanlarında tourism etiketlerini seçer; yalnız adlandırılmış konaklamalar. İl sınırı sorgu alanından, ilçe yalnız açıkça eşleşen addr:district/addr:city etiketinden; bilinmeyen ilçe null. Nokta ya da poligon merkezinin giriş olduğu varsayılmaz. Kaynak URL, OSM tür/ID, çekim tarihi ve ODbL işaretlenir. Çekim tarihi fiziksel doğrulama değildir. Tesis durumu, sivil erişim, belge durumu bilinmiyor. Ad/ilçe ve yakın koordinat çakışmaları manuel inceleme gerektirir. Aynı kimlik tek kayda; eşleşme şüphesi olanlar raporlanır, otomatik birleştirilmez.
+
+Bu ortamda Overpass erişimi HTTP 503; web erişimi de sorgu URL'sini getiremedi. CI'daki ayrı, elle değerlendirilecek pilot çekim işinde yeniden denenir; başarısızlık gerçek tesisin olmadığı anlamına gelmez. OSM çıkarımı resmi veriden ayrı; [ODbL tam metni](https://opendatacommons.org/licenses/odbl/1-0/). Harita döşemeleri [OSM tile kuralları](https://operations.osmfoundation.org/policies/tiles/) kapsamında yalnız kullanıcı haritayı açtığında yüklenir, önceden toplu indirme yok.

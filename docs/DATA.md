@@ -1,0 +1,5 @@
+# Konaklama veri sözleşmesi v1
+
+Her il bir JSON nesnesi: schema_version, province_code, province, dataset, retrieved_at, records. OSM ve demo ayrı. İleri entegrasyonda `category=konaklama`, id, name, province, district, lat, lon, source.url ile adaptör; demo asla aktarılmaz.
+
+Kimlik OSM için osm:node/way/relation:ID. OSM geometrisi değişirse kimlik değişebilir; ileride manuel alias kaydı, favorileri koruyacak. Kaynaklar arası kimlikler otomatik birleştirilmez. Konum durumları unknown/source_unverified/verified; verified yalnız belgeli fiziksel doğrulama ile. Null bilinmiyor, boolean false olumsuz doğrulanmış bilgi; civilian_access unknown/public/restricted. Belge ve açık olma farklıdır. last_verified sadece gerçek doğrulama tarihi, retrieved_at yalnız veri çekim zamanı. Telefon ve site kamusal kurumsal kaynakta mevcutsa; kişisel iletişim/şüpheli bağlantıları yayımlamadan önce temizle. OSM atfı ve lisansı her veri katmanında belirtilir. İlçe isimleri Türkçe normalize edilerek kanonik seçici değerlerine eşlenir.

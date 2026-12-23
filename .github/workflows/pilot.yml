@@ -1,0 +1,38 @@
+name: Pilot QA
+on:
+  pull_request:
+  push:
+    branches: [pilot-kocaeli-sakarya]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/validate.py
+      - run: node --check app.js
+      - run: npm install --no-save --no-package-lock playwright@1.51.1
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          python3 -m http.server 8000 >/tmp/atlas-server.log 2>&1 &
+          for i in {1..20}; do curl -fs http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
+          node tests/ui.cjs
+      - run: python3 scripts/preview.py konaklama-pilot.html
+      - uses: actions/upload-artifact@v4
+        with:
+          name: konaklama-pilot-preview
+          path: konaklama-pilot.html
+  osm-candidates:
+    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/import_osm.py candidates
+      - run: python3 scripts/validate.py candidates
+      - uses: actions/upload-artifact@v4
+        with:
+          name: osm-pilot-candidates
+          path: candidates/
