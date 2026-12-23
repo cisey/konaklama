@@ -76,4 +76,5 @@
 - [ ] Ulusal aday ve birleşik kalite kontrolü, staged commit, pilot QA/Pages.
 
 - [x] 81 il aday veri toplama, kalite kapısı ve hash bağlı staged aktarım (10274 ham kayıt); yayın öncesi CI.
-- [ ] Pilot ref ve Pages yayın doğrulaması, gerçek cihaz ve saha teyidi.
+- [x] Pilot ref ve Pages yayın doğrulaması — 81 il OSM adayları yayında.
+- [ ] Gerçek cihaz ve saha teyidi, izinli resmî veri/öğretmenevi zenginleştirmesi, olası tekrar incelemeleri, Türkiye Atlası ayrı onayı.

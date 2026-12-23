@@ -1,5 +1,5 @@
 # Durum — 23.12.2026
-- Pilot: yalnız Kocaeli (41), Sakarya (54). KTB/MEB/EGM lisans incelemesi yapıldı; izin belirsiz kaynaklardan tesis verisi alınmadı.
+- İlk pilot: Kocaeli (41), Sakarya (54); güncel kapsam 81 il (aşağıdaki son duruma bak). KTB/MEB/EGM lisans incelemesi yapıldı; izin belirsiz kaynaklardan tesis verisi alınmadı.
 - İkinci [GitHub çekimi](https://github.com/cisey/konaklama/actions/runs/51295787412) başarılı: Kocaeli 100, Sakarya 70 OSM kaynak kaydı. Veri tarihi 23.12.2026 09:16:06 UTC. Toplam 170 **aday kayıt**; fiziksel teyit yok. Aday artefaktı 17645857987 indirildi, yerelde şema denetimi yapıldı ve pilot ODbL katmanına alındı; dört aynı ad/ilçe grubundaki sekiz kayıt olası tekrar olarak işaretlendi. Bunları otomatik birleştirmedik.
 - İlçe bilgisi eksik: Kocaeli 91/100, Sakarya 54/70. Koordinat mevcut: 170/170; tamamı kaynak konumu, doğrulanmadı. Adres, telefon, web sitesi, belge ve son fiziksel doğrulama alanları henüz işlenmedi (170/170 null); bunların kaynakta hiç olmadığı anlamına gelmez. Sivil kabul bilinmiyor.
 - Demo: Kocaeli 3, Sakarya 3; gerçek veri ile ayrı tutuldu.
@@ -189,3 +189,6 @@ Kullanıcının toplu kapsam/yayın onayıyla 81 il adayları doğrulandı. 1027
 | Güneydoğu Anadolu | 239 | 7 | 2 |
 
 Birleşik kalite raporu SHA-256: `52c2946ad02b1588551cec9341cfc13cb993c03f117efc2996fde53fb1a887da`.
+
+
+**Ulusal yayın doğrulaması — 23.12.2026:** [staging QA 51429935271](https://github.com/cisey/konaklama/actions/runs/51429935271), [pilot QA 51430524990](https://github.com/cisey/konaklama/actions/runs/51430524990) ve [Pages 51430522710](https://github.com/cisey/konaklama/actions/runs/51430522710) başarılı. Yayın commit `4cdd68f8a4d2e9232f184f58cb5e4b3d27e90b2a`: 81 il / 10.274 ham / 10.273 görünür aday, 657 muhtemel mükerrer çift, 196 ilçe uyarısı, 0 sert engel. Eski 11 il kaynak blobları aynı; 46 Python testi, 81 il UI, 2.304 Antalya harita işareti, 20 kart ve filtre başarılı. Antalya emüle mobil viewport, tile engelli: 124 ms liste, 119 ms harita, 77 ms filtre; gerçek cihaz/ağ değil. Köprü 10.273 aday ve sıfır rota hedefi. Main/Türkiye Atlası değişmedi. OSM kapsamı tam tesis sayımı değildir (Siirt 1, Kilis 2 aday); saha ve resmî kaynak teyitleri açık. [Deneme](https://cisey.github.io/konaklama/index.html).

@@ -1,6 +1,6 @@
 # Pilot dersleri ve 81 il için otomasyon sözleşmesi
 
-**Yayılım kilidi:** Bu belge ve araç yalnız pilot Kocaeli/Sakarya ile denendi. Kullanıcı onayı olmadan başka ilde veri çekimi, main birleştirmesi veya Türkiye Atlası düzenlemesi yapılmaz.
+**Yayılım kilidi:** 81 il OSM kapsamı kullanıcı onaylı ve denendi. Yeni veri yenilemesi kaynak ve kalite kapılarına bağlı; main birleştirmesi veya Türkiye Atlası düzenlemesi ayrı onay gerektirir.
 
 ## Tekrarlanabilir iş akışı
 
@@ -119,3 +119,8 @@ Kullanıcının toplu kapsam/yayın onayıyla 81 il adayları doğrulandı. 1027
 | Güneydoğu Anadolu | 239 | 7 | 2 |
 
 Birleşik kalite raporu SHA-256: `52c2946ad02b1588551cec9341cfc13cb993c03f117efc2996fde53fb1a887da`.
+
+
+**Ulusal yayın doğrulaması — 23.12.2026:** [staging QA 51429935271](https://github.com/cisey/konaklama/actions/runs/51429935271), [pilot QA 51430524990](https://github.com/cisey/konaklama/actions/runs/51430524990) ve [Pages 51430522710](https://github.com/cisey/konaklama/actions/runs/51430522710) başarılı. Yayın commit `4cdd68f8a4d2e9232f184f58cb5e4b3d27e90b2a`: 81 il / 10.274 ham / 10.273 görünür aday, 657 muhtemel mükerrer çift, 196 ilçe uyarısı, 0 sert engel. Eski 11 il kaynak blobları aynı; 46 Python testi, 81 il UI, 2.304 Antalya harita işareti, 20 kart ve filtre başarılı. Antalya emüle mobil viewport, tile engelli: 124 ms liste, 119 ms harita, 77 ms filtre; gerçek cihaz/ağ değil. Köprü 10.273 aday ve sıfır rota hedefi. Main/Türkiye Atlası değişmedi. OSM kapsamı tam tesis sayımı değildir (Siirt 1, Kilis 2 aday); saha ve resmî kaynak teyitleri açık. [Deneme](https://cisey.github.io/konaklama/index.html).
+
+Toplu yöntem: 5 paralel kaynak çekimi, Ege artefaktı yeniden kullanım, tek bütünleşik kalite raporu; Git runner büyük dosyaları byte değişmeden staging commit olarak taşıdı. Pilot ref only fast-forward, eski 11 il blob eşitliği doğrulandı. Sonraki yenilemede aynı kaynağın tarihi/MD5, eski baz ve kayıp kimlik denetimleri korunur; otomatik yıkıcı değişiklik yok.
