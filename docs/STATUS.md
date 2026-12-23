@@ -152,3 +152,19 @@ Kullanıcı 2883 adayın aktarımını onayladı. Aday artefaktı 17697693291 ve
 ### Ege grup 01 — aday kapsamı
 
 Kullanıcı Ege'nin sekiz ilinde aday toplama onayı verdi: Afyonkarahisar (03), Aydın (09), Denizli (20), İzmir (35), Kütahya (43), Manisa (45), Muğla (48), Uşak (64). Mevcut 11 il QA/Pages [51417815009](https://github.com/cisey/konaklama/actions/runs/51417815009) / [51417810676](https://github.com/cisey/konaklama/actions/runs/51417810676) başarılı; hash doğrulanmış yerel baz 3352 ham/3351 görünür, 0 sert engel. [OSM France Türkiye kaynak dizini](https://download.openstreetmap.fr/extracts/europe/turkey/) Ege PBF, MD5 ve state dosyalarını listeliyor (`aegean`, yaklaşık 86 MiB). Aynı tek bölgesel tags-filter ve seçili il poligon kapısı, geçici runner hazırlığı; üretim config ve verileri değişmez. Aday raporu, ölçüm, hash ve ayrı yayın onayı bekleniyor.
+
+**Ege 01 sonucu:** [Actions 51427422819](https://github.com/cisey/konaklama/actions/runs/51427422819) başarılı. Artefakt 17700459925 ZIP SHA-256 `d7f330b29eed67b4944aae8846708abb32bf02ab0083b77519157e059079b720`; rapor SHA-256 `792c556bcc6cbb861679070393492211a30aad28db4c71b8be08135967af50b8`. Sekiz aday, 11 baz, çıkarım özeti SHA ve izole prepare/promote DRY RUN doğrulandı; üretim dosyası değişmedi. Kaynak 2026-12-23T03:02:50Z, PBF MD5 edb898c8764c06e7c1d8b58ec998a419.
+
+| İl | Aday | İlçe uyarısı | Adres | Telefon | Web | Yıldız |
+|---|---:|---:|---:|---:|---:|---:|
+| Afyonkarahisar | 45 | 0 | 11 | 8 | 3 | 2 |
+| Aydın | 160 | 2 | 34 | 29 | 36 | 12 |
+| Denizli | 121 | 2 | 20 | 23 | 21 | 5 |
+| İzmir | 438 | 24 | 134 | 98 | 98 | 36 |
+| Kütahya | 20 | 0 | 5 | 4 | 2 | 1 |
+| Manisa | 27 | 0 | 8 | 4 | 4 | 1 |
+| Muğla | 1132 | 36 | 226 | 228 | 193 | 49 |
+| Uşak | 25 | 0 | 2 | 0 | 0 | 0 |
+| Toplam | 1968 | 64 | 440 | 394 | 357 | 106 |
+
+90 olası mükerrer çift, 2 yoğun küme, 64 ilçe uyarısı, 0 sert engel, 0 kayıp/taşınan kimlik; tüm adaylarda koordinat var ancak fiziksel teyit yok. 19 öğretmenevi OSM adayı, MEB tam liste değil. Uşak'ta kaynak telefon/site alanı yok; veriler yalnız kaynak kapsamı, eksiksiz tesis sayımı değil. 12 kapsam dışı aday filtrelendi (bölgesel toplam, ayrıntı yok), 17 seçili poligon dışında. PBF 90.628.927 bayt; indirme 3,43 s; doğrudan tags-filter 3,10 s / 1.507.420 KiB pik RSS; Python 2,469 s / 42.044 KiB; disk 87+2,4 MiB. En büyük il 1132 aday (Muğla), önceki 2108 İstanbul ölçek testinin altında; yeni tam ölçek koşusu gereksiz, yayın CI yeni illeri sınar. Yayın onaylanırsa 19 il, 5320 ham/5319 görünür; şu an 11 il yayında.

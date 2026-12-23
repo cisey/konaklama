@@ -47,3 +47,5 @@ OSM'nin addr:full veya yapılandırılmış addr:* etiketi, contact:phone/phone 
 - [OSM breakfast](https://wiki.openstreetmap.org/wiki/Key:breakfast), [internet_access](https://wiki.openstreetmap.org/wiki/Key:internet_access), [wheelchair](https://wiki.openstreetmap.org/wiki/Key:wheelchair): yalnız kaynak nesnesindeki açık allowlist değerleri, ODbL ve teyitsiz hizmet işareti. Kahvaltı sunulması, oda fiyatına dahil olması değildir. İnternetin ücretsizliği/oda erişilebilirliği varsayılmaz. Polisevi hizmet çalışması yapılmaz.
 
 Topografya bağlama: [v2026.10.0 sabit commit](https://github.com/topografya/veri/tree/51ae45cfd56a685cfb9661353b0e04e9e56bd5e3). `data/boundaries/upstream-manifest.json` yalnız upstream Git dosya kimlikleri ve boyutlarını içerir; yeni il sınırı veya konaklama verisi değildir. ODbL atfı ve mevcut geometri kapsamı aynı.
+
+Ege için aynı ODbL kaynak ailesi: [OSM France Türkiye bölgesel özetleri](https://download.openstreetmap.fr/extracts/europe/turkey/), `aegean.osm.pbf` + MD5 + state, 2026-12-23T03:02:50Z anlık görüntüsü. Ham kaynak yeniden yayımlanmaz; sekiz il aday çıktı/review, ayrı onay bekliyor. Marmara kaynağı ve veri katmanı değişmedi.

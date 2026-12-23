@@ -69,4 +69,5 @@
 - [ ] Gerçek telefon denemesi; yeni bölge Ege için ayrı kapsam onayı.
 
 - [x] Kullanıcı Ege (03/09/20/35/43/45/48/64) aday kapsamını onayladı; ayrı kontrollü koşu.
-- [ ] Ege aday çıkarımı, kalite ve kaynak kapsamı denetimi; ayrı yayın onayı.
+- [x] Ege aday çıkarımı, kalite ve kaynak kapsamı denetimi; 1968 aday, 0 sert engel, hash/dry run doğrulandı.
+- [ ] Ege ayrı yayın onayı ve aktarım; sonra yeni kapsam onayı.
