@@ -65,4 +65,5 @@
 - [x] Grup 02 aday çıkarımı ve kalite kapısı; 2883 aday, 0 sert engel, hash doğrulandı.
 - [x] Büyük il aday harita/liste ölçek testi: İstanbul 2108 işaret, 20 kart.
 - [x] Grup 02 için ayrı yayın onayı ve hash bağlı aktarım (11 il).
-- [ ] Yeni commit QA/Pages ve gerçek telefon denemesi; yeni bölge Ege için ayrı kapsam onayı.
+- [x] Marmara yayın commit QA/Pages (51417576019/51417572127) başarılı.
+- [ ] Gerçek telefon denemesi; yeni bölge Ege için ayrı kapsam onayı.
