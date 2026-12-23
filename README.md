@@ -1,12 +1,12 @@
 # Konaklama Atlası
 
-Türkiye'nin konaklama tesislerini ücretsiz ve rezervasyonsuz keşfetme rehberi. **81 il** kapsamı. 10.274 OSM kaynak adayı ve 10.242 normal görünür aday (31 ayrı inceleme adayı). [Deneme yayını](https://cisey.github.io/konaklama/index.html) (ana dal ile birleştirilmemiştir). İşletme durumu ve konumlar fiziksel olarak doğrulanmadı. Örnek kayıtlar ayrı modda ve gerçek tesis değildir.
+Türkiye'nin konaklama tesislerini ücretsiz ve rezervasyonsuz keşfetme rehberi. **81 il** kapsamı. 10.274 OSM kaynak adayı ve 10.237 normal görünür aday (36 ayrı inceleme adayı; düzeltme dalındaki değer, 235ac24 canlıda 10.242). [Deneme yayını](https://cisey.github.io/konaklama/index.html) (ana dal ile birleştirilmemiştir). İşletme durumu ve konumlar fiziksel olarak doğrulanmadı. Örnek kayıtlar ayrı modda ve gerçek tesis değildir.
 
 ## Proje rehberi — buradan devam et
 
 **[Proje rehberi, kararlar ve sıradaki işler](docs/PROJECT_GUIDE.md)** — yeni bir sohbet veya geliştirici için tek giriş noktası. [Geliştirme protokolü](AGENTS.md) · [81 il otomasyon sözleşmesi](docs/AUTOMATION.md).
 
-[81 il bağımsız denetim raporu](docs/DOT_NATIONAL_AUDIT.md) · [Güncel bakım planı](docs/NATIONAL_MAINTENANCE.md)
+[Nihai bağımsız denetim (235ac24)](docs/DOT_FINAL_AUDIT.md) · [İlk ulusal denetim](docs/DOT_NATIONAL_AUDIT.md) · [Güncel bakım planı](docs/NATIONAL_MAINTENANCE.md)
 
 ## Çalıştırma
 
@@ -16,7 +16,7 @@ Türkiye'nin konaklama tesislerini ücretsiz ve rezervasyonsuz keşfetme rehberi
 
 ## Geliştirme
 
-`python scripts/validate.py` ve `node --check app.js`. PR denetimi ayrıca Chromium ile arayüzü sınar. Ulusal kaynak yenileme henüz onaylı değildir; ilk rollout tarihsel bir işlemdir. Mevcut onaylı kaynak dosyaları yeni güvenli bölgesel yenileme tasarımı tamamlanana kadar sabittir. Gerçek ve demo verileri ayrı dizinlerdedir. Resmî kaynaklar sadece bağlantı olarak sunulur. Google verisi kullanılmaz.
+`python scripts/validate.py` ve `node --check app.js`. PR denetimi ayrıca Chromium ile arayüzü sınar. Ulusal kaynak yenileme henüz onaylı değildir; ilk rollout tarihsel bir işlemdir. Mevcut onaylı kaynak dosyaları yeni veri için ayrı insan onayı ve dış yönetici onay zinciri doğrulanana kadar sabittir. Gerçek ve demo verileri ayrı dizinlerdedir. Resmî kaynaklar sadece bağlantı olarak sunulur. Google verisi kullanılmaz.
 
 [Resmî konaklama kaynakları dizini](https://cisey.github.io/konaklama/resmi-konaklama.html): Kurumların izinli bağlantıları; tesis bazlı resmî katalog yol haritasındadır.
 

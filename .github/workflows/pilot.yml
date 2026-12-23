@@ -8,7 +8,7 @@ on:
       mode:
         description: Operation (QA has no data download)
         type: choice
-        options: [qa, overpass, discovery]
+        options: [qa, discovery]
         default: qa
       region:
         description: Approved regional source
@@ -27,7 +27,7 @@ jobs:
         with:
           fetch-depth: 2
       - name: Verify pinned pilot boundary acquisition (one deliberate run)
-        if: github.event_name == 'push' && contains(github.event.head_commit.message, 'verify pinned boundary acquisition')
+        if: ${{ false }} # Historical one-shot; never fetch on a commit message.
         run: |
           python3 scripts/manage_provinces.py fetch-boundaries --directory candidates/boundary-download --provinces 41 54 --approved-scope
           cmp candidates/boundary-download/41.topo.json data/boundaries/41.topo.json
@@ -51,8 +51,11 @@ jobs:
       - name: Protect approved national data snapshot
         env:
           KONAKLAMA_APPROVED_DATA_REVISION: ${{ vars.KONAKLAMA_APPROVED_DATA_REVISION }}
+          KONAKLAMA_APPROVED_DATA_HISTORY: ${{ vars.KONAKLAMA_APPROVED_DATA_HISTORY }}
         run: |
           baseline=156991b9b65dd6a7bf81bc38990000ce216f8d11
+          # Validate admin-provided revision history before fetching anything.
+          PYTHONPATH=scripts python3 -c 'import os; from published_baseline import BASELINE,approval_chain; approval_chain(BASELINE,os.environ["KONAKLAMA_APPROVED_DATA_REVISION"],os.environ["KONAKLAMA_APPROVED_DATA_HISTORY"])'
           if ! git cat-file -e "$baseline^{commit}" 2>/dev/null; then
             git fetch --no-tags --depth=1 origin "$baseline"
           fi
@@ -71,6 +74,7 @@ jobs:
             candidates/qa/quality-report.json
             candidates/qa/quality-review.md
       - run: node --check app.js && node --check official.js
+      - run: node tests/release-consistency.cjs
       - uses: actions/upload-artifact@v4
         with:
           name: atlas-integration-audit
@@ -126,7 +130,7 @@ jobs:
       - uses: actions/deploy-pages@v4
         id: deployment
   osm-candidates:
-    if: github.event_name == 'workflow_dispatch' && inputs.mode == 'overpass'
+    if: ${{ false }} # Historical only; use bounded regional PBF discovery.
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:

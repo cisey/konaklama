@@ -1,13 +1,12 @@
 name: National accommodation rollout
 on:
-  push:
-    branches: [pilot-kocaeli-sakarya]
+  workflow_dispatch: # Archived historical job; execution disabled below.
 permissions:
   contents: read
 jobs:
   discover:
     # Explicit one-shot human-approved scope. No ordinary push or automatic publication.
-    if: github.event.head_commit.message == 'Run approved national accommodation rollout only'
+    if: ${{ false }} # Retired: use the reviewed regional refresh procedure.
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     strategy:
@@ -86,7 +85,7 @@ jobs:
           if-no-files-found: error
   stage:
     needs: discover
-    if: github.event.head_commit.message == 'Run approved national accommodation rollout only'
+    if: ${{ false }} # Retired: use the reviewed regional refresh procedure.
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     permissions:

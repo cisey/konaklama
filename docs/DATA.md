@@ -1,8 +1,8 @@
 # Konaklama veri sözleşmesi v1
 
-Her il bir JSON nesnesi: schema_version, province_code, province, dataset, retrieved_at, records. OSM ve demo ayrı. İleri entegrasyonda `category=konaklama`, id, name, province, district, lat, lon, source.url ile adaptör; demo asla aktarılmaz.
+Her il bir JSON nesnesi: schema_version, province_code, province, dataset, retrieved_at, records. OSM ve demo ayrı. İleri entegrasyonda ayrı sözleşme gerekir; mevcut köprü adayları route_eligible=false ve lat/lon null, kaynak konumu ayrı; demo asla aktarılmaz.
 
-Kimlik OSM için osm:node/way/relation:ID. OSM geometrisi değişirse kimlik değişebilir; ileride manuel alias kaydı, favorileri koruyacak. Kaynaklar arası kimlikler otomatik birleştirilmez. Konum durumları unknown/source_unverified/verified; verified yalnız belgeli fiziksel doğrulama ile. Null bilinmiyor, boolean false olumsuz doğrulanmış bilgi; civilian_access unknown/public/restricted. Belge ve açık olma farklıdır. last_verified sadece gerçek doğrulama tarihi, retrieved_at yalnız veri çekim zamanı. Telefon ve site kamusal kurumsal kaynakta mevcutsa; kişisel iletişim/şüpheli bağlantıları yayımlamadan önce temizle. OSM atfı ve lisansı her veri katmanında belirtilir. İlçe isimleri Türkçe normalize edilerek kanonik seçici değerlerine eşlenir.
+Kimlik OSM için osm:node/way/relation:ID. OSM geometrisi değişirse kimlik değişebilir; elle onaylı kümülatif retirement/alias kaydı favorileri korur; otomatik yönlendirme yok. Kaynaklar arası kimlikler otomatik birleştirilmez. Konum durumları unknown/source_unverified/verified; verified yalnız belgeli fiziksel doğrulama ile. Null bilinmiyor, boolean false olumsuz doğrulanmış bilgi; civilian_access unknown/public/restricted. Belge ve açık olma farklıdır. last_verified sadece gerçek doğrulama tarihi, retrieved_at yalnız veri çekim zamanı. Telefon ve site kamusal kurumsal kaynakta mevcutsa; kişisel iletişim/şüpheli bağlantıları yayımlamadan önce temizle. OSM atfı ve lisansı her veri katmanında belirtilir. İlçe isimleri Türkçe normalize edilerek kanonik seçici değerlerine eşlenir.
 
 OSM adaylarında `duplicate_review=true` aynı normalize ad ve ilçe kümesinde birden çok kaynak nesnesi bulunduğunu gösterir. Her biri kendi kaynak kimliğini korur; gerçek aynı tesis olup olmadığı manuel doğrulanır.
 
@@ -12,7 +12,7 @@ OSM adaptörü (`scripts/adapters/osm.py`) yalnız tesis nesnesindeki seçili et
 PBF iletişim yenilemesinde `contact_source` dosya düzeyinde sağlayıcı, indirme URL'si, ODbL lisansı ve snapshot tarihi içerir; kayıt kaynağındaki OSM nesne kimliği ve konum alma tarihi değişmez. Adres alanı yalnız mevcut addr:* parçalarıdır, eksiksiz posta adresi garantisi değildir.
 
 ### Pilot v0.3 alanları
-OSM kaydında `osm_tourism` orijinal kaynak sınıfıdır; `type: yurt` açık öğrenci yurdu/KYK ifadesi olan hostel kaydının atlas sınıfıdır. Kimliği ve misafir kabul durumu değişmez. `hotel_stars` null veya 1–5 tamsayı; `hotel_stars_source` null veya `osm:stars` (teyitsiz). Bütün mevcut kayıtlar yıldız bilgisi açısından bilinmiyor. Resmî sınıflandırma ile kullanıcı değerlendirme puanını karıştırma.
+OSM kaydında `osm_tourism` orijinal kaynak sınıfıdır; `type: yurt` açık öğrenci yurdu/KYK ifadesi olan hostel kaydının atlas sınıfıdır. Kimliği ve misafir kabul durumu değişmez. `hotel_stars` null veya 1–5 tamsayı; `hotel_stars_source` null veya `osm:stars` (teyitsiz). İlk pilotun bu evresinde yıldızlar bilinmiyordu. Güncel ulusal OSM yıldız etiketi yalnız izinli türlerde ve teyitsizdir. Resmî sınıflandırma ile kullanıcı değerlendirme puanını karıştırma.
 
 ### Pilot v0.4
 Açık tür adı (öğretmenevi, polisevi, misafirhane/konukevi, bungalov, apart otel, butik otel, pansiyon) alanı uygun kaynak türü ile birlikte aday atlas sınıfına dönüştürülebilir. Karma otel/pansiyon ifadesinde kaynak türü korunur. `osm_tourism` değişmez; sivil kabul ve belge durumu ad üzerinden tahmin edilmez. Yıldız alanı yalnız OSM hotel etiketi ve otel/butik/apart atlas türü için kabul edilir.

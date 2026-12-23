@@ -1,8 +1,8 @@
 # Konaklama Atlası — proje rehberi ve devam noktası
 
-## Güncel devam noktası — 23.12.2026
+## Güncel devam noktası — 24.12.2026
 
-81 il ve 7 bölge yayımlandı; denetlenen sabit revizyon: [156991b](https://github.com/cisey/konaklama/commit/156991b9b65dd6a7bf81bc38990000ce216f8d11). 10.274 ham, 10.273 görünür OSM aday; 657 mükerrer **inceleme girdisi**, 196 ilçe uyarısı, 0 rota uygun. [Bağımsız Dot denetimi](DOT_NATIONAL_AUDIT.md) ve [düzeltme planı](NATIONAL_MAINTENANCE.md) güncel başvuru noktasıdır. Tarihsel pilot/il genişleme notları aşağıda yalnız geçmiş kanıt olarak saklanır. Güncel ikinci paket: 29 yurt yorumu, 31 ayrı şüpheli aday, 924 mükerrer kimlik etiketi; 10.242 normal görünür, ham 10.274 değişmedi. Yeni PBF indirme, main birleştirme, Türkiye Atlası entegrasyonu, polisevi/askerî tesis araştırması yok.
+**Nihai denetim ve düzeltme paketi — 24.12.2026:** [235ac24 nihai bağımsız denetim](DOT_FINAL_AUDIT.md); son doğrulanan canlı yayın [release.json](https://cisey.github.io/konaklama/release.json) 235ac24 ve [QA 51444116950](https://github.com/cisey/konaklama/actions/runs/51444116950) (54 Python testi). Bu dalın düzeltme paketi ham 10.274 benzersiz OSM kimliğini, 81 ili, 196 ilçe uyarısını ve 657 mükerrer inceleme girdisini (924 kimlik) korur; 29 yurt yorumu, 36 ayrı şüpheli aday, 1 resmî hariç, 10.237 normal aday, 0 rota uygun. Canlıya yalnız ayrıca onay verilerek alınır. Gelecekte güvenilir dış onay zinciri ve hash bağlı yayın zorunlu; gerçek yeni kaynak snapshot'ı ve fiziksel telefon testi yapılmadı. Türkiye Atlası entegrasyonu ayrı onaylı Keşfet PR ve erişim/rota kanıtına bağlı. **Yeni veri çekimi, main birleştirme, polisevi/askerî araştırma yok.** Tarihsel pilot ve ulusal genişleme notları aşağıda geçmiş kanıttır.
 
 
 Bu belge, sohbet geçmişini tekrar okumadan projenin güncel durumunu anlamak, doğru dosyayı bulmak ve en az işlemle devam etmek için hazırlanmıştır. **Tek giriş noktasıdır**; ayrıntılı kanıtlar ilgili uzmanlık belgelerinde tutulur. Geliştikçe bu rehberin devam noktası güncellenir.

@@ -1,5 +1,9 @@
 # Genişleme öncesi denetim — 23.12.2026
 
+## Güncel durum — 24.12.2026
+Nihai bağımsız denetim [235ac24](DOT_FINAL_AUDIT.md): 81 il, ham 10.274, normal 10.242 (düzeltme dalında 10.237), 0 rota uygun. Atlas d5dbda59 mevcut okuyucu konaklama türünü/ref kabul etmiyor; ayrı Keşfet adapter/il başına yükleme, ODbL atfı ve kalıcı kimlik sözleşmesi gerekir. Tombstone/alias ayrı koruma; Yolculuk yalnız fiziksel erişim ve route_eligible kanıtlıysa. Aşağıdaki 170 kayıtlık pilot ölçümü tarihsel kanıttır. Entegrasyon yapılmadı; ayrı kullanıcı onayı gerekir.
+
+
 Salt okunur referans: [Türkiye Atlası ana dalı c50fef7](https://github.com/cisey/turkiye-atlasi/tree/c50fef78bf6626054642bc22dfde95ab37b5b144), [aktif okuyucu](https://github.com/cisey/turkiye-atlasi/blob/c50fef78bf6626054642bc22dfde95ab37b5b144/yerel-atlas.html), [hedef veri sözleşmesi](https://github.com/cisey/turkiye-atlasi/blob/c50fef78bf6626054642bc22dfde95ab37b5b144/docs/contracts/atlas-data-v1.md), [Gezi](https://github.com/cisey/gezi/blob/main/index.html), [Yemek](https://github.com/cisey/yemek/blob/main/index.html), [Akaryakıt/Şarj](https://github.com/cisey/akaryakit-sarj/blob/main/index.html). Diğer depolarda yazma yapılmadı.
 
 | Konu | Bulgu | Çözüm / durum |

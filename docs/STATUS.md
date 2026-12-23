@@ -207,3 +207,10 @@ Paket 2 [ulusal QA / UI 51437457698](https://github.com/cisey/konaklama/actions/
 
 ### Pages kaynak geçişi — 24.12.2026
 Kullanıcının giriş onayından sonra yönetim ekranında `Source: GitHub Actions` kaydedildi; `KONAKLAMA_PAGES_ACTIONS_ENABLED=true` depo değişkeni doğrulandı. `github-pages` ortamı zaten yalnız `pilot-kocaeli-sakarya` dalına izin veriyordu, koruma değiştirilmedi. `KONAKLAMA_APPROVED_DATA_REVISION` tanımlanmadı; başlangıç kaynak kilidi korunuyor. [Önceki ulusal QA](https://github.com/cisey/konaklama/actions/runs/51438688137) başarılı; bu doküman commit'i yeni kontrollü deploy'u tetikler. Canlı release.json ve deploy sonucu ayrı doğrulanır.
+
+## 24.12.2026 — nihai denetim düzeltme dalı
+- [Nihai bağımsız denetim](DOT_FINAL_AUDIT.md) sabit 235ac24; mevcut canlı 104 hash manifesti, 54 Python test CI, ham 10.274 kimlik. Gözlenen olumsuz senaryo geçmiş kaybı gizleyebiliyordu.
+- Dış yönetici onay geçmişi ve her bağlantının QA/retirement denetimi eklendi, eski genişleme/Overpass iş akışları kapatıldı. Yönetici vars ve yayın ayarı değiştirilmedi. Gerçek yeni veri yok.
+- Beş güçlü şüpheli ad ayrı inceleme; 36 inceleme ve 10.237 normal aday, 29 yurt yorumu ve 924 mükerrer kimlik korunur. Ham OSM ve sınırlar değişmedi.
+- İstemci release manifest ve seçili il/kalite SHA eşitliği, uyumsuzlukta güvenli reload, Web Locks olmayan favori yazımı koruması. Tek dosya preview üretim doğrulaması.
+- Hedefli yerel testler: önceki onaysız ara commit, geçerli onay zinciri, eski Overpass ağdan önce reddi, editoryal ve Node release-consistency. Bu dalın CI/yayın durumu ayrı doğrulanır. Türkiye Atlası entegrasyonu, gerçek bölge yenileme ve fiziksel telefon testi halen açık.

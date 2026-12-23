@@ -14,6 +14,34 @@ class EditorialTests(unittest.TestCase):
         self.assertEqual(classify(row('1 tent','kamp','camp_site'))[1],['camp_point_hint'])
         self.assertEqual(classify(row('Örnek Camping & Otopark','kamp','camp_site'))[1],[])
         self.assertEqual(classify(row('Örnek Otel','otel','hotel')),(None,[]))
+    def test_high_signal_nonlodging_name_leads(self):
+        def row(name,kind,raw):
+            return dict(name=name,type=kind,osm_tourism=raw)
+        cases=[
+            ('Tusan Beach Resort - Entrance','otel','hotel','subpoi_hint'),
+            ('Hotel Kleopatra Açık ve Kapalı Havuz','otel','hotel','subpoi_hint'),
+            ('King pool 2','kamp','camp_site','subpoi_hint'),
+            ('Dereağzı Restaurant','kamp','camp_site','nonlodging_hint'),
+            ('Soğanlı Kapadokya Restaurant','kamp','camp_site','nonlodging_hint'),
+            ('Örnek Restoran','motel','motel','nonlodging_hint'),
+            ('Örnek Lokantası','karavan','caravan_site','nonlodging_hint'),
+            ('Örnek Otel Girişi','otel','hotel','subpoi_hint'),
+        ]
+        for name,kind,raw,flag in cases:
+            with self.subTest(name=name):
+                self.assertEqual(classify(row(name,kind,raw)),(None,[flag]))
+        for name,kind,raw in [
+            ('Örnek Hostel Restaurant','hostel','hostel'),
+            ('Yakamoz Pansion Restaurant','hostel','hostel'),
+            ('Mocamp Restaurant','pansiyon','guest_house'),
+            ('Örnek Restaurant & Camping','kamp','camp_site'),
+            ('Örnek Apart Otel & Havuz','apart','apartment'),
+            ('Stone house with private infinity pool','dag_evi','chalet'),
+            ('Giriş Otel','otel','hotel'),
+        ]:
+            with self.subTest(name=name):
+                self.assertEqual(classify(row(name,kind,raw)),(None,[]))
+
     def test_current_index(self):
         d=json.loads((ROOT/'data/quality-index.json').read_text())
         rows=[q for items in d['provinces'].values() for q in items.values()]

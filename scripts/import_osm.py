@@ -6,7 +6,7 @@ PROVINCES=json.loads((ROOT/'data/provinces.json').read_text())
 from adapters.osm import TYPES, convert, annotate_duplicates, norm, military_excluded
 from boundaries import DistrictIndex, source
 from candidate_paths import candidate_directory, outside_data
-def main():
+def _historical_import():
     output=candidate_directory(sys.argv[1] if len(sys.argv)>1 else 'candidates')
     output.mkdir(parents=True,exist_ok=True)
     summary={}
@@ -35,4 +35,7 @@ def main():
         summary[code]={'records':len(records),'missing':{k:sum(x[k] is None for x in records) for k in ['district','address','lat','phone','website','certificate_status','last_verified']},'same_name_district_groups':sum(n>1 for n in duplicate.values()),'types':dict(Counter(x['type'] for x in records)),'district_assignment':dict(Counter(x['district_assignment']['status'] for x in records)),'district_conflicts':sum(x['district_assignment']['conflict'] for x in records)}
     outside_data(output/'summary.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2)+'\n')
     print(json.dumps(summary,ensure_ascii=False))
+def main():
+    raise SystemExit('Historical Overpass importer retired; use explicitly approved regional PBF discovery.')
+
 if __name__=='__main__':main()

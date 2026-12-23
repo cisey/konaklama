@@ -1,13 +1,12 @@
 name: Marmara group 02 candidate discovery
 on:
-  push:
-    branches: [pilot-kocaeli-sakarya]
+  workflow_dispatch: # Archived historical job; execution disabled below.
 permissions:
   contents: read
 jobs:
   discover:
     # Explicit one-shot human-approved scope. No ordinary push or automatic publication.
-    if: github.event.head_commit.message == 'Run approved Marmara group 02 candidates only'
+    if: ${{ false }} # Retired: use the reviewed regional refresh procedure.
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     env:
@@ -90,7 +89,7 @@ jobs:
           retention-days: 14
           if-no-files-found: error
   scale-ui:
-    if: github.event.head_commit.message == 'Verify Marmara group 02 candidate scale only'
+    if: ${{ false }} # Retired: use the reviewed regional refresh procedure.
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     permissions:

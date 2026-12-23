@@ -1,8 +1,8 @@
 # Yol haritası
 
-## Güncel devam noktası — 23.12.2026
+## Güncel devam noktası — 24.12.2026
 
-81 il ve 7 bölge yayımlandı; denetlenen sabit revizyon: [156991b](https://github.com/cisey/konaklama/commit/156991b9b65dd6a7bf81bc38990000ce216f8d11). 10.274 ham, 10.273 görünür OSM aday; 657 mükerrer **inceleme girdisi**, 196 ilçe uyarısı, 0 rota uygun. [Bağımsız Dot denetimi](DOT_NATIONAL_AUDIT.md) ve [düzeltme planı](NATIONAL_MAINTENANCE.md) güncel başvuru noktasıdır. Tarihsel pilot/il genişleme notları aşağıda yalnız geçmiş kanıt olarak saklanır. Yeni PBF indirme, main birleştirme, Türkiye Atlası entegrasyonu, polisevi/askerî tesis araştırması yok.
+**Nihai denetim ve düzeltme paketi — 24.12.2026:** [235ac24 nihai bağımsız denetim](DOT_FINAL_AUDIT.md); son doğrulanan canlı yayın [release.json](https://cisey.github.io/konaklama/release.json) 235ac24 ve [QA 51444116950](https://github.com/cisey/konaklama/actions/runs/51444116950) (54 Python testi). Bu dalın düzeltme paketi ham 10.274 benzersiz OSM kimliğini, 81 ili, 196 ilçe uyarısını ve 657 mükerrer inceleme girdisini (924 kimlik) korur; 29 yurt yorumu, 36 ayrı şüpheli aday, 1 resmî hariç, 10.237 normal aday, 0 rota uygun. Canlıya yalnız ayrıca onay verilerek alınır. Gelecekte güvenilir dış onay zinciri ve hash bağlı yayın zorunlu; gerçek yeni kaynak snapshot'ı ve fiziksel telefon testi yapılmadı. Türkiye Atlası entegrasyonu ayrı onaylı Keşfet PR ve erişim/rota kanıtına bağlı. **Yeni veri çekimi, main birleştirme, polisevi/askerî araştırma yok.** Tarihsel pilot ve ulusal genişleme notları aşağıda geçmiş kanıttır.
 
 
 1. Kocaeli/Sakarya OSM alımı, ilçesi/konumu bilinmeyenler ve yakın isim çakışmalarını ölç; çıktı ve kaynak lisansını incele.
@@ -71,11 +71,11 @@
 - [x] Büyük il aday harita/liste ölçek testi: İstanbul 2108 işaret, 20 kart.
 - [x] Grup 02 için ayrı yayın onayı ve hash bağlı aktarım (11 il).
 - [x] Marmara yayın commit QA/Pages (51417576019/51417572127) başarılı.
-- [ ] Gerçek telefon denemesi; yeni bölge Ege için ayrı kapsam onayı.
+- [x] Tarihsel Ege kapsam onayı; gerçek telefon denemesi ayrı açık iş.
 
 - [x] Kullanıcı Ege (03/09/20/35/43/45/48/64) aday kapsamını onayladı; ayrı kontrollü koşu.
 - [x] Ege aday çıkarımı, kalite ve kaynak kapsamı denetimi; 1968 aday, 0 sert engel, hash/dry run doğrulandı.
-- [ ] Ege ayrı yayın onayı ve aktarım; sonra yeni kapsam onayı.
+- [x] Tarihsel Ege aktarımı ulusal aşamada tamamlandı.
 
 - [x] Kullanıcı kalan 70 il için toplu kapsam/yayın onayı verdi.
 - [x] Ulusal aday ve birleşik kalite kontrolü, staged commit, pilot QA/Pages (tarihsel genişleme tamamlandı).
@@ -86,10 +86,14 @@
 
 - [x] Dot ulusal veri kalitesi — ayrı OSM inceleme katmanı, 924 mükerrer kimlik, 29 yurt yorumu ve 31 şüpheli aday; 50 ulusal Python testi.
 - [x] Ağsız bölgesel yenileme hazırlık provası ve birleşik ulusal hash/fark raporu (mevcut Ege snapshot).
-- [ ] Gerçek yenileme onay manifesti, alias/tombstone ve QA'ya bağlı Pages yayın kapısı; sabit kaynak kilidi korunur.
+- [x] Yenileme onay manifesti, alias/tombstone ve QA'ya bağlı Pages yayın kapısı eklendi; sabit kaynak kilidi korunur.
 - [ ] Hedefli UI CI ve gerçek cihaz kabulü; Türkiye Atlası entegrasyonu ayrı onaylı PR.
 
 - [x] Paket 2 ulusal CI ve arayüz: 51437457698.
 - [x] Paket 3: hash bağlı staged bölgesel yenileme, dış yönetici Git revizyon onayı, tombstone/alias ve QA sonrası Pages workflow kodu.
-- [ ] Repository Pages kaynak/ortam/variable ayarları ve canlı release.json doğrulaması.
+- [x] 235ac24 repository Pages ayarı ve canlı release.json doğrulandı (51444116950).
 - [ ] İlk gerçek yeni kaynak snapshot'ı ayrı kullanıcı onayı; fiziksel mobil test ve Türkiye Atlası ayrı entegrasyon kararı.
+
+- [x] Nihai denetim raporu (235ac24) ve güvenilir onay zinciri, eski workflow durdurma, hash bağlı istemci ve beş ek inceleme adayı düzeltme kodları hazır.
+- [ ] Düzeltme PR CI, ayrı yayın onayı ve fiziksel telefon kabulü.
+- [ ] Gerçek bölgesel yenileme yalnız yeni kapsam/snapshot için açık onayla; Türkiye Atlası ayrı Keşfet PR, rota false.
