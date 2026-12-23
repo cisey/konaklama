@@ -38,3 +38,5 @@
 - [x] OSM tesis hizmet etiketleri adaptör, şema, aday fark kontrolü ve kart gösterimi; gerçek pilot koşusunda 44 tesiste 50 etiket, 0 kahvaltı etiketi; yalnız hizmet alanı aktarıldı.
 - [ ] MEB/bağımsız rehber için yazılı yeniden dağıtım izni ve sabit kimlikli tesis kaynağı; pilot boşluğunun doğrulanması, ayrı adaptör. Fiyat aktarılmaz.
 - [ ] İzinli veri ile oda türüne bağlı öğün/paket seçenekleri; kahvaltı sunulması ile pakete dahil olma ayrı tutulur.
+
+- [x] Tesis olanağı filtre seçicisi: kaynakta bulunan Wi-Fi, genel internet, tam/sınırlı erişim ve varsa kahvaltı etiketi; diğer filtreler, 20 kart, harita/favoriler ile birlikte çalışır. Bilinmeyen/negatif değerler olumlu sayılmaz. Polisevi askıda.

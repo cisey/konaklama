@@ -108,3 +108,5 @@ Bölge seçimi `data/regions.json`, plan ve kapsam kontrolü `scripts/regions.py
 Öğretmenevi kapsamı: MEB ve bağımsız rehber link-only; izin olmadan tesis alanları çekilmez. Pilot MEB beşer, OSM birer aday; oda/paket ve tesis hizmetleri ayrı sözleşme. Bkz. SOURCES.md / DATA.md. Polisevleri askıda.
 
 Gerçek pilot hizmet ölçümü: 44 tesis, 50 OSM hizmet etiketi; kahvaltı bilgisi yok. Hizmet dışı alanlar/kimlik/snapshot değişmedi. [Actions 51326976835](https://github.com/cisey/konaklama/actions/runs/51326976835).
+
+Tesis olanağı seçicisi: Wi-Fi, genel internet (Wi-Fi dahil), tam/sınırlı sandalye erişimi ve kaynakta varsa kahvaltı için olumlu OSM etiketiyle eşleşme. Seçenekler ilgili ildeki teyitsiz kaynak verisine göre görünür; il/örnek modu değişiminde temizlenir. Diğer filtrelerle AND birleşimi, kart sayısı ve harita/favoriler aynı eşleşme kümesi. 44 tesis/50 hizmet etiketi değişmedi; bilinmeyen veya olumsuz etiketler olumlu sayılmaz. Bağımsız denetim ve pilot kullanıcı onayı sırada, yeni il/merge yok.

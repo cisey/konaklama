@@ -15,11 +15,55 @@ const count=require('../data/osm/41.json').records.length-require('../data/revie
   await p.selectOption('#type','');assert.equal(await p.locator('#teacherLinks').isVisible(),false);
   const serviceRecord=require('../data/osm/41.json').records.find(r=>r.osm_services?.internet_access==='wlan');
   if(serviceRecord){await p.fill('#search',serviceRecord.name);const card=p.locator('.card').filter({has:p.getByRole('heading',{name:serviceRecord.name,exact:true})}).first();await card.locator('.service-label').getByText('Wi-Fi',{exact:false}).waitFor();await p.fill('#search','')}
+
+  // Facilities use positive source values only, including WLAN in general internet.
+  const excludedIds=new Set(require('../data/reviews/41.json').reviews.map(r=>r.id));
+  const real41=require('../data/osm/41.json').records.filter(r=>!excludedIds.has(r.id)&&r.type!=='polisevi');
+  const all54=require('../data/osm/54.json').records;
+  const real54=all54.filter(r=>r.type!=='polisevi');
+  const wifi=r=>r.osm_services?.internet_access==='wlan';
+  const internet=r=>['yes','wlan'].includes(r.osm_services?.internet_access);
+  const accessible=r=>r.osm_services?.wheelchair==='yes';
+  const limited=r=>r.osm_services?.wheelchair==='limited';
+  const checkService=async(value,records,predicate)=>{
+   await p.selectOption('#service',value);
+   const expected=records.filter(predicate);
+   assert.equal(await p.locator('#count').textContent(),expected.length+' OSM kaydı');
+   assert.equal(await p.locator('.card').count(),Math.min(20,expected.length));
+   const headings=await p.locator('.card h2').allTextContents();
+   assert.ok(headings.every(name=>expected.some(r=>r.name===name)));
+  };
+  assert.ok(await p.locator('#serviceField').isVisible());
+  assert.equal(await p.locator('#service option[value="breakfast"]').count(),0);
+  await checkService('wifi',real41,wifi);
+  const district=real41.find(r=>wifi(r)&&r.district).district;
+  await p.selectOption('#district',district);
+  assert.equal(await p.locator('#count').textContent(),real41.filter(r=>wifi(r)&&r.district===district).length+' OSM kaydı');
+  await p.selectOption('#district','');
+  await checkService('internet',real41,internet);
+  await checkService('wheelchair',real41,accessible);
+  await p.selectOption('#province','54');
+  await p.locator('#count').getByText(all54.length+' OSM kaydı',{exact:true}).waitFor();
+  assert.equal(await p.locator('#service').inputValue(),'');
+  await checkService('wheelchair_limited',real54,limited);
+  await checkService('wheelchair',real54,accessible);
+  await checkService('wifi',real54,wifi);
+  await p.click('#demo');
+  await p.locator('#count').getByText('3 örnek kayıt',{exact:true}).waitFor();
+  assert.equal(await p.locator('#serviceField').isVisible(),false);
+  assert.equal(await p.locator('#service').inputValue(),'');
+  await p.click('#demo');
+  await p.locator('#count').getByText(all54.length+' OSM kaydı',{exact:true}).waitFor();
+  await p.selectOption('#province','41');
+  await p.locator('#count').getByText(count+' OSM kaydı',{exact:true}).waitFor();
   const footer= p.locator('footer');
   for(const [name,href] of [['Projeler · Anasayfa','https://cisey.github.io/'],['Türkiye Atlası','https://cisey.github.io/turkiye-atlasi/'],['GitHub','https://github.com/cisey/konaklama']])assert.equal(await footer.getByRole('link',{name,exact:true}).getAttribute('href'),href);
   await p.click('#theme');assert.equal(await p.locator('html').getAttribute('data-theme'),'dark');
   assert.equal(await p.evaluate(()=>getComputedStyle(document.documentElement).getPropertyValue('--bg').trim()),'#0b0f17');
   await p.click('#mapToggle');await p.locator('#map path.leaflet-interactive').first().waitFor();
+  await p.selectOption('#service','wifi');
+  assert.equal(await p.locator('#map path.leaflet-interactive').count(),real41.filter(wifi).length);
+  await p.selectOption('#service','');
   const map=await p.locator('#mapPanel').boundingBox(),list=await p.locator('#results').boundingBox();
   assert.ok(map.x>list.x+list.width-1,'desktop map must be beside list');
   await p.setViewportSize({width:360,height:800});assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
@@ -34,6 +78,9 @@ const count=require('../data/osm/41.json').records.length-require('../data/revie
   await q.waitForFunction(()=>document.querySelectorAll('.star[aria-pressed=true]').length===2);
   await p.click('#favorites');await p.waitForFunction(()=>document.querySelectorAll('.card').length===2);
   const saved=await p.evaluate(()=>localStorage.getItem('konaklama:favorites'));
+  await p.selectOption('#service','wifi');
+  assert.equal(await p.locator('#count').textContent(),real41.filter(r=>JSON.parse(saved).includes(r.id)&&wifi(r)).length+' OSM kaydı');
+  await p.selectOption('#service','');
   await p.evaluate(()=>localStorage.setItem('konaklama:favorites','broken-json'));
   await q.locator('#favoriteStatus').getByText('Favori deposu okunamadı',{exact:false}).waitFor();
   assert.equal(await q.locator('.star').first().isDisabled(),true);
