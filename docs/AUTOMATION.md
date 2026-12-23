@@ -66,14 +66,19 @@ Genişleme onayı sonrası: izinli idari sınırları, kaynak lisansını ve bö
 - Adres, telefon, web ve yıldız değeri değişiklikleri (eklendi/değişti/kayboldu) ID düzeyinde görünür. Bir dolu alanın kaybolması, kaynak anlık görüntüsünün gerilemesi veya aynı extract için uyumsuz PBF tarih/checksum kombinasyonu sert inceleme engelidir. Yeni/değişen değerler raporlanır; hiçbir kayıt otomatik yayınlanmaz.
 - OSM dosyalarında izinli PBF adresi, sağlayıcı/lisans ve zaman dilimli kaynak tarihi; PBF keşfinde checksum ve geometri yönteminin tutarlılığı; adres/telefon/site etiketlerinin izin listesi; OSM'nin doğrulamadığı sivil kabul, belge, fiziksel konum ve olanak iddiaları kontrol edilir. İleride doğrulanan resmî bilgiler ayrı izinli adaptör/katman gerektirir.
 - Aday üreticileri ve rapor yazımı üretim veri dizinine yazamaz; sembolik bağlantı üzerinden oraya yönlendirme de engellenir. Mevcut bazda yayınlı bir il dosyası eksikse karşılaştırma başarısız olur.
-- Actions kalite raporu artefaktında JSON + Markdown bulunur. QA pilot push ve manuel QA ile çalışır; aynı repo/pilot PR QA tekrarı engellenir, diğer PR QA sürer ve Chromium cache kullanılır. Veri-özel UI atlama henüz yapılmadı.
+- Actions kalite raporu artefaktında JSON + Markdown bulunur. QA pilot push ve manuel QA ile çalışır; aynı repo/pilot PR QA tekrarı engellenir, diğer PR QA sürer ve Chromium cache kullanılır. Sadece il veri JSON ve docs değişikliklerinde doğrulanabilir Git farkıyla Chromium atlanır; diğer durumlarda tam QA.
 - Gerçek eski aday dosyalar üzerinden ağsız ölçüm: 170 kimlik, 0 yeni/silinen, 0 adres/telefon/site/yıldız değer farkı, 14 yuvarlama, 6 ilçe ve 5 mükerrer çift; sert engel 0. 27 birim testi başarılı. Sıfır sert engel fiziksel doğrulama veya onay değildir.
 
 ### Carbon sonrası onaylı yönetim komutları
 
-Kapsam değişikliği yalnız kullanıcı onayı sonrası. Topografya `v2026.10.0` kaynak dosyalarını ve Git ağacından doğrulanan blob SHA'larını yerelde bir kez edin. Manifest biçimi `{"version":"v2026.10.0","blobs":{"77":"<doğrulanmış Git blob SHA>"}}`. Aşağıdakiler örnek kullanım; pilot sırasında çalıştırma:
+Kapsam değişikliği yalnız kullanıcı onayı sonrası. Topografya `v2026.10.0` kaynak commit'i `51ae45cfd56a685cfb9661353b0e04e9e56bd5e3` ve 81 il dosyasının yalnız blob kimliği/boyut bilgisi `data/boundaries/upstream-manifest.json` içinde sabit. Açık kullanıcı onayı sonrası sadece seçilen kodlar için `fetch-boundaries` çalıştır; commit, blob ve boyut kontrolünden geçen dosyalar cache edilir. Manifest otomatik yazılır. Aşağıdakiler örnek kullanım; pilot sırasında çalıştırma:
 
-- `python scripts/manage_provinces.py prepare --directory boundaries-download --manifest manifest.json --provinces 77 11` (dry run, sınır ve il tanımı planı).
+- `python scripts/manage_provinces.py fetch-boundaries --directory candidates/boundary-download --provinces 77 11 --approved-scope` (yalnız gerçek kapsam onayı sonrası).
+- `python scripts/manage_provinces.py prepare --directory candidates/boundary-download --manifest candidates/boundary-download/manifest.json --provinces 77 11` (dry run, sınır ve il tanımı planı).
 - Açık onay sonrası aynı komuta `--apply-approved` ekle; sonra izinli bölge kapsamını ayrıca güncelle.
 - Aday üretimi ve audit sonrasında JSON kalite raporunun SHA-256 değerini insan onayıyla sabitle. `python scripts/manage_provinces.py promote --directory candidates/group --report candidates/group/quality-report.json --approved-report-sha <SHA> --region marmara --provinces 77 11` (dry run).
-- Yalnız onay sonrası `--apply-approved`; değişiklikleri git diff ile denetle, ayrıca doğrula ve ayrı PR/commit. Komut hiçbir zaman GitHub'a push etmez. Yeni adaylar sıfır sert engel, aynı rapor ve baz hash, bölge kapsamı altında olmalıdır. Manuel kaynak edinimi ve gerçek ölçek ölçümü halen açık.
+- Yalnız onay sonrası `--apply-approved`; değişiklikleri git diff ile denetle, ayrıca doğrula ve ayrı PR/commit. Komut hiçbir zaman GitHub'a push etmez. Yeni adaylar sıfır sert engel, aynı rapor ve baz hash, bölge kapsamı altında olmalıdır. Gerçek yeni il grubunun ölçek ölçümü halen açık.
+
+### Tek geçişli veri QA
+
+`python scripts/qa_data.py --output candidates/qa` üretim şema/geometriyi bir defa doğrular; aynı belgelerden rapor ve Git revizyonuna bağlı köprü oluşturur. Hash eşitliği, kaynak commit/konfigürasyon/sınır/review denetlenir. Aday çekiminde bağımsız aday ve baz doğrulaması korunur. Bbox alt sınırı ile dış noktada gereksiz poligon mesafesi hesaplanmaz. Aynı isimli uzak kayıtlar mekânsal kovalarla elenir; aynı ilçe çiftleri kaybolmaz. Pilot 170 kayıtta ve 50 sentetik koordinatta referans geometri ile eşitlik doğrulandı. 81 il süresi/RAM ancak onaylı ilk yeni grup ölçüldüğünde kesinleşir.

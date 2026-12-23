@@ -1,7 +1,21 @@
 """Pinned ODbL Topografya district geometry; no network or nearest-district guessing."""
-import json, math, pathlib
+import json, math, pathlib, hashlib
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 VERSION='v2026.10.0'
+UPSTREAM_COMMIT='51ae45cfd56a685cfb9661353b0e04e9e56bd5e3'
+
+def blob(data):return hashlib.sha1(f'blob {len(data)}\0'.encode()+data).hexdigest()
+
+def upstream_manifest():
+    m=json.loads((ROOT/'data/boundaries/upstream-manifest.json').read_text())
+    if m['version']!=VERSION or m['commit']!=UPSTREAM_COMMIT or set(m['files'])!={f'{i:02d}' for i in range(1,82)}:
+        raise ValueError('invalid pinned source manifest')
+    return m
+
+def verify_blob(raw,code,meta):
+    if len(raw)!=meta['size'] or blob(raw)!=meta['blob']:raise ValueError(f'{code}: boundary blob/size mismatch')
+    return raw
+
 def source(code):
     return {'provider':'topografya-osm','version':VERSION,'license':'ODbL-1.0','url':f'https://github.com/topografya/veri/blob/{VERSION}/sinirlar/ilce/{code}.topo.json'}
 def decode(topology):
@@ -53,9 +67,15 @@ def bbox_contains(point,box):
     x,y=point;a,b,c,d=box
     return a<=x<=c and b<=y<=d
 
+def box_distance_m(point,box):
+    x,y=point;a,b,c,d=box
+    return math.hypot(max(a-x,0,x-c)*111320*math.cos(math.radians(y)),max(b-y,0,y-d)*110574)
+
 class DistrictIndex:
     def __init__(self,code,expected):
-        self.code=code;self.entries=list(decode(json.loads((ROOT/'data/boundaries'/f'{code}.topo.json').read_text())))
+        self.code=code
+        raw=verify_blob((ROOT/'data/boundaries'/f'{code}.topo.json').read_bytes(),code,upstream_manifest()['files'][code])
+        self.entries=list(decode(json.loads(raw)))
         self.entries=[({**p,'ilce_adi':canonical_district(p['ilce_adi'],p['il_adi'])},polys) for p,polys in self.entries]
         self.boxes=[bbox(polys) for _,polys in self.entries]
         if {p['ilce_adi'] for p,_ in self.entries}!=set(expected) or any(p['il_kodu']!=code for p,_ in self.entries):
@@ -65,7 +85,11 @@ class DistrictIndex:
         point=(lon,lat)
         hits=[(pr,poly) for (pr,poly),box in zip(self.entries,self.boxes) if bbox_contains(point,box) and inside(point,poly)]
         if len(hits)!=1:
-            distance=min(distance_m(point,p) for _,p in self.entries)
+            distance=math.inf
+            for lower,i in sorted((box_distance_m(point,box),i) for i,box in enumerate(self.boxes)):
+                # Conservative epsilon avoids skipping a floating-point tie.
+                if lower>distance+1e-6:break
+                distance=min(distance,distance_m(point,self.entries[i][1]))
             return None,'boundary_review' if len(hits)>1 or distance<=30 else 'outside_boundary',round(distance,1)
         pr,poly=hits[0];dist=distance_m(point,poly)
         if dist<=30:return None,'boundary_review',round(dist,1)

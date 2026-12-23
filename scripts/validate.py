@@ -89,6 +89,7 @@ def validate(path,kind,code,seen):
         if n in names: warnings+=1
         names.add(n)
     print(f'{path}: {len(d["records"])} kayıt, {warnings} aynı ad/ilçe inceleme adayı')
+    return d
 def validate_province_config():
     assert P
     for code,p in P.items():
@@ -124,20 +125,28 @@ def validate_official_links():
         for e in rows:entry(e)
     for e in d['teacher_references'].values():entry(e)
 
-def main():
+def validate_production():
     validate_province_config()
     validate_official_links()
-    seen=set()
+    seen=set();docs={}
+    for kind in ['osm','demo','reviews']:
+        flag='review_available' if kind=='reviews' else kind+'_available'
+        check_directory(ROOT/'data'/kind,[c for c,p in P.items() if p[flag]])
+    for kind in ['osm','demo']:
+        for code,p in P.items():
+            if p[kind+'_available']:
+                doc=validate(ROOT/'data'/kind/f'{code}.json',kind,code,seen)
+                if kind=='osm':docs[code]=doc
+    return docs
+
+def main():
     if len(sys.argv)>1:
+        validate_province_config()
+        validate_official_links()
         directory=pathlib.Path(sys.argv[1])
         codes=check_directory(directory,P,reports=True,allow_missing=True)
         if not codes:raise ValueError('empty candidate directory')
+        seen=set()
         for code in codes:validate(directory/f'{code}.json','osm',code,seen)
-    else:
-        for kind in ['osm','demo','reviews']:
-            flag='review_available' if kind=='reviews' else kind+'_available'
-            check_directory(ROOT/'data'/kind,[c for c,p in P.items() if p[flag]])
-        for kind in ['osm','demo']:
-            for code,p in P.items():
-                if p[kind+'_available']:validate(ROOT/'data'/kind/f'{code}.json',kind,code,seen)
+    else:validate_production()
 if __name__=='__main__':main()

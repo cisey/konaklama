@@ -13,14 +13,18 @@ def verify_bytes(revision,path,relative):
     if git('show',f'{revision}:{relative}')!=path.read_bytes():raise ValueError(f'revision mismatch: {relative}')
 
 def bridge(revision, data_dir=ROOT/'data/osm',review_dir=ROOT/'data/reviews',*,verify_git=True):
+    return _bridge_validated(revision,load_documents(data_dir),data_dir,review_dir,verify_git=verify_git)
+
+def _bridge_validated(revision,docs,data_dir=ROOT/'data/osm',review_dir=ROOT/'data/reviews',*,verify_git=True):
+    # Internal path: caller must supply documents from full validation in the same process.
     if not re.fullmatch(r'[0-9a-f]{40}',revision):raise ValueError('full immutable Git commit required')
     if verify_git:
         if git('cat-file','-t',revision).strip()!=b'commit':raise ValueError('not a Git commit')
         verify_bytes(revision,ROOT/'data/provinces.json','data/provinces.json')
-    docs=load_documents(data_dir)
     parts=[];total=excluded=0
     for code,d in sorted(docs.items()):
         raw=(data_dir/f'{code}.json').read_bytes()
+        if json.loads(raw)!=d:raise ValueError(f'{code}: dataset changed after validation')
         if verify_git:
             verify_bytes(revision,data_dir/f'{code}.json',f'data/osm/{code}.json')
             verify_bytes(revision,ROOT/'data/boundaries'/f'{code}.topo.json',f'data/boundaries/{code}.topo.json')

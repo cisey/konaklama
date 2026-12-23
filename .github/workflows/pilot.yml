@@ -24,33 +24,59 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 2
+      - name: Verify pinned pilot boundary acquisition (one deliberate run)
+        if: github.event_name == 'push' && contains(github.event.head_commit.message, 'verify pinned boundary acquisition')
+        run: |
+          python3 scripts/manage_provinces.py fetch-boundaries --directory candidates/boundary-download --provinces 41 54 --approved-scope
+          cmp candidates/boundary-download/41.topo.json data/boundaries/41.topo.json
+          cmp candidates/boundary-download/54.topo.json data/boundaries/54.topo.json
+          python3 scripts/manage_provinces.py fetch-boundaries --directory candidates/boundary-download --provinces 41 54 --approved-scope
+      - name: Determine whether UI tests can safely be skipped
+        id: ui
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          python3 - <<'PYUI'
+          import os,re,subprocess
+          before=os.environ.get('BEFORE','')
+          skip=False
+          if re.fullmatch(r'[0-9a-f]{40}',before):
+              p=subprocess.run(['git','diff','--name-only','-z',before,'HEAD'],capture_output=True)
+              paths=p.stdout.decode().split('\0')[:-1]
+              skip=p.returncode==0 and bool(paths) and all(re.fullmatch(r'data/(osm|demo|reviews)/[0-9]{2}\.json|docs/[^/]+\.md',x) for x in paths)
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:f.write('skip='+str(skip).lower()+'\n')
+          PYUI
       - run: python3 -m unittest discover -s tests -p 'test_*.py'
-      - run: python3 scripts/validate.py
-      - run: python3 scripts/audit.py --output quality-report.json --markdown quality-review.md
+      - run: python3 scripts/qa_data.py --output candidates/qa
       - uses: actions/upload-artifact@v4
         with:
           name: pilot-quality-report
           path: |
-            quality-report.json
-            quality-review.md
+            candidates/qa/quality-report.json
+            candidates/qa/quality-review.md
       - run: node --check app.js && node --check official.js
-      - run: python3 scripts/atlas_bridge.py --output atlas-integration-candidates.json
       - uses: actions/upload-artifact@v4
         with:
           name: atlas-integration-audit
-          path: atlas-integration-candidates.json
+          path: candidates/qa/atlas-integration-candidates.json
       - run: python3 scripts/preview.py konaklama-pilot.html
       - uses: actions/upload-artifact@v4
         with:
           name: konaklama-pilot-preview
           path: konaklama-pilot.html
-      - run: npm install --no-save --no-package-lock playwright@1.51.1
-      - uses: actions/cache@v4
+      - if: steps.ui.outputs.skip != 'true'
+        run: npm install --no-save --no-package-lock playwright@1.51.1
+      - if: steps.ui.outputs.skip != 'true'
+        uses: actions/cache@v4
         with:
           path: ~/.cache/ms-playwright
           key: playwright-1.51.1-${{ runner.os }}
-      - run: npx playwright install --with-deps chromium
-      - run: |
+      - if: steps.ui.outputs.skip != 'true'
+        run: npx playwright install --with-deps chromium
+      - if: steps.ui.outputs.skip != 'true'
+        run: |
           python3 -m http.server 8000 >/tmp/atlas-server.log 2>&1 &
           for i in {1..20}; do curl -fs http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
           node tests/ui.cjs

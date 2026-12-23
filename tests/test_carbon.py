@@ -72,7 +72,8 @@ class CarbonRegression(unittest.TestCase):
             p=Path(td);d=json.loads((ROOT/'data/boundaries/41.topo.json').read_text())
             for g in d['objects']['ilce']['geometries']:g['properties'].update(il_kodu='77',il_adi='Örnek')
             raw=json.dumps(d).encode();(p/'77.topo.json').write_bytes(raw)
-            m=p/'manifest.json';m.write_text(json.dumps({'version':'v2026.10.0','blobs':{'77':blob(raw)}}))
-            changes=prepare(p,m,['77'])
+            m=p/'manifest.json';m.write_text(json.dumps({'version':'v2026.10.0','commit':'51ae45cfd56a685cfb9661353b0e04e9e56bd5e3','blobs':{'77':blob(raw)}}))
+            with patch('manage_provinces.upstream_manifest',return_value={'files':{'77':{'blob':blob(raw),'size':len(raw)}}}):
+                changes=prepare(p,m,['77'])
             self.assertFalse(json.loads(changes[ROOT/'data/provinces.json'])['77']['osm_available'])
             self.assertFalse((ROOT/'data/boundaries/77.topo.json').exists())

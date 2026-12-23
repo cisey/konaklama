@@ -107,12 +107,20 @@ def audit_documents(docs, baseline=None):
         moved=[{'id':i,'previous_province':baseline_owner[i]} for i in sorted(ids) if i in baseline_owner and baseline_owner[i]!=code]
         if moved:report['review_required'].append({'province':code,'reason':'cross_province_identity','records':moved})
     for group in all_names.values():
-        for i,(ac,a) in enumerate(group):
-            for bc,b in group[i+1:]:
-                dist=distance_m(a,b)
-                same=ac==bc and bool(a['district']) and a['district']==b['district']
-                if same or (dist is not None and dist<=250):
-                    report['duplicate_candidates'].append({'ids':[a['id'],b['id']],'name':a['name'],'provinces':[ac,bc],'distance_m':dist,'reason':'same_name_district' if same else 'same_name_nearby'})
+        if len(group)<2:continue
+        # Only same-district pairs and geographically nearby pairs can be emitted.
+        # Common names across 81 provinces no longer require all-pairs distances.
+        district_members=defaultdict(list);positions={r['id']:i for i,(_,r) in enumerate(group)}
+        for i,(code,r) in enumerate(group):
+            if r['district']:district_members[(code,r['district'])].append(i)
+        pairs={(i,j) for members in district_members.values() for n,i in enumerate(members) for j in members[n+1:]}
+        for a,b,dist in nearby_pairs((r for _,r in group),250.05):
+            if dist<=250:pairs.add(tuple(sorted((positions[a['id']],positions[b['id']]))))
+        for i,j in sorted(pairs):
+            ac,a=group[i];bc,b=group[j]
+            dist=distance_m(a,b)
+            same=ac==bc and bool(a['district']) and a['district']==b['district']
+            report['duplicate_candidates'].append({'ids':[a['id'],b['id']],'name':a['name'],'provinces':[ac,bc],'distance_m':dist,'reason':'same_name_district' if same else 'same_name_nearby'})
     # A regional discovery batch cannot claim different snapshots/checksums for the same extract.
     extracts=defaultdict(set)
     for doc in docs.values():
@@ -136,8 +144,7 @@ def load_documents(directory,allow_missing=False,codes=None):
     for code in actual:
         path=directory/f'{code}.json'
         if not path.exists() and (allow_missing or (codes is None and not P[code]['osm_available'])):continue
-        validate(path,'osm',code,seen)
-        docs[code]=json.loads(path.read_text())
+        docs[code]=validate(path,'osm',code,seen)
     if not docs:raise ValueError(f'no configured province documents: {directory}')
     return docs
 

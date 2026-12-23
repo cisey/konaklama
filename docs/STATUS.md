@@ -84,3 +84,7 @@ Denetim tabanı: [96781db](https://github.com/cisey/konaklama/commit/96781db267d
 Ağsız pilot: 170 ham kimlik, 169 görünür aday; 6 sınır incelemesi, 9 muhtemel mükerrer/ortak iletişim uyarısı (önceki 5 aynı-ad çiftine ek), 12 dağ evi içeren 1 yoğun küme; 0 sert engel. İki pansiyon öğrenci yurdu, bir otel apart olarak kaynak adıyla yeniden sınıflandırıldı, ID ve diğer kaynak verileri korundu. 39 Python testi (8 yeni hedefli regresyon), şema, JS sözdizimi başarılı. Yeni il, yeni ağ çekimi, polisevi araştırması, ana dal birleştirmesi veya diğer atlas değişikliği yok.
 
 Pilot Pages push ile tetiklendi. Aynı pilot PR + push çifte QA yerine pilot push QA tutuldu; diğer PR ve manuel QA kapsamda. Yerel Chromium paketindeki çalıştırılabilir dosya eksik olduğundan gerçek UI testleri Actions üzerinde doğrulanacak.
+
+## Genişleme otomasyonu — 23.12.2026
+
+Önceki [pilot QA](https://github.com/cisey/konaklama/actions/runs/51354588789) ve Pages başarılı. Topografya sabit commit kaynak manifesti metadata (81 blob/boyut) doğrulandı, pilot 41/54 blobları birebir eşleşti. Otomatik indirici sadece açıkça onaylanan kodları, üretim dışına, hash/boyut/geometri kontrolüyle indirir ve cache eder. QA 3 ayrı geometri doğrulamasından 1 ortak geçişe indirildi; bbox mesafe alt sınırı ve mekânsal isim grupları. 43 Python testi başarılı; 170 gerçek pilot noktası + 50 sentetik koordinat referansla aynı, 0 sert engel / 9 mükerrer uyarısı. Yeni il geometrisi/tesis verisi yok. Bir defalık CI pilot sınır indirme ve cache testi çalışacak; 81 il gerçek ölçek ölçümü yeni grup onayı sonrası.

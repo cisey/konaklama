@@ -1,14 +1,13 @@
-"""Explicit human-approved setup and promotion. No automatic download or commit."""
-import argparse, hashlib, json, re
+"""Explicit human-approved setup and promotion. Pinned boundary acquisition, no automatic publication or commit."""
+import argparse, hashlib, json, re, urllib.request
 from pathlib import Path
-from boundaries import decode, canonical_district, bbox, VERSION
+from boundaries import decode, canonical_district, bbox, VERSION, UPSTREAM_COMMIT, blob, upstream_manifest, verify_blob
 from validate import ROOT,P
 from audit import audit_documents,load_documents
 from regions import select_region
-from candidate_paths import candidate_directory
+from candidate_paths import candidate_directory, outside_data
 
 def sha(data):return hashlib.sha256(data).hexdigest()
-def blob(data):return hashlib.sha1(f'blob {len(data)}\0'.encode()+data).hexdigest()
 def dump(obj):return (json.dumps(obj,ensure_ascii=False,indent=2)+'\n').encode()
 
 def write_plan(changes):
@@ -25,10 +24,50 @@ def write_plan(changes):
             else:p.write_bytes(content)
         raise
 
+UPSTREAM_RAW='https://raw.githubusercontent.com/topografya/veri/'
+def checked_boundary(raw,code,meta):
+    verify_blob(raw,code,meta)
+    entries=list(decode(json.loads(raw)))
+    if not entries or any(pr['il_kodu']!=code for pr,_ in entries):raise ValueError(f'{code}: boundary province mismatch')
+    return raw
+
+def download_boundary(code,meta):
+    url=f'{UPSTREAM_RAW}{UPSTREAM_COMMIT}/sinirlar/ilce/{code}.topo.json'
+    request=urllib.request.Request(url,headers={'User-Agent':'Konaklama-Atlasi-boundary-fetch/1'})
+    with urllib.request.urlopen(request,timeout=30) as response:
+        if response.geturl()!=url:raise ValueError('unexpected boundary redirect')
+        raw=response.read(meta['size']+1)
+    return checked_boundary(raw,code,meta)
+
+def fetch_boundaries(directory,codes,*,approved_scope=False):
+    # No network before explicit operator scope confirmation.
+    if not approved_scope:raise ValueError('explicit human scope approval required')
+    directory=candidate_directory(directory)
+    m=upstream_manifest()
+    if not codes or len(set(codes))!=len(codes) or any(c not in m['files'] for c in codes):
+        raise ValueError('unknown or duplicate province')
+    result={'version':VERSION,'commit':UPSTREAM_COMMIT,'blobs':{}}
+    changes={};reused=downloaded=0
+    for code in codes:
+        meta=m['files'][code];path=directory/f'{code}.topo.json'
+        outside_data(path)
+        if path.exists():
+            raw=checked_boundary(path.read_bytes(),code,meta);reused+=1
+        else:
+            raw=download_boundary(code,meta);downloaded+=1
+            changes[path]=raw
+        result['blobs'][code]=blob(raw)
+    manifest=directory/'manifest.json';outside_data(manifest)
+    changes[manifest]=dump(result)
+    directory.mkdir(parents=True,exist_ok=True)
+    write_plan(changes)
+    return {'provinces':codes,'downloaded':downloaded,'reused':reused,'manifest':str(manifest)}
+
 def prepare(directory,manifest,codes):
     """Manifest maps approved codes to Git blob SHA from Topografya VERSION."""
     m=json.loads(manifest.read_text())
-    if m['version']!=VERSION:raise ValueError('wrong boundary version')
+    if m['version']!=VERSION or m.get('commit')!=UPSTREAM_COMMIT:raise ValueError('wrong boundary version or commit')
+    pinned=upstream_manifest()['files']
     provinces=dict(P);changes={}
     lp=ROOT/'data/boundaries/LICENSE.txt';license=lp.read_text()
     for code in codes:
@@ -36,6 +75,7 @@ def prepare(directory,manifest,codes):
         raw=(directory/f'{code}.topo.json').read_bytes()
         digest=blob(raw)
         if m['blobs'][code]!=digest:raise ValueError('boundary blob hash mismatch')
+        checked_boundary(raw,code,pinned[code])
         entries=list(decode(json.loads(raw)))
         names={pr['il_adi'] for pr,_ in entries}
         if len(names)!=1 or any(pr['il_kodu']!=code for pr,_ in entries):raise ValueError('boundary province mismatch')
@@ -74,6 +114,7 @@ def promote(directory,report_path,codes,region,approved_report_sha):
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     sub=parser.add_subparsers(dest='command',required=True)
+    fetch=sub.add_parser('fetch-boundaries');fetch.add_argument('--provinces',nargs='+',required=True);fetch.add_argument('--directory',type=Path,required=True);fetch.add_argument('--approved-scope',action='store_true')
     for command in ('prepare','promote'):
         p=sub.add_parser(command);p.add_argument('--provinces',nargs='+',required=True);p.add_argument('--directory',type=Path,required=True)
         p.add_argument('--apply-approved',action='store_true',help='Only after explicit human approval; otherwise dry run')
@@ -82,6 +123,8 @@ def main():
             p.add_argument('--region',required=True);p.add_argument('--report',type=Path,required=True);p.add_argument('--approved-report-sha',required=True)
     a=parser.parse_args()
     if len(set(a.provinces))!=len(a.provinces):parser.error('duplicate province')
+    if a.command=='fetch-boundaries':
+        print(json.dumps(fetch_boundaries(a.directory,a.provinces,approved_scope=a.approved_scope),ensure_ascii=False));return
     changes=prepare(a.directory,a.manifest,a.provinces) if a.command=='prepare' else promote(a.directory,a.report,a.provinces,a.region,a.approved_report_sha)
     for p,b in changes.items():print(p.relative_to(ROOT),sha(b))
     if a.apply_approved:write_plan(changes)
