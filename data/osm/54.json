@@ -1895,8 +1895,8 @@
         ]
       },
       "osm_tourism": "hotel",
-      "hotel_stars": null,
-      "hotel_stars_source": null
+      "hotel_stars": 5,
+      "hotel_stars_source": "osm:stars"
     },
     {
       "id": "osm:way:1082739274",
@@ -2882,8 +2882,8 @@
         "website": []
       },
       "osm_tourism": "hotel",
-      "hotel_stars": null,
-      "hotel_stars_source": null
+      "hotel_stars": 4,
+      "hotel_stars_source": "osm:stars"
     },
     {
       "id": "osm:way:442569687",

@@ -26,3 +26,6 @@
 - Kullanıcı telefonunda harita görüntülendi. Liste açılışta 20 kartla sınırlı; "20 kayıt daha göster" ile artar. Filtre, il, Keşfet/Favoriler ve örnek modu değişince 20'ye döner. Harita ve arama bütün eşleşmeleri içerir.
 - 25 OSM kaydı, adındaki açık tesis türü ifadesiyle öğretmenevi, polisevi, misafirhane, bungalov, butik, apart veya pansiyon kategorisine ayrıldı. Kaynak tourism etiketi ve kimlik değişmedi; sivil kabul/işletme durumu hâlâ bilinmiyor. Karma "otel ve pansiyon" ifadesinde kaynak türü korundu. Bu kategoriler isimden türetilen aday sınıflardır, resmî sınıflandırma değildir.
 - Yıldız alanı için mevcut 170 kimlik üzerinden lisanslı PBF aday yenilemesi planlandı; sonuç doğrulanmadan canlı veriye aktarılmaz.
+
+### Yıldız adayları — 23.12.2026
+- [PBF aday yenilemesi #15](https://github.com/cisey/konaklama/actions/runs/51303225063), artefakt 17649274760: 170/170 kimlik, ad ve tür eşleşti. SHA256 8fbc488f712800225210c275ac5521d2d3e7aaef764c009d7643758b2f1eb496 doğrulandı. 9 kayıt stars etiketi içeriyor (Kocaeli 7, Sakarya 2; 5 yıldız 4, 4 yıldız 3, 3 ve 2 yıldız birer). Yalnız yıldız alanları değişti; eski kimlikler, iletişim, koordinatlar korunuyor. Kaynak anlık görüntüsü 2026-12-23T03:02:50Z. Resmî belge teyidi yok; kartlar OSM/teyitsiz etiketi taşır, diğer yıldızlar null kalır.

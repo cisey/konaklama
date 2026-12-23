@@ -16,3 +16,4 @@ OSM kaydında `osm_tourism` orijinal kaynak sınıfıdır; `type: yurt` açık �
 
 ### Pilot v0.4
 Açık tür adı (öğretmenevi, polisevi, misafirhane/konukevi, bungalov, apart otel, butik otel, pansiyon) alanı uygun kaynak türü ile birlikte aday atlas sınıfına dönüştürülebilir. Karma otel/pansiyon ifadesinde kaynak türü korunur. `osm_tourism` değişmez; sivil kabul ve belge durumu ad üzerinden tahmin edilmez. Yıldız alanı yalnız OSM hotel etiketi ve otel/butik/apart atlas türü için kabul edilir.
+Yıldız etiketi PBF anlık görüntüsünde 9 tesiste bulundu. `contact_source.snapshot` bu aday yenilemesinin de kaynak tarihidir. Kaynak OSM sınıflandırmasıdır; Bakanlık belge türü/durumu bundan çıkarılmaz.
