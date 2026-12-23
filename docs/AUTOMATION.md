@@ -23,7 +23,7 @@
 ## Yayılım öncesi tamamlanması gerekenler
 
 - [ ] Pilotun sınır ve mükerrer adayları incelenmiş, kararları ve gerekli alias'lar kaydedilmiş.
-- [x] İl seçici ve demo/veri olmayan il davranışı dinamik; 81 ilin tümü aynı anda yüklenmez. Bölgesel kaynak seçimi henüz hazır değil.
+- [x] İl seçici ve demo/veri olmayan il davranışı dinamik; 81 ilin tümü aynı anda yüklenmez. Bölgesel kaynak seçimi hazır; yalnız pilot kapsamı onaylı.
 - [ ] Bölgesel PBF'den yeni tesis çıkarımı, pik veri hacmi ve işlem süresi ölçülmüş; küçük grup üzerinde onaylı koşu.
 - [ ] İl bazında kalite raporu ve kaynak lisansları kontrol edilmiş; kaynak düşüşü veya kimlik değişiminde yayın durur.
 - [ ] Kullanıcı pilotu ve ilk bölge grubunu onaylamış. Ardından gruplar halinde aday üretimi; tek inceleme özeti ile onay. Ana Türkiye Atlası entegrasyonu ayrı iş.
@@ -45,3 +45,15 @@ Artefakt `osm-pbf-discovery-candidates`: il JSON'ları, `extraction-summary.json
 
 ### Gerçek pilot sonuçları (23.12.2026)
 [Actions #24](https://github.com/cisey/konaklama/actions/runs/51313948071), artefakt 17654177553, SHA256 1a5d99352c6f229660f6d4e1034fcc7af7a53be915fdd0b9da4db000d809bdcf doğrulandı. Aynı OSM anlık görüntüsü (2026-12-23T03:02:50Z, PBF MD5 eb68cb09bee159e79f915ee033a907f1): Kocaeli 100, Sakarya 70, yeni/silinen kimlik 0, 170/170 aynı kaynak kimliği. 86 pilot dışı aday çıktı dosyalarına alınmadı; eksik geometri/atanamayan mevcut kimlik yok. İletişim/yıldız/kategori ve ilçe sayıları bazla aynı. 14 way merkezinde 0,0000001 derece enlem yuvarlama farkı (en çok 0,0111 m); iki sınır mesafesi 0,1 m gösterim basamağında değişti, ilçe durumları aynı. Yeni ağsız rapor bu farkları ayrı kaydeder, 0 yayın engeli; 6 ilçe ve 5 mükerrer aday çifti hâlâ inceleme bayraklı. Ham canlı veri değişmedi. 2 cm eşiği yalnız küçük sayısal fark içindir; diğer kimlik/güven alanı farkı varsa uyarı bloke edici kalır. 81 il performans/eksiksizlik kanıtı değildir.
+
+## Bölgesel çalışma planı ve kapsam kapısı (23.12.2026)
+
+`data/regions.json` tek bölge/kaynak yapılandırmasıdır. Marmara için yalnız 41 ve 54 onaylı; diğer bölge ve iller tanımlanmadan/izin verilmeden ağ erişimi başlamaz. `scripts/regions.py` lisans, sağlayıcı, kaynak adresi ve il kapsamını doğrular. Her koşu tek doğrulanmış PBF ile bir veya çok il üretebilir; il bazlı sınır verileri ve il tanımları ön koşuldur. Yeni bölge URL'leri tahmin edilmez.
+
+- Ağsız plan: `python scripts/discover_pbf.py plan --region marmara --provinces 41 54`. Tek il için ilgili kod yeterlidir. Plan kutu, izinli etiket filtresi, kaynak/state/checksum adreslerini döndürür.
+- Çıkarım komutunun sonuna `--region marmara --provinces 41 54` eklenebilir. Farklı il grubu içeren aday dizini reddedilir. `audit.py --provinces 41 54` yalnız seçilen aday dosyalarını kontrol eder, bütün mevcut bazda kimlik çakışması arar. Bir il dosyası eksikse işlem başarısız olur.
+- Actions el ile çalıştırma seçenekleri: qa (ağdan tesis verisi çekmez), overpass (eski pilot yöntemi), discovery (bölge + il kodları; gerekli sınırlar ve onaylı kapsam). Workflow varsayılan dalda yoksa el ile çalıştırma GitHub'da henüz sunulmayabilir; pilot dalındaki kasıtlı commit tetikleyicileri çalışmayı sürdürür.
+- Çıkarım raporu artık sadece Python XML → aday aşamasının süresini ve Linux pik RSS (KiB) değerini taşır. Ağ/OSMium süresi ayrı ölçülmelidir. Önceki gerçek pilot Actions #24 logunda Python aşaması 0,195 saniye; geniş ölçek için kanıt değil.
+- 20 yerel birim testi başarılı. Sentetik geometride tek il ve iki il aday JSON çıktısı birebir aynı; 34 ve yapılandırılmamış bölge reddedildi. Önceki gerçek artefaktı tekrar indirmeden iki il birlikte veya ayrı kalite raporlandı: 100 + 70 kayıt, 0 sert inceleme engeli, 6 ilçe bayrağı ve 5 muhtemel mükerrer çift. Gerçek PBF'nin yeni yapılandırmayla yeniden çalıştırılması ve daha büyük grubun süre/disk/RAM ölçümü henüz yapılmadı.
+
+Genişleme onayı sonrası: izinli idari sınırları, kaynak lisansını ve bölgesel extract URL'sini bir kez doğrula; il tanımlarını ve kapsam listesini ekle; bir grup aday üret; yeni/silinen/değişen kimlikler, ilçe ve tekrar istisnalarını incele; kullanıcı onayı olmadan yayınlama. Polisevleri ayrı çalışma olarak bekler.

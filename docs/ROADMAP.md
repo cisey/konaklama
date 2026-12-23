@@ -15,7 +15,7 @@
 - [x] Pilot OSM adlarında açık tesis türlerini ayrı kategorilere ayır; belirsiz ve karma durumlarda kaynağı koru.
 - [x] Pilot için OSM yıldız etiketi aday yenilemesi ve sınırlı filtre: 9 kaynak kaydı; diğer bilgiler bilinmiyor. Resmî teyit ayrı bir tamamlanmamış iş.
 - [x] Pilot derslerini [otomasyon sözleşmesine](AUTOMATION.md) ve tekrar çalıştırılabilir kalite raporuna dönüştür; yeni iller öncesi kimlik değişimi/yayın denetimi.
-- [ ] İl tanımından UI seçici ve bölgesel PBF'den ilk çıkarım; yalnız pilot onayından sonra kontrollü il grubu.
+- [ ] Pilot onayından sonra ilk yeni il grubu; kullanıcı izin vermeden genişleme yapılmaz.
 - [x] [Proje hafızası ve devir rehberi](PROJECT_GUIDE.md) oluşturuldu; README ve AGENTS.md üzerinden erişilir. Her iş paketinden sonra güncel tutulacak.
 - [x] Pilot kalite istisnalarının ilk incelemesi ve [karar kaydı](REVIEW_DECISIONS.md); kesin konum/alias kanıtı açık.
 - [x] Kocaeli polisevinin resmî kaynak çelişkisini ayrı editoryal kararla çöz; ham veri ve favoriyi koru.
@@ -23,3 +23,6 @@
 - [x] Bölgesel PBF'de ilk aday çıkarım kodu, pilot kapsam filtresi, kaynak checksum ve geometri güvenliği; sentetik testler başarılı.
 - [x] Gerçek Marmara pilot aday çekimi sayı ve baz farkı: 170/170 eşleşme, 0 yeni/silinen, 14 santimetre düzeyi yuvarlama. [Actions #24](https://github.com/cisey/konaklama/actions/runs/51313948071); canlı veri değişmedi. Bölge ölçeği süre/pik hacim ölçümü genişleme öncesi halen açık.
 - [ ] Polisevleri için ayrıca kaynak/erişim araştırması (kullanıcı talebiyle sonraya bırakıldı).
+
+- [x] Marmara kaynak planı, tek/çok il kapsam kapısı, seçili aday + tüm baz kimlik denetimi ve çıkarım metrikleri; 20 yerel birim testi, önceki gerçek aday JSON ile 100 + 70 kapsam denetimi.
+- [ ] Yeni yapılandırma ile onaylı ilk büyük grubun gerçek PBF koşusu ve toplam ağ/disk/RAM/süre ölçümü (henüz yapılmadı).

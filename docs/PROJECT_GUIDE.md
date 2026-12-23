@@ -90,3 +90,7 @@ Arayüz önizlemesi: `python -m http.server 8000`; otomatik Chromium testi Actio
 - Commit/PR: aynı iş paketinde ilgili dokümantasyonu da gönder. Başarısız denemeyi de gerekçesiyle kayda geçir; tekrar aynı hatayı yaşama.
 
 **Kota ilkesi:** tekrarlanan mekanik işleri scriptlere devret; sadece yeni karar, risk ve istisnaları görüş. Kullanıcıdan her küçük adım için tekrar devam komutu istemek yerine onaylı kapsamda mantıklı iş paketleriyle ilerle.
+
+### Güncel devir notu — bölgesel grup altyapısı
+
+Bölge seçimi `data/regions.json`, plan ve kapsam kontrolü `scripts/regions.py`; yalnız Marmara 41/54. Aday keşfi, seçili il denetimi, baz çapraz kimlik kontrolü ve Linux çıkarım metrikleri hazır. Önceki gerçek artefaktla ağsız 100 + 70 kayıt denetimi, sentetik tek/çok il eşitliği ve 20 birim testi başarılı. Yeni PBF indirmesi yapılmadı. Sıradaki karar kullanıcıdan pilot ve ilk il grubu için açık onay; onaydan sonra sınır/kaynak doğrulaması ve gerçek grup koşusu. Polisevleri ayrı sonraki çalışma. Main ve Türkiye Atlası değişmez. Ayrıntılar [AUTOMATION.md](AUTOMATION.md).

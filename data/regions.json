@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "default_region": "marmara",
+  "regions": {
+    "marmara": {
+      "provider": "osm-france-extract",
+      "label": "Marmara",
+      "license": "ODbL-1.0",
+      "source_slug": "marmara",
+      "approved_provinces": ["41", "54"]
+    }
+  }
+}

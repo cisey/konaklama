@@ -4,17 +4,23 @@ No network or implicit publication. The Actions job verifies/downloads the PBF
 and uses osmium tags-filter to retain referenced geometry. Only candidate
 records in approved province polygons are written, never raw XML or other provinces.
 """
-import argparse, datetime, json, math, pathlib, xml.etree.ElementTree as ET
+import argparse, datetime, json, math, pathlib, re, time, sys, xml.etree.ElementTree as ET
 from collections import Counter
+try:
+    import resource
+except ImportError:
+    resource=None
 from adapters.osm import TYPES, annotate_duplicates, clean, convert
 from boundaries import DistrictIndex, inside, source
 from validate import ROOT, P
 
-PILOT=('41','54')
-SOURCE='https://download.openstreetmap.fr/extracts/europe/turkey/marmara.osm.pbf'
+from regions import select_region
+
+def province_indexes(plan):
+    return {c:DistrictIndex(c,P[c]['districts']) for c in plan['province_codes']}
 
 def pilot_indexes():
-    return {c:DistrictIndex(c,P[c]['districts']) for c in PILOT}
+    return province_indexes(select_region())
 
 def bbox(indexes):
     pts=[pt for index in indexes.values() for _,polygons in index.entries for poly in polygons for ring in poly for pt in ring]
@@ -82,14 +88,20 @@ def snapshot(state):
     if not value or datetime.datetime.fromisoformat(value.replace('Z','+00:00')).tzinfo is None:raise ValueError('missing/invalid source timestamp')
     return value
 
-def discover(xml,state,checksum,output):
+def discover(xml,state,checksum,output,plan=None):
+    started=time.perf_counter()
+    plan=plan or select_region()
+    # Revalidate scope rather than trusting caller-provided plan data.
+    plan=select_region(plan["region"],plan["province_codes"])
+    codes=plan["province_codes"]
     output=output.resolve()
     # Avoid any accidental production output, including path traversal/symlink.
     if output==ROOT.resolve() or ROOT/'data'==output or ROOT/'data' in output.parents:raise ValueError('candidate output must be outside production data')
-    if not __import__('re').fullmatch(r'[0-9a-fA-F]{32}',checksum):raise ValueError('invalid PBF checksum')
-    indexes=pilot_indexes(); stamp=snapshot(state)
-    baseline={r['id']:c for c in PILOT for r in json.loads((ROOT/'data/osm'/f'{c}.json').read_text())['records']}
-    rows={c:[] for c in PILOT};counts=Counter();unassigned_known=[]
+    if not re.fullmatch(r'[0-9a-fA-F]{32}',checksum):raise ValueError('invalid PBF checksum')
+    indexes=province_indexes(plan); stamp=snapshot(state)
+    baseline={r['id']:c for c in codes if (ROOT/'data/osm'/f'{c}.json').is_file() for r in json.loads((ROOT/'data/osm'/f'{c}.json').read_text())['records']}
+    if output.exists() and any(p.stem not in codes for p in output.glob('[0-9][0-9].json')):raise ValueError('candidate directory contains another province group')
+    rows={c:[] for c in codes};counts=Counter();unassigned_known=[]
     for (kind,i),tags,pos in read_geometry(xml):
         ident=f'osm:{kind}:{i}'
         code,reason=assign_province(pos,indexes,baseline.get(ident))
@@ -103,20 +115,27 @@ def discover(xml,state,checksum,output):
     output.mkdir(parents=True,exist_ok=True)
     for c,records in rows.items():
         records.sort(key=lambda r:r['id']);annotate_duplicates(records)
-        meta={'provider':'osm-france-extract','url':SOURCE,'license':'ODbL-1.0','snapshot':stamp}
+        meta={'provider':plan['provider'],'url':plan['source_url'],'license':plan['license'],'snapshot':stamp}
         doc={'schema_version':1,'province_code':c,'province':P[c]['name'],'dataset':'osm','district_source':source(c),'retrieved_at':stamp,'contact_source':meta,'extraction_source':{**meta,'pbf_md5':checksum.lower(),'geometry':'node_or_complete_bbox_center'},'records':records}
         (output/f'{c}.json').write_text(json.dumps(doc,ensure_ascii=False,indent=2)+'\n')
-    report={'snapshot':stamp,'pbf_md5':checksum.lower(),'province_codes':list(PILOT),'counts':dict(counts),'candidate_counts':{c:len(v) for c,v in rows.items()},'unassigned_existing':unassigned_known}
+    report={'snapshot':stamp,'pbf_md5':checksum.lower(),'region':plan['region'],'province_codes':codes,'counts':dict(counts),'candidate_counts':{c:len(v) for c,v in rows.items()},'unassigned_existing':unassigned_known,'performance':{'extract_seconds':round(time.perf_counter()-started,4),'peak_rss_kib_linux':resource.getrusage(resource.RUSAGE_SELF).ru_maxrss if resource and sys.platform.startswith("linux") else None}}
     (output/'extraction-summary.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
     print(json.dumps(report,ensure_ascii=False))
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     sub=parser.add_subparsers(dest='command',required=True)
-    sub.add_parser('bbox');sub.add_parser('filter')
-    p=sub.add_parser('extract');p.add_argument('xml',type=pathlib.Path);p.add_argument('state',type=pathlib.Path);p.add_argument('checksum');p.add_argument('output',type=pathlib.Path)
+    for command in ('plan','bbox','filter','extract'):
+        p=sub.add_parser(command)
+        p.add_argument('--region',default=None);p.add_argument('--provinces',nargs='+',default=None)
+        if command=='extract':
+            p.add_argument('xml',type=pathlib.Path);p.add_argument('state',type=pathlib.Path);p.add_argument('checksum');p.add_argument('output',type=pathlib.Path)
     a=parser.parse_args()
-    if a.command=='bbox':print(','.join(f'{n:.6f}' for n in bbox(pilot_indexes())))
+    plan=select_region(a.region,a.provinces)
+    if a.command=='plan':
+        plan['bbox']=','.join(f'{n:.6f}' for n in bbox(province_indexes(plan)))
+        plan['filter']='nwr/tourism='+','.join(TYPES);print(json.dumps(plan,ensure_ascii=False))
+    elif a.command=='bbox':print(','.join(f'{n:.6f}' for n in bbox(province_indexes(plan))))
     elif a.command=='filter':print('nwr/tourism='+','.join(TYPES))
-    else:discover(a.xml,a.state,a.checksum,a.output)
+    else:discover(a.xml,a.state,a.checksum,a.output,plan)
 if __name__=='__main__':main()

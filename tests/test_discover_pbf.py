@@ -3,6 +3,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'scripts'))
 from discover_pbf import read_geometry,assign_province,pilot_indexes,discover
+from regions import select_region
 
 class DiscoveryTests(unittest.TestCase):
     def setUp(self):
@@ -43,6 +44,17 @@ class DiscoveryTests(unittest.TestCase):
         self.assertEqual(a['extraction_source']['pbf_md5'],'a'*32)
         self.assertNotIn('TEST Outside',(out/'extraction-summary.json').read_text())
         self.assertEqual({p.name for p in out.iterdir()},{'41.json','54.json','extraction-summary.json'})
+    def test_region_gate(self):
+        self.assertEqual(select_region()['province_codes'],['41','54'])
+        for region,codes in [('unknown',['41']),('marmara',['34']),('marmara',['41','41']),('marmara',[])]:
+            with self.assertRaises(ValueError):select_region(region,codes)
+    def test_single_province_matches_batch(self):
+        both=self.root/'both';discover(self.xml,self.state,'a'*32,both)
+        for code in ('41','54'):
+            one=self.root/code;discover(self.xml,self.state,'a'*32,one,select_region('marmara',[code]))
+            self.assertEqual((both/f'{code}.json').read_text(),(one/f'{code}.json').read_text())
+            self.assertEqual({p.name for p in one.iterdir()},{f'{code}.json','extraction-summary.json'})
+            with self.assertRaises(ValueError):discover(self.xml,self.state,'a'*32,both,select_region('marmara',[code]))
     def test_production_protected(self):
         with self.assertRaises(ValueError):discover(self.xml,self.state,'a'*32,ROOT/'data/osm')
 

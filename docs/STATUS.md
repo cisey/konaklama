@@ -51,3 +51,10 @@
 
 - Gerçek [Actions #24](https://github.com/cisey/konaklama/actions/runs/51313948071) PBF keşfi ve Chromium dahil QA başarılı. Aday artefaktı 17654177553 SHA256 doğrulandı. Her iki ilde 170/170 kimlik birebir eşleşti, yeni/silinen 0. 14 merkez yuvarlama farkı en fazla 0,0111 m; anlamlı alan değişimi yok. Adayları canlıya alma gereksiz.
 - Ağsız audit'e 2 cm altı/denk yalnız koordinat farkı için ayrı rapor alanı eklendi, diğer kimlik ve ilçe güveni değişimleri blokör. Aynı artefakt tekrar indirilmeden denetlendi: 14 yuvarlama, 0 blokör, 6 sınır, 5 potansiyel tekrar çifti. 16 yerel test başarılı. Kullanıcıya pilot onayından önce yeni il çekilmedi.
+
+## Bölgesel otomasyon paketi — 23.12.2026
+
+- `data/regions.json` + `scripts/regions.py`: izinli bölge/il kapsamı ve PBF kaynak planı; yalnız 41/54. 34, bilinmeyen bölge ve tekrarlı seçimler reddedilir.
+- Tek/çok il keşfi ve kapsamlı baz kimlik kontrolü, aday dizini koruması, Python aşaması zaman/RSS ölçümü ve Actions çalışma modu ayrımı.
+- Yerel doğrulama: 20 birim testi, şema kontrolü ve önceki gerçek [Actions #24](https://github.com/cisey/konaklama/actions/runs/51313948071) artefaktı ile üç ağsız kalite raporu başarılı. 100/70 kayıt, 0 sert engel; 6 ilçe/5 mükerrer aday çifti değişmedi. Sentetik tek/çok il JSON eşitliği doğrulandı.
+- PBF yeniden indirilmedi; yeni workflow ile gerçek indirme/çıkarım, büyük ölçek performansı ve kullanıcı pilot genişleme onayı açık. Canlı JSON, UI, main ve diğer depolar değiştirilmedi. Polisevleri ayrı iş.
