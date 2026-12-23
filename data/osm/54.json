@@ -15,8 +15,8 @@
       "lat": 40.6919053,
       "lon": 30.2690528,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+902645820404",
+      "website": "https://www.hotelipekyolu.com/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -40,8 +40,12 @@
       },
       "field_sources": {
         "address": [],
-        "phone": [],
-        "website": []
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -133,7 +137,7 @@
       "lon": 30.2246274,
       "location_status": "source_unverified",
       "phone": null,
-      "website": null,
+      "website": "https://www.instagram.com/kestane.dagevleri/?hl=tr",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -158,7 +162,9 @@
       "field_sources": {
         "address": [],
         "phone": [],
-        "website": []
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -167,12 +173,12 @@
       "type": "otel",
       "province": "Sakarya",
       "district": "Sapanca",
-      "address": null,
+      "address": "Yanık Mahallesi, Portakal Çiçeği Caddesi Garaj Yolu sk., 102, 54600",
       "lat": 40.7090597,
       "lon": 30.1604185,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+905323530885",
+      "website": "https://www.vitalgolsapanca.com.tr/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -195,9 +201,18 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
-        "website": []
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "contact:website"
+        ]
       }
     },
     {
@@ -245,12 +260,12 @@
       "type": "otel",
       "province": "Sakarya",
       "district": "Sapanca",
-      "address": null,
+      "address": "Uzunkum Mahallesi, Köydışı Sokak, No.16, 54600",
       "lat": 40.6915495,
       "lon": 30.3174876,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+905497748354",
+      "website": "https://www.myresortprive.com/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -273,9 +288,18 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
-        "website": []
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -284,11 +308,11 @@
       "type": "dag_evi",
       "province": "Sakarya",
       "district": "Sapanca",
-      "address": null,
+      "address": "Gazipaşa Mahallesi, Balkaya 1 Caddesi, 1, 54600",
       "lat": 40.6782601,
       "lon": 30.2489027,
       "location_status": "source_unverified",
-      "phone": null,
+      "phone": "+905308866227",
       "website": null,
       "certificate_type": null,
       "certificate_status": null,
@@ -312,8 +336,15 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
         "website": []
       }
     },
@@ -362,7 +393,7 @@
       "type": "otel",
       "province": "Sakarya",
       "district": "Sapanca",
-      "address": null,
+      "address": "Polat Merkez Sokak, 18, 54600",
       "lat": 40.6645528,
       "lon": 30.2852583,
       "location_status": "source_unverified",
@@ -390,7 +421,11 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
+        "address": [
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
         "phone": [],
         "website": []
       }
@@ -401,12 +436,12 @@
       "type": "otel",
       "province": "Sakarya",
       "district": "Sapanca",
-      "address": null,
+      "address": "Sedef Sokak, 37/1, 54600",
       "lat": 40.6988189,
       "lon": 30.2393491,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+905356595454",
+      "website": "https://www.sapancafinedeluxe.com/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -429,9 +464,17 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
-        "website": []
+        "address": [
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -444,8 +487,8 @@
       "lat": 40.8376482,
       "lon": 30.4764589,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+905326747897",
+      "website": "http://forestlakecamping.com",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -469,8 +512,12 @@
       },
       "field_sources": {
         "address": [],
-        "phone": [],
-        "website": []
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -483,7 +530,7 @@
       "lat": 40.7021387,
       "lon": 30.1999261,
       "location_status": "source_unverified",
-      "phone": null,
+      "phone": "+902645922530",
       "website": null,
       "certificate_type": null,
       "certificate_status": null,
@@ -508,7 +555,9 @@
       },
       "field_sources": {
         "address": [],
-        "phone": [],
+        "phone": [
+          "phone"
+        ],
         "website": []
       }
     },
@@ -596,12 +645,12 @@
       "type": "otel",
       "province": "Sakarya",
       "district": "Serdivan",
-      "address": null,
+      "address": "İstiklal, Muhsin Yazıcıoğlu Caddesi, 96, 54050",
       "lat": 40.7694854,
       "lon": 30.3782567,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+902647773400",
+      "website": "https://www.sertachotel.com/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -624,9 +673,18 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
-        "website": []
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -679,7 +737,7 @@
       "lon": 30.6573164,
       "location_status": "source_unverified",
       "phone": null,
-      "website": null,
+      "website": "http://www.kuzulukhuzurkaplica.com/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -704,7 +762,9 @@
       "field_sources": {
         "address": [],
         "phone": [],
-        "website": []
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -718,7 +778,7 @@
       "lon": 30.3728043,
       "location_status": "source_unverified",
       "phone": null,
-      "website": null,
+      "website": "https://www.inciparkhotel.com/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -743,7 +803,9 @@
       "field_sources": {
         "address": [],
         "phone": [],
-        "website": []
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -752,7 +814,7 @@
       "type": "otel",
       "province": "Sakarya",
       "district": "Kocaali",
-      "address": null,
+      "address": "Yalı Mahallesi, 249. Sokak",
       "lat": 41.0764858,
       "lon": 30.851944,
       "location_status": "source_unverified",
@@ -780,7 +842,10 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
+        "address": [
+          "addr:neighbourhood",
+          "addr:street"
+        ],
         "phone": [],
         "website": []
       }
@@ -791,7 +856,7 @@
       "type": "hostel",
       "province": "Sakarya",
       "district": "Kocaali",
-      "address": null,
+      "address": "Yalı Mahallesi, 249. Sokak",
       "lat": 41.0765056,
       "lon": 30.8516172,
       "location_status": "source_unverified",
@@ -819,7 +884,10 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
+        "address": [
+          "addr:neighbourhood",
+          "addr:street"
+        ],
         "phone": [],
         "website": []
       }
@@ -830,7 +898,7 @@
       "type": "karavan",
       "province": "Sakarya",
       "district": "Kocaali",
-      "address": null,
+      "address": "Kadıköy Mahallesi, Sahil Yolu Caddesi",
       "lat": 41.0720186,
       "lon": 30.9359757,
       "location_status": "source_unverified",
@@ -858,7 +926,10 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
+        "address": [
+          "addr:neighbourhood",
+          "addr:street"
+        ],
         "phone": [],
         "website": []
       }
@@ -908,12 +979,12 @@
       "type": "otel",
       "province": "Sakarya",
       "district": "Serdivan",
-      "address": null,
+      "address": "İstiklal, 2. Cadde, 65, 54050",
       "lat": 40.761322,
       "lon": 30.3634106,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+902642114411",
+      "website": "https://www.limapark.com.tr/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -936,9 +1007,18 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
-        "website": []
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -1025,11 +1105,11 @@
       "type": "otel",
       "province": "Sakarya",
       "district": "Adapazarı",
-      "address": null,
+      "address": "Turan Caddesi, 24, 54000",
       "lat": 40.7783398,
       "lon": 30.4058955,
       "location_status": "source_unverified",
-      "phone": null,
+      "phone": "+902547772111",
       "website": null,
       "certificate_type": null,
       "certificate_status": null,
@@ -1053,8 +1133,14 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
+        "address": [
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
         "website": []
       }
     },
@@ -1064,7 +1150,7 @@
       "type": "otel",
       "province": "Sakarya",
       "district": "Adapazarı",
-      "address": null,
+      "address": "Ankara Caddesi, 30, 54100",
       "lat": 40.7791859,
       "lon": 30.404364,
       "location_status": "source_unverified",
@@ -1092,7 +1178,11 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
+        "address": [
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
         "phone": [],
         "website": []
       }
@@ -1103,7 +1193,7 @@
       "type": "otel",
       "province": "Sakarya",
       "district": "Adapazarı",
-      "address": null,
+      "address": "Ankara Caddesi, 39",
       "lat": 40.7796683,
       "lon": 30.4056876,
       "location_status": "source_unverified",
@@ -1131,7 +1221,10 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
+        "address": [
+          "addr:street",
+          "addr:housenumber"
+        ],
         "phone": [],
         "website": []
       }
@@ -1225,7 +1318,7 @@
       "lon": 30.3778048,
       "location_status": "source_unverified",
       "phone": null,
-      "website": null,
+      "website": "https://www.polisevi.com/sakarya-polisevi/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -1250,7 +1343,9 @@
       "field_sources": {
         "address": [],
         "phone": [],
-        "website": []
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -1259,12 +1354,12 @@
       "type": "pansiyon",
       "province": "Sakarya",
       "district": "Adapazarı",
-      "address": null,
+      "address": "560., 20, 54100",
       "lat": 40.749446,
       "lon": 30.3820387,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+905548772706",
+      "website": "https://hippihouse.com/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -1287,9 +1382,17 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
-        "website": []
+        "address": [
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -1337,12 +1440,12 @@
       "type": "otel",
       "province": "Sakarya",
       "district": "Sapanca",
-      "address": null,
+      "address": "çayiçi mah. izmit cad. no:44, izmit cad., 54200",
       "lat": 40.6899773,
       "lon": 30.2550605,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+902643101919",
+      "website": "https://www.moxhotel.com.tr/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -1365,9 +1468,17 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
-        "website": []
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -1493,12 +1604,12 @@
       "type": "otel",
       "province": "Sakarya",
       "district": "Sapanca",
-      "address": null,
+      "address": "Vehbibey Caddesi, 26",
       "lat": 40.6923563,
       "lon": 30.2681851,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+902645820485",
+      "website": "https://www.kastarciotel.com/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -1521,9 +1632,16 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
-        "website": []
+        "address": [
+          "addr:street",
+          "addr:housenumber"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -1537,7 +1655,7 @@
       "lon": 30.2696385,
       "location_status": "source_unverified",
       "phone": null,
-      "website": null,
+      "website": "https://golotel.com/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -1562,7 +1680,9 @@
       "field_sources": {
         "address": [],
         "phone": [],
-        "website": []
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -1576,7 +1696,7 @@
       "lon": 30.2538698,
       "location_status": "source_unverified",
       "phone": null,
-      "website": null,
+      "website": "http://www.sapancaaquahotel.com/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -1601,7 +1721,9 @@
       "field_sources": {
         "address": [],
         "phone": [],
-        "website": []
+        "website": [
+          "contact:website"
+        ]
       }
     },
     {
@@ -1610,12 +1732,12 @@
       "type": "otel",
       "province": "Sakarya",
       "district": "Sapanca",
-      "address": null,
+      "address": "Vakıf Caddesi, 7",
       "lat": 40.6986045,
       "lon": 30.265499,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+902645822100",
+      "website": "https://www.richmondnua.com/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -1638,9 +1760,16 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
-        "website": []
+        "address": [
+          "addr:street",
+          "addr:housenumber"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -1649,12 +1778,12 @@
       "type": "otel",
       "province": "Sakarya",
       "district": "Sapanca",
-      "address": null,
+      "address": "Lokmanlar Caddesi, 9",
       "lat": 40.6992793,
       "lon": 30.2612213,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+902645821616",
+      "website": "https://mecadeluxeotel.com/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -1677,9 +1806,16 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
-        "website": []
+        "address": [
+          "addr:street",
+          "addr:housenumber"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -1692,8 +1828,8 @@
       "lat": 40.6964088,
       "lon": 30.2306079,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+905331535640",
+      "website": "https://www.naturalgardenkirkpinar.com/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -1717,8 +1853,12 @@
       },
       "field_sources": {
         "address": [],
-        "phone": [],
-        "website": []
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -1731,8 +1871,8 @@
       "lat": 40.6934348,
       "lon": 30.2667002,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+902645825222",
+      "website": "https://yankiotel.com/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -1756,8 +1896,12 @@
       },
       "field_sources": {
         "address": [],
-        "phone": [],
-        "website": []
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -1766,12 +1910,12 @@
       "type": "otel",
       "province": "Sakarya",
       "district": "Serdivan",
-      "address": null,
+      "address": "Arabacıalanı Mahallesi, Ünlü Sokak, 54050",
       "lat": 40.7735168,
       "lon": 30.3647058,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+902645290054",
+      "website": "https://www.hilton.com/en/hotels/kcoskhx-hampton-sakarya/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -1794,9 +1938,17 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
-        "website": []
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -1844,12 +1996,12 @@
       "type": "dag_evi",
       "province": "Sakarya",
       "district": "Sapanca",
-      "address": null,
+      "address": "Kırkpınar Soğuksu Mahallesi, Orkide 2, 20, 54600",
       "lat": 40.700844,
       "lon": 30.21541,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+905335038053",
+      "website": "https://clsvillas.com/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -1872,9 +2024,18 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
-        "website": []
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -2000,12 +2161,12 @@
       "type": "otel",
       "province": "Sakarya",
       "district": "Sapanca",
-      "address": null,
+      "address": "Kırkpınar, Tepebaşı, Sümbül 1 Sokak, 33",
       "lat": 40.6876569,
       "lon": 30.2103363,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+905016600099",
+      "website": "https://www.thehousesapanca.com/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -2028,9 +2189,17 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
-        "website": []
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:housenumber"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -2078,7 +2247,7 @@
       "type": "karavan",
       "province": "Sakarya",
       "district": "Kocaali",
-      "address": null,
+      "address": "Kadıköy Mahallesi, Sahil Yolu Caddesi",
       "lat": 41.0722075,
       "lon": 30.9361582,
       "location_status": "source_unverified",
@@ -2106,7 +2275,10 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
+        "address": [
+          "addr:neighbourhood",
+          "addr:street"
+        ],
         "phone": [],
         "website": []
       }
@@ -2117,12 +2289,12 @@
       "type": "otel",
       "province": "Sakarya",
       "district": "Kocaali",
-      "address": null,
+      "address": "Yalı Mahallesi, Fatih Sultan Mehmet Caddesi",
       "lat": 41.0758123,
       "lon": 30.8523896,
       "location_status": "source_unverified",
       "phone": null,
-      "website": null,
+      "website": "https://www.eksiogluapartotel.com/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -2145,9 +2317,14 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
+        "address": [
+          "addr:neighbourhood",
+          "addr:street"
+        ],
         "phone": [],
-        "website": []
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -2156,7 +2333,7 @@
       "type": "otel",
       "province": "Sakarya",
       "district": "Kocaali",
-      "address": null,
+      "address": "Yalı Mahallesi, 249. Sokak",
       "lat": 41.07651,
       "lon": 30.8516288,
       "location_status": "source_unverified",
@@ -2184,7 +2361,10 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
+        "address": [
+          "addr:neighbourhood",
+          "addr:street"
+        ],
         "phone": [],
         "website": []
       }
@@ -2195,12 +2375,12 @@
       "type": "otel",
       "province": "Sakarya",
       "district": "Kocaali",
-      "address": null,
+      "address": "Yalı Mahallesi, 249. Sokak",
       "lat": 41.0764415,
       "lon": 30.8519226,
       "location_status": "source_unverified",
       "phone": null,
-      "website": null,
+      "website": "https://www.peranorthhotel.com/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -2223,9 +2403,14 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
+        "address": [
+          "addr:neighbourhood",
+          "addr:street"
+        ],
         "phone": [],
-        "website": []
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -2234,12 +2419,12 @@
       "type": "otel",
       "province": "Sakarya",
       "district": "Kocaali",
-      "address": null,
+      "address": "Yalı Mahallesi, 204. Sokak",
       "lat": 41.0761612,
       "lon": 30.8514563,
       "location_status": "source_unverified",
       "phone": null,
-      "website": null,
+      "website": "https://travel.kocaali.com/kuzey-yildizi-pansiyon/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -2262,9 +2447,14 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
+        "address": [
+          "addr:neighbourhood",
+          "addr:street"
+        ],
         "phone": [],
-        "website": []
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -2273,7 +2463,7 @@
       "type": "otel",
       "province": "Sakarya",
       "district": "Kocaali",
-      "address": null,
+      "address": "Ağalar Mahallesi",
       "lat": 41.0545623,
       "lon": 30.8527976,
       "location_status": "source_unverified",
@@ -2301,7 +2491,9 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
+        "address": [
+          "addr:neighbourhood"
+        ],
         "phone": [],
         "website": []
       }
@@ -2507,12 +2699,12 @@
       "type": "otel",
       "province": "Sakarya",
       "district": "Hendek",
-      "address": null,
+      "address": "Kemaliye Mah., Şehit Ali Gaffar Okkan Caddesi, 41",
       "lat": 40.7954747,
       "lon": 30.7445146,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+902646147955",
+      "website": "https://hendekogretmenevi.meb.k12.tr/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -2535,9 +2727,17 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
-        "website": []
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:housenumber"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -2550,8 +2750,8 @@
       "lat": 40.6956236,
       "lon": 30.2713221,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+902645822376",
+      "website": "https://www.ozkumpark.com/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -2575,8 +2775,12 @@
       },
       "field_sources": {
         "address": [],
-        "phone": [],
-        "website": []
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -2741,5 +2945,11 @@
     "version": "v2026.10.0",
     "license": "ODbL-1.0",
     "url": "https://github.com/topografya/veri/blob/v2026.10.0/sinirlar/ilce/54.topo.json"
+  },
+  "contact_source": {
+    "provider": "osm-france-extract",
+    "url": "https://download.openstreetmap.fr/extracts/europe/turkey/marmara.osm.pbf",
+    "license": "ODbL-1.0",
+    "snapshot": "2026-12-23T03:02:50Z"
   }
 }

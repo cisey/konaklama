@@ -12,3 +12,5 @@
 - Topografya ODbL sınırları sabitlendi. Mevcut 170 kaynak noktasının 164 tanesi tek ilçe içinde ve 30 m dışında; 6 tanesi sınır incelemesi için ayrıldı. OSM iletişim etiketleri yeni aday çekiminde işlenir.
 - Pages için yayın kaynağı pilot-kocaeli-sakarya, /(root), .nojekyll; Settings → Pages ayarından etkinleştirilir. Ana dal ve Türkiye Atlası değişmez.
 - PR QA #8 başarıyla tamamlandı (5 adaptör/geometri testi, veri doğrulaması, uygulama sözdizimi, Chromium smoke). Overpass iletişim yenilemesi başarısız (HTTP/JSON erişim hatası); Marmara ODbL PBF alternatifine geçildi. Pages /index.html ve 41/54 JSON dosyaları HTTP 200 ile doğrulandı.
+
+- Marmara PBF aday aktarımı [Actions #9](https://github.com/cisey/konaklama/actions/runs/51299280039) başarılı; 170/170 kimlik ve ad/tür eşleşti. OSM kaynak anlık görüntüsü 2026-12-23T03:02:50Z. Kocaeli: adres 31, telefon 31, site 32; Sakarya: adres 28, telefon 22, site 28. Yerel doğrulama ardından kimlikler ve koordinatlar değişmeden ODbL katmanına alındı. Adresler kaynak parçası olabilir; iletişim sahipliği ve tesisin açık olması bağımsız doğrulanmadı.

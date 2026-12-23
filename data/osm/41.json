@@ -15,8 +15,8 @@
       "lat": 40.7474532,
       "lon": 29.9449622,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+902623354980",
+      "website": "https://www.emexotel.com/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -40,8 +40,12 @@
       },
       "field_sources": {
         "address": [],
-        "phone": [],
-        "website": []
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -128,12 +132,12 @@
       "type": "otel",
       "province": "Kocaeli",
       "district": "Kartepe",
-      "address": null,
+      "address": "4",
       "lat": 40.707364,
       "lon": 30.1329594,
       "location_status": "source_unverified",
       "phone": null,
-      "website": null,
+      "website": "https://www.gardenyabungalovmasukiye.com",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -156,9 +160,13 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
+        "address": [
+          "addr:housenumber"
+        ],
         "phone": [],
-        "website": []
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -167,12 +175,12 @@
       "type": "otel",
       "province": "Kocaeli",
       "district": "Kartepe",
-      "address": null,
+      "address": "1",
       "lat": 40.6964217,
       "lon": 30.1360306,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+905382174141",
+      "website": "https://www.babilbungalowhotel.com/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -195,9 +203,15 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
-        "website": []
+        "address": [
+          "addr:housenumber"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -206,12 +220,12 @@
       "type": "otel",
       "province": "Kocaeli",
       "district": "Kartepe",
-      "address": null,
+      "address": "106, 41295",
       "lat": 40.698347,
       "lon": 30.1293821,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+902623542230",
+      "website": "https://lilyumbungalows.com",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -234,9 +248,16 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
-        "website": []
+        "address": [
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -323,12 +344,12 @@
       "type": "otel",
       "province": "Kocaeli",
       "district": "Karamürsel",
-      "address": null,
+      "address": "306",
       "lat": 40.6887427,
       "lon": 29.5774523,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+902624521071",
+      "website": "https://bluepierhotel.com",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -351,9 +372,15 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
-        "website": []
+        "address": [
+          "addr:housenumber"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -405,8 +432,8 @@
       "lat": 40.7328027,
       "lon": 30.1625104,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+902623316611",
+      "website": "https://www.ormanya.com/en/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -430,8 +457,12 @@
       },
       "field_sources": {
         "address": [],
-        "phone": [],
-        "website": []
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -445,7 +476,7 @@
       "lon": 29.3660041,
       "location_status": "source_unverified",
       "phone": null,
-      "website": null,
+      "website": "https://hudayigebzeyurdu.com",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -470,7 +501,9 @@
       "field_sources": {
         "address": [],
         "phone": [],
-        "website": []
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -635,12 +668,12 @@
       "type": "otel",
       "province": "Kocaeli",
       "district": "Darıca",
-      "address": null,
+      "address": "Yelkan Kaya Caddesi, 69",
       "lat": 40.7775604,
       "lon": 29.3528737,
       "location_status": "source_unverified",
       "phone": null,
-      "website": null,
+      "website": "https://www.otelyelkenkaya.com/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -663,9 +696,14 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
+        "address": [
+          "addr:street",
+          "addr:housenumber"
+        ],
         "phone": [],
-        "website": []
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -752,12 +790,12 @@
       "type": "otel",
       "province": "Kocaeli",
       "district": "Gebze",
-      "address": null,
+      "address": "Hükümet Caddesi, 147",
       "lat": 40.7973787,
       "lon": 29.4396179,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+902626414415",
+      "website": "http://www.altintasturizm.com.tr/anibal.php",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -780,9 +818,16 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
-        "website": []
+        "address": [
+          "addr:street",
+          "addr:housenumber"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -791,12 +836,12 @@
       "type": "otel",
       "province": "Kocaeli",
       "district": "Gebze",
-      "address": null,
+      "address": "Hükümet Caddesi, 88",
       "lat": 40.7973932,
       "lon": 29.436001,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+902626412314",
+      "website": "https://atasayanotel.com.tr/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -819,9 +864,16 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
-        "website": []
+        "address": [
+          "addr:street",
+          "addr:housenumber"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -830,12 +882,12 @@
       "type": "otel",
       "province": "Kocaeli",
       "district": "Gebze",
-      "address": null,
+      "address": "633/2. Sokak",
       "lat": 40.7911417,
       "lon": 29.4274989,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+902626443999",
+      "website": "http://www.holidayinn.com",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -858,9 +910,15 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
-        "website": []
+        "address": [
+          "addr:street"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -869,11 +927,11 @@
       "type": "otel",
       "province": "Kocaeli",
       "district": "Kartepe",
-      "address": null,
+      "address": "Dizdaroğlu caddesi, 14, 41000",
       "lat": 40.6881255,
       "lon": 30.084957,
       "location_status": "source_unverified",
-      "phone": null,
+      "phone": "+902623533313",
       "website": null,
       "certificate_type": null,
       "certificate_status": null,
@@ -897,8 +955,14 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
+        "address": [
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
         "website": []
       }
     },
@@ -986,7 +1050,7 @@
       "type": "otel",
       "province": "Kocaeli",
       "district": "Kandıra",
-      "address": null,
+      "address": "Sahil Sokak",
       "lat": 41.1638356,
       "lon": 30.2278934,
       "location_status": "source_unverified",
@@ -1014,7 +1078,9 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
+        "address": [
+          "addr:street"
+        ],
         "phone": [],
         "website": []
       }
@@ -1454,12 +1520,12 @@
       "type": "otel",
       "province": "Kocaeli",
       "district": "Kartepe",
-      "address": null,
+      "address": "Özgürlük Caddesi, 4B, 41180",
       "lat": 40.7495493,
       "lon": 30.0418011,
       "location_status": "source_unverified",
       "phone": null,
-      "website": null,
+      "website": "https://www.dedeman.com/oteller/dedeman-kartepe-kocaeli",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -1482,9 +1548,15 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
+        "address": [
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
         "phone": [],
-        "website": []
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -1493,12 +1565,12 @@
       "type": "otel",
       "province": "Kocaeli",
       "district": "Çayırova",
-      "address": null,
+      "address": "Cumhuriyet, Muhsin Yazıcıoğlu Cd., 117, 41420",
       "lat": 40.8659638,
       "lon": 29.3777081,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+902629992200",
+      "website": "https://www.hilton.com/en/hotels/vasksgi-hilton-garden-inn-kocaeli-sekerpinar/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -1521,9 +1593,18 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
-        "website": []
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -1571,12 +1652,12 @@
       "type": "pansiyon",
       "province": "Kocaeli",
       "district": "İzmit",
-      "address": null,
+      "address": "Karabaş Mahallesi",
       "lat": 40.7624648,
       "lon": 29.9345267,
       "location_status": "source_unverified",
       "phone": null,
-      "website": null,
+      "website": "https://www.polisevi.com/kocaeli-polisevi/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -1599,9 +1680,13 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
+        "address": [
+          "addr:neighbourhood"
+        ],
         "phone": [],
-        "website": []
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -1610,7 +1695,7 @@
       "type": "kamp",
       "province": "Kocaeli",
       "district": "Körfez",
-      "address": null,
+      "address": "Martılar Mevkii Küme Evler 94, 41780, Karayakuplu, Körfez/Kocaeli, Türkiye, 94",
       "lat": 40.889028,
       "lon": 29.7940528,
       "location_status": "source_unverified",
@@ -1638,7 +1723,10 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
+        "address": [
+          "addr:street",
+          "addr:housenumber"
+        ],
         "phone": [],
         "website": []
       }
@@ -1693,7 +1781,7 @@
       "lon": 29.9531074,
       "location_status": "source_unverified",
       "phone": null,
-      "website": null,
+      "website": "https://www.mypashapalas.com/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -1718,7 +1806,9 @@
       "field_sources": {
         "address": [],
         "phone": [],
-        "website": []
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -1732,7 +1822,7 @@
       "lon": 29.951687,
       "location_status": "source_unverified",
       "phone": null,
-      "website": null,
+      "website": "https://www.sirinogrenciyurdu.com/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -1757,7 +1847,9 @@
       "field_sources": {
         "address": [],
         "phone": [],
-        "website": []
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -1770,7 +1862,7 @@
       "lat": 40.7690961,
       "lon": 29.9515646,
       "location_status": "source_unverified",
-      "phone": null,
+      "phone": "+902623257636",
       "website": null,
       "certificate_type": null,
       "certificate_status": null,
@@ -1795,7 +1887,9 @@
       },
       "field_sources": {
         "address": [],
-        "phone": [],
+        "phone": [
+          "phone"
+        ],
         "website": []
       }
     },
@@ -1844,12 +1938,12 @@
       "type": "otel",
       "province": "Kocaeli",
       "district": "İzmit",
-      "address": null,
+      "address": "11, 41040",
       "lat": 40.762767,
       "lon": 29.9285977,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+902623215472",
+      "website": "http://www.otelaltinnal.com",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -1872,9 +1966,16 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
-        "website": []
+        "address": [
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -2039,12 +2140,12 @@
       "type": "otel",
       "province": "Kocaeli",
       "district": "İzmit",
-      "address": null,
+      "address": "10",
       "lat": 40.7703489,
       "lon": 29.9700847,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+902623101111",
+      "website": "https://www.ramadaplazaizmit.com/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -2067,9 +2168,15 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
-        "website": []
+        "address": [
+          "addr:housenumber"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -2078,11 +2185,11 @@
       "type": "pansiyon",
       "province": "Kocaeli",
       "district": "Başiskele",
-      "address": null,
+      "address": "Ovacık mah.",
       "lat": 40.7597634,
       "lon": 29.9684955,
       "location_status": "source_unverified",
-      "phone": null,
+      "phone": "+902623121117",
       "website": null,
       "certificate_type": null,
       "certificate_status": null,
@@ -2106,8 +2213,12 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
+        "address": [
+          "addr:neighbourhood"
+        ],
+        "phone": [
+          "phone"
+        ],
         "website": []
       }
     },
@@ -2156,12 +2267,12 @@
       "type": "otel",
       "province": "Kocaeli",
       "district": "Darıca",
-      "address": null,
+      "address": "Kaptan Sokak, 18",
       "lat": 40.7894532,
       "lon": 29.3478886,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+902626535959",
+      "website": "https://www.hegsagone.com/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -2184,9 +2295,16 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
-        "website": []
+        "address": [
+          "addr:street",
+          "addr:housenumber"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -2195,12 +2313,12 @@
       "type": "otel",
       "province": "Kocaeli",
       "district": "Darıca",
-      "address": null,
+      "address": "Kaptan Sokak, 11/1",
       "lat": 40.7888666,
       "lon": 29.3471705,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+902626533030",
+      "website": "http://www.cucihotel.com/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -2223,9 +2341,16 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
-        "website": []
+        "address": [
+          "addr:street",
+          "addr:housenumber"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -2234,12 +2359,12 @@
       "type": "otel",
       "province": "Kocaeli",
       "district": "Gölcük",
-      "address": null,
+      "address": "Cumhuriyet Caddesi, Kemal İnce Sokak, 3, 41950",
       "lat": 40.7211926,
       "lon": 29.7851714,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+902624260404",
+      "website": "http://www.martihotel.com/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -2262,9 +2387,18 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
-        "website": []
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -2390,12 +2524,12 @@
       "type": "otel",
       "province": "Kocaeli",
       "district": "Kartepe",
-      "address": null,
+      "address": "826",
       "lat": 40.6973967,
       "lon": 30.1547294,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+902623543668",
+      "website": "https://cevizdibi.com.tr",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -2418,9 +2552,15 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
-        "website": []
+        "address": [
+          "addr:housenumber"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -2429,12 +2569,12 @@
       "type": "otel",
       "province": "Kocaeli",
       "district": "Kartepe",
-      "address": null,
+      "address": "43, 41250",
       "lat": 40.7000106,
       "lon": 30.1350822,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+902623543535",
+      "website": "http://www.elgardenotel.com",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -2457,9 +2597,16 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
-        "website": []
+        "address": [
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -2468,12 +2615,12 @@
       "type": "otel",
       "province": "Kocaeli",
       "district": "Kartepe",
-      "address": null,
+      "address": "4",
       "lat": 40.6992876,
       "lon": 30.1329179,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+902623542600",
+      "website": "https://kartepekosku.com.tr/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -2496,9 +2643,15 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
-        "website": []
+        "address": [
+          "addr:housenumber"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -2507,12 +2660,12 @@
       "type": "otel",
       "province": "Kocaeli",
       "district": "Kartepe",
-      "address": null,
+      "address": "86",
       "lat": 40.6991265,
       "lon": 30.1309925,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+902623332222",
+      "website": "https://www.mygreen.com.tr",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -2535,9 +2688,15 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
-        "website": []
+        "address": [
+          "addr:housenumber"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -2546,11 +2705,11 @@
       "type": "otel",
       "province": "Kocaeli",
       "district": "Kartepe",
-      "address": null,
+      "address": "2, 41295",
       "lat": 40.6984103,
       "lon": 30.1302425,
       "location_status": "source_unverified",
-      "phone": null,
+      "phone": "+905306975851",
       "website": null,
       "certificate_type": null,
       "certificate_status": null,
@@ -2574,8 +2733,13 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
+        "address": [
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
         "website": []
       }
     },
@@ -2585,12 +2749,12 @@
       "type": "otel",
       "province": "Kocaeli",
       "district": "Kartepe",
-      "address": null,
+      "address": "110, 41295",
       "lat": 40.698187,
       "lon": 30.1291095,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+902623542022",
+      "website": "https://www.beyazevmasukiye.com/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -2613,9 +2777,16 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
-        "website": []
+        "address": [
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -2628,7 +2799,7 @@
       "lat": 40.6980224,
       "lon": 30.1289394,
       "location_status": "source_unverified",
-      "phone": null,
+      "phone": "+902623542022",
       "website": null,
       "certificate_type": null,
       "certificate_status": null,
@@ -2653,7 +2824,9 @@
       },
       "field_sources": {
         "address": [],
-        "phone": [],
+        "phone": [
+          "phone"
+        ],
         "website": []
       }
     },
@@ -3330,8 +3503,8 @@
       "lat": 40.7742382,
       "lon": 29.9715889,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+902623112311",
+      "website": "https://www.balturkotel.com/balturkhotel-izmit-kocaeli",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -3355,8 +3528,12 @@
       },
       "field_sources": {
         "address": [],
-        "phone": [],
-        "website": []
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -3369,8 +3546,8 @@
       "lat": 40.884236,
       "lon": 29.4216541,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+902627513620",
+      "website": "https://lifeport.com.tr/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -3394,8 +3571,12 @@
       },
       "field_sources": {
         "address": [],
-        "phone": [],
-        "website": []
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -3408,8 +3589,8 @@
       "lat": 40.8844068,
       "lon": 29.4214158,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+902627513620",
+      "website": "https://lifeport.com.tr/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -3433,8 +3614,12 @@
       },
       "field_sources": {
         "address": [],
-        "phone": [],
-        "website": []
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -3564,7 +3749,7 @@
       "lat": 40.797857,
       "lon": 29.4354214,
       "location_status": "source_unverified",
-      "phone": null,
+      "phone": "+905343572801",
       "website": null,
       "certificate_type": null,
       "certificate_status": null,
@@ -3589,7 +3774,9 @@
       },
       "field_sources": {
         "address": [],
-        "phone": [],
+        "phone": [
+          "phone"
+        ],
         "website": []
       }
     },
@@ -3599,7 +3786,7 @@
       "type": "otel",
       "province": "Kocaeli",
       "district": "Gölcük",
-      "address": null,
+      "address": "Merkez Mah., Donanma Cd., 9, 41650",
       "lat": 40.7211163,
       "lon": 29.8194652,
       "location_status": "source_unverified",
@@ -3627,7 +3814,12 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
         "phone": [],
         "website": []
       }
@@ -3677,12 +3869,12 @@
       "type": "otel",
       "province": "Kocaeli",
       "district": "Kartepe",
-      "address": null,
+      "address": "Balaban Mah.",
       "lat": 40.6540702,
       "lon": 30.0961096,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+902623154700",
+      "website": "https://www.karteperesort.com/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -3705,9 +3897,15 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
-        "website": []
+        "address": [
+          "addr:neighbourhood"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -3716,7 +3914,7 @@
       "type": "otel",
       "province": "Kocaeli",
       "district": null,
-      "address": null,
+      "address": "Çayırova, Yavuz Sultan Selim Caddesi, 35, 41420",
       "lat": 40.8142486,
       "lon": 29.3718739,
       "location_status": "source_unverified",
@@ -3744,7 +3942,12 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
         "phone": [],
         "website": []
       }
@@ -3794,12 +3997,12 @@
       "type": "otel",
       "province": "Kocaeli",
       "district": "Gebze",
-      "address": null,
+      "address": "Tatlıkuyu Mahallesi, Güney Yanyol Caddesi, 1319/2. Sk. No:26/A, 41400",
       "lat": 40.7945306,
       "lon": 29.4420394,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+902626741234",
+      "website": "https://www.hyatt.com/hyatt-house/en-US/istxg-hyatt-house-gebze",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -3822,9 +4025,18 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
-        "website": []
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -3833,12 +4045,12 @@
       "type": "otel",
       "province": "Kocaeli",
       "district": "Başiskele",
-      "address": null,
+      "address": "Ovacık, D-100 Karayolu, 41100",
       "lat": 40.7570742,
       "lon": 29.9793423,
       "location_status": "source_unverified",
-      "phone": null,
-      "website": null,
+      "phone": "+902623000300",
+      "website": "https://www.hilton.com/en/hotels/kcorehx-hampton-kocaeli-symbol/",
       "certificate_type": null,
       "certificate_status": null,
       "civilian_access": "unknown",
@@ -3861,9 +4073,17 @@
         "conflict": false
       },
       "field_sources": {
-        "address": [],
-        "phone": [],
-        "website": []
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
       }
     },
     {
@@ -3911,5 +4131,11 @@
     "version": "v2026.10.0",
     "license": "ODbL-1.0",
     "url": "https://github.com/topografya/veri/blob/v2026.10.0/sinirlar/ilce/41.topo.json"
+  },
+  "contact_source": {
+    "provider": "osm-france-extract",
+    "url": "https://download.openstreetmap.fr/extracts/europe/turkey/marmara.osm.pbf",
+    "license": "ODbL-1.0",
+    "snapshot": "2026-12-23T03:02:50Z"
   }
 }
