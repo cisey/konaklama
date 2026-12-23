@@ -45,3 +45,6 @@
 - [x] B-06 bbox ön filtresi, B-07 dry-run il hazırlık/onaylı SHA aktarım aracı, B-10 tek QA ve Chromium cache.
 - [x] Topografya sabit commit ve hash manifesti, otomatik onaylı sınır edinimi/cache, tek geometri geçişli QA ve veri-özel UI atlama; pilot ağsız regresyonlar başarılı.
 - [ ] İlk gerçek yeni il grubu ile süre/RAM ölçümü; ancak kullanıcı onayından sonra genişleme. LAN HTTP favori yazımı bilinçli kapalı.
+
+- [x] Carbon son bağımsız yeniden denetimi: 14/14 bulgu kapalı, ilk kontrollü grup için hazır kararı; Türkçe ilçe menüsü sıralaması.
+- [ ] Kullanıcının ilk grup (öneri 77/11/16/59) onayı; ardından kontrollü PBF koşusu ve aday raporu. Main'de workflow yokken manuel dispatch yerine açık kapsamlı tek seferlik koşu veya yerel çıkarım.

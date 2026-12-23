@@ -25,3 +25,9 @@ Taban: 96781db267d88ccea465c5c8766306b5a1a75c5d. Kaynak: kullanıcı tarafından
 2. Kullanıcı açık onay verirse ilk yeni il grubu; Topografya blob manifesti, bölge kapsamı, tek PBF çekimi ve süre/RAM ölçümü; insan onaylı aday aktarımı.
 3. Bölgesel gruplar; resmi kaynaklar yazılı yeniden yayın izni gelene kadar link-only; fiyat yok.
 4. Ana dal ve Türkiye Atlası değişiklikleri ayrı kullanıcı onaylarıyla. Köprü rota uygunluğu 0; kaynak koordinatları araç giriş noktası değildir. Polisevleri özel araştırması askıda.
+
+## Carbon yeniden denetimi — 23.12.2026
+
+İncelenen commit [6246dbf](https://github.com/cisey/konaklama/commit/6246dbfcdd7a3f1eec12322a95e7e6bc5045fa9d); [Pilot QA 51360405307](https://github.com/cisey/konaklama/actions/runs/51360405307) başarılı. Kullanıcının paylaştığı Carbon raporu B-01–B-14 bulgularının tamamını giderilmiş olarak değerlendirdi ve ilk kontrollü yeni il grubuna hazır kararı verdi. 81/81 upstream manifest kimliği ve boyutu eşleşti, pilot gerçek indirme/cache geçti. Carbon ölçümü tek geçişli pilot QA ~247 ms; Marmara 15.000 sentetik nokta assign_province ~200,1 ms. Bunlar gerçek PBF ağ/süre/pik RSS ölçümü değildir.
+
+İki bloklamayan not: main'de pilot.yml yok, workflow_dispatch mevcut durumda kullanılamaz (API 404); onaylı ilk grup için yerel osmium veya tek seferlik kapsam-sabit pilot koşusu gerekir. İlçe menüsünün Türkçe alfabetik sırası localeCompare('tr') ile giderildi. İlk aday grup önerisi 77 Yalova, 11 Bilecik, 16 Bursa, 59 Tekirdağ; **henüz kapsam onayı veya yeni veri çekimi yok**. Fiziksel telefon/saha doğrulaması ve gerçek bölgesel ölçüm açık. Main, Türkiye Atlası ve polisevleri çalışması değişmez.
