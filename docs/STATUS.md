@@ -38,3 +38,9 @@
 ## Proje hafızası ve devir — 23.12.2026
 - [Proje rehberi](PROJECT_GUIDE.md) ve [geliştirme protokolü](../AGENTS.md) eklendi; README başından bağlantılı. Kararlar, öncelikli kalan işler, komutlar, kapsam/onay, kaynak ilkeleri ve her iş paketinde güncelleme kuralı kalıcıdır.
 - Önceki otomasyon PR QA [#20](https://github.com/cisey/konaklama/actions/runs/51304729457) başarılı. Bu iş yalnız dokümantasyon; tesis verisi ve arayüz değişmedi.
+
+## Pilot kalite ve konfigürasyon
+- [İstisna kararları](REVIEW_DECISIONS.md): 6 sınır adayına tahmini ilçe verilmedi; 5 mükerrer çiftin adı, kaynak kimliği, mesafesi ve iletişim eşleşmesi incelendi. Kesin olmayan hiçbir eşleşme birleştirilmedi.
+- Kocaeli İl Emniyeti açıklaması tekrar incelendi; polisevi kaydı ayrı editoryal kaynak bağlantısı ile konaklama dışı, normal Kocaeli 99 (ham 100). 170 ham kaynak kimliği korunuyor.
+- Ana sayfa ve resmî dizin il seçicileri data/provinces.json üzerinden dinamik; osm_available, demo_available ve review_available ile yalnız seçili il ve mevcut dosyalar istenir. Yeni il çekilmedi.
+- Yerelde 10 Python testi, şema, ağsız rapor ve JS sözdizimi başarılı. Yeni arayüz için PR Chromium testi ayrıca çalışır.

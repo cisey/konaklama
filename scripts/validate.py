@@ -1,4 +1,4 @@
-import pathlib,json,math,re,unicodedata,sys
+import pathlib,json,math,re,unicodedata,sys,datetime,urllib.parse
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 P=json.loads((ROOT/'data/provinces.json').read_text())
 from boundaries import DistrictIndex,source
@@ -43,11 +43,32 @@ def validate(path,kind,code,seen):
         if n in names: warnings+=1
         names.add(n)
     print(f'{path}: {len(d["records"])} kayıt, {warnings} aynı ad/ilçe inceleme adayı')
+def validate_province_config():
+    assert P
+    for code,p in P.items():
+        assert re.fullmatch(r'[0-9]{2}',code) and isinstance(p['name'],str) and p['name'].strip()
+        assert isinstance(p['districts'],list) and p['districts'] and len(set(p['districts']))==len(p['districts'])
+        assert len(p['center'])==2 and all(type(v) in (int,float) and math.isfinite(v) for v in p['center'])
+        for flag in ('osm_available','demo_available','review_available'):assert type(p[flag]) is bool,(code,flag)
+        assert not p['review_available'] or p['osm_available'],code
+        if p['review_available']:
+            review=json.loads((ROOT/'data/reviews'/f'{code}.json').read_text())
+            assert review['province_code']==code
+            ids={r['id'] for r in json.loads((ROOT/'data/osm'/f'{code}.json').read_text())['records']}
+            seen=set()
+            for r in review['reviews']:
+                assert set(r)=={'id','status','note','source_url','reviewed_at'}
+                assert r['id'] in ids and r['id'] not in seen and r['status']=='not_lodging'
+                seen.add(r['id'])
+                assert r['note'].strip() and urllib.parse.urlsplit(r['source_url']).scheme=='https'
+                datetime.date.fromisoformat(r['reviewed_at'])
 def main():
+    validate_province_config()
     seen=set()
     if len(sys.argv)>1:
         for code in P:validate(pathlib.Path(sys.argv[1])/f'{code}.json','osm',code,seen)
     else:
         for kind in ['osm','demo']:
-            for code in P:validate(ROOT/'data'/kind/f'{code}.json',kind,code,seen)
+            for code,p in P.items():
+                if p[kind+'_available']:validate(ROOT/'data'/kind/f'{code}.json',kind,code,seen)
 if __name__=='__main__':main()

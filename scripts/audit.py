@@ -59,7 +59,7 @@ def load_documents(directory,allow_missing=False):
     seen=set();docs={}
     for code in P:
         path=directory/f'{code}.json'
-        if allow_missing and not path.exists():continue
+        if not path.exists() and (allow_missing or not P[code]['osm_available']):continue
         validate(path,'osm',code,seen)
         docs[code]=json.loads(path.read_text())
     if not docs:raise ValueError(f'no configured province documents: {directory}')

@@ -18,7 +18,10 @@
     "center": [
       40.81,
       29.98
-    ]
+    ],
+    "osm_available": true,
+    "demo_available": true,
+    "review_available": true
   },
   "54": {
     "name": "Sakarya",
@@ -43,6 +46,9 @@
     "center": [
       40.77,
       30.4
-    ]
+    ],
+    "osm_available": true,
+    "demo_available": true,
+    "review_available": false
   }
 }

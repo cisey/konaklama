@@ -17,3 +17,6 @@
 - [x] Pilot derslerini [otomasyon sözleşmesine](AUTOMATION.md) ve tekrar çalıştırılabilir kalite raporuna dönüştür; yeni iller öncesi kimlik değişimi/yayın denetimi.
 - [ ] İl tanımından UI seçici ve bölgesel PBF'den ilk çıkarım; yalnız pilot onayından sonra kontrollü il grubu.
 - [x] [Proje hafızası ve devir rehberi](PROJECT_GUIDE.md) oluşturuldu; README ve AGENTS.md üzerinden erişilir. Her iş paketinden sonra güncel tutulacak.
+- [x] Pilot kalite istisnalarının ilk incelemesi ve [karar kaydı](REVIEW_DECISIONS.md); kesin konum/alias kanıtı açık.
+- [x] Kocaeli polisevinin resmî kaynak çelişkisini ayrı editoryal kararla çöz; ham veri ve favoriyi koru.
+- [x] Dinamik il seçici ve veri/demosu olmayan il davranışı (test verisi; yeni il çekilmedi).

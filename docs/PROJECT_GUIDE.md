@@ -24,7 +24,7 @@ Türkiye'nin 81 ilinde ücretsiz, mobil öncelikli, güvenilir bir konaklama reh
 | OSM yıldız etiketi | 7 | 2 | 9 |
 | Aynı isim/ilçe aday çifti | 3 | 2 | 5 |
 
-Kaynak işletme durumu, sivil kabul ve resmî belge bağımsız olarak doğrulanmadı. 5 çift (10 kayıt) potansiyel tekrar; otomatik birleştirilmedi. Harita koordinatları ve iletişim alanları kaynak bilgisi, fiziksel doğrulama değil. Bu tablo anlık ölçümdür, kalıcı gerçek kaynağı il JSON'ları ve otomatik rapordur.
+Kaynak işletme durumu, sivil kabul ve resmî belge bağımsız olarak doğrulanmadı. 5 çift (10 kayıt) potansiyel tekrar; otomatik birleştirilmedi. Kocaeli Polis Evi ayrı editoryal kayıtla konaklama dışı işaretlendi; normal listede Kocaeli 99, Sakarya 70, ham OSM toplamı 170. Harita koordinatları ve iletişim alanları kaynak bilgisi, fiziksel doğrulama değil. Bu tablo anlık ölçümdür, kalıcı gerçek kaynağı il JSON'ları ve otomatik rapordur.
 
 Son veri yenilemesi [PBF #15](https://github.com/cisey/konaklama/actions/runs/51303225063); son doğrulanmış otomasyon PR denetimi [#20](https://github.com/cisey/konaklama/actions/runs/51304729457) başarılı. Önceki commit [60d412e](https://github.com/cisey/konaklama/commit/60d412e396fd532159cddfb8018fa122a225ae19). Yeni işte en güncel CI'ı ayrıca kontrol et.
 
@@ -72,9 +72,9 @@ Arayüz önizlemesi: `python -m http.server 8000`; otomatik Chromium testi Actio
 
 | Öncelik | İş | Bitti sayılması için |
 |---|---|---|
-| 1 | Pilot kalite istisnaları | 6 sınır, 5 mükerrer çift için karar ve gerekçe; çözülemeyenler açıkça belirsiz; favori kimliği korunur. |
-| 1 | Kocaeli polisevi kaynak çelişkisi | SOURCES.md'de resmî sayfanın konaklama olmadığını bildirdiği yazılı; OSM aday kartı ile çelişki ayrı olarak incelenmeli. Yeni teyit olmadan konaklama kabulü çıkarımı yapılmaz. |
-| 2 | Dinamik il konfigürasyonu | UI il seçici konfigürasyondan; demo ve veri olmayan il davranışı açık; açılışta sadece seçili il. Yeni il çekmeden pilotla test. |
+| 1 | Pilot kalite istisnaları — ilk inceleme yapıldı | [REVIEW_DECISIONS.md](REVIEW_DECISIONS.md): 6 sınır ve 5 çift korunur; kesin teyit ve alias kararı hâlâ açık. |
+| 1 | Kocaeli polisevi — çözüldü | Resmî açıklama yeniden incelendi; normal listeden/haritadan ayrıldı, favori ve ham kimlik korundu. |
+| 2 | Dinamik il konfigürasyonu — hazır | İl seçiciler JSON konfigürasyonundan; veri/demolar yoksa istem yapılmaz; yeni il eklenmedi. |
 | 2 | Bölgesel PBF ilk çıkarım | Mevcut script yalnız mevcut ID'leri zenginleştiriyor. Yeni tesis keşfi için lisanslı bölgesel PBF adaptörü, snapshot/checksum ve performans ölçümü pilotta hazırlanacak. |
 | 2 | Kalite kapısı ve kimlik sürekliliği | İlk çekim ve sonraki çekim arasında kayıp/taşınmış kaynak ID'leri; alias ve kontrollü karar yöntemi. |
 | 3 | Resmî kaynak kataloğu | KTB/MEB/EGM/kurumsal kaynakların izin durumuna göre yalnız bağlantı veya izinli ayrı tesis katmanı. Yıldız ve misafir kabul teyidi ayrıca. Kültür Portalı mantığı unutulmaz. |

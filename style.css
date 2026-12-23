@@ -2,3 +2,5 @@
 #mapStatus{padding:8px 0;color:var(--muted)}#mapStatus button{margin:4px 0}#map.leaflet-container{display:block;background:#d9dfe2}.leaflet-container a{color:#23557c}.leaflet-container button{min-height:0}.leaflet-popup-content{color:#222}
 
 .pagination{display:flex;flex-direction:column;align-items:center;gap:8px;padding:8px 0}.pagination button{width:min(100%,360px)}.card[tabindex="-1"]{scroll-margin-top:12px}
+
+#reviewNotice p{margin:0 0 4px}

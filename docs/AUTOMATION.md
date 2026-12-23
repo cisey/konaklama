@@ -5,7 +5,7 @@
 ## Tekrarlanabilir iş akışı
 
 1. İzin ve kaynak sözleşmesi: OSM/ODbL katmanı dışında kaynağı ayrı adaptörde ve lisansıyla yönet. Belirsiz lisanslı kamu verisi sadece bağlantı; Google puanı/yorum sayısı çekilmez. Ücretli servis yok.
-2. İl konfigürasyonu: il kodu, kanonik ilçeler, merkez, sabit sürümlü ve izinli ilçe poligonları. İl adı üzerinden uydurma koordinat/ilçe yok. Yeni il için UI kaynak kodu yerine il tanımı ve JSON hazırlanacak; şu an index.html il seçici ve demo dosyaları pilot ile sınırlı, PBF scripti de Marmara/41/54 ile sınırlı. Bunlar genişleme öncesi yapılandırılmalı.
+2. İl konfigürasyonu: il kodu, kanonik ilçeler, merkez, sabit sürümlü ve izinli ilçe poligonları. İl adı üzerinden uydurma koordinat/ilçe yok. Yeni il için UI kaynak kodu yerine il tanımı ve JSON hazırlanacak; il seçiciler artık konfigürasyondan dinamik; veri/demolar/reviews kullanılabilirlik alanları ile yönetilir. PBF scripti hâlâ Marmara/41/54 ile sınırlı.
 3. OSM veri alımı: üretimde bölgesel PBF dosyalarını bir kez alıp birden fazla ili aynı çekimden üretmek tercih edilir. Mevcut PBF scripti sadece bilinen pilot kimliklerini zenginleştirir; sıfırdan tesis keşfi için bölgesel PBF çıkarım adaptörü ayrıca yazılmalı/ölçülmeli. Overpass pilot sorgusu yedek/küçük ölçek içindir. Snapshot, checksum, lisans, kaynak nesne ID'si korunur.
 4. Normalleştirme: açık tesis türü adı + kaynak etiketi, Türkçe ad/ilçe normalleştirmesi, izinli adres/telefon/site/yıldız etiketi. Belge, erişim, açık olma ve fiziksel doğrulama yalnız kanıtla.
 5. İlçe eşleştirme: nokta/poligon kontrolü; 30 m sınır çevresi veya dışına düşenler inceleme adayı. Türkiye genel koordinat kaba kontrolü, asıl il kontrolü ilçe poligonu. Kayıp koordinat uydurulmaz.
@@ -23,7 +23,7 @@
 ## Yayılım öncesi tamamlanması gerekenler
 
 - [ ] Pilotun sınır ve mükerrer adayları incelenmiş, kararları ve gerekli alias'lar kaydedilmiş.
-- [ ] İl seçici, kaynak yapılandırması ve demo davranışı 81 il tanımıyla uyumlu; 81 ilin tümü aynı anda yüklenmez.
+- [x] İl seçici ve demo/veri olmayan il davranışı dinamik; 81 ilin tümü aynı anda yüklenmez. Bölgesel kaynak seçimi henüz hazır değil.
 - [ ] Bölgesel PBF'den yeni tesis çıkarımı, pik veri hacmi ve işlem süresi ölçülmüş; küçük grup üzerinde onaylı koşu.
 - [ ] İl bazında kalite raporu ve kaynak lisansları kontrol edilmiş; kaynak düşüşü veya kimlik değişiminde yayın durur.
 - [ ] Kullanıcı pilotu ve ilk bölge grubunu onaylamış. Ardından gruplar halinde aday üretimi; tek inceleme özeti ile onay. Ana Türkiye Atlası entegrasyonu ayrı iş.
