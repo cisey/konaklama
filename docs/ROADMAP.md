@@ -63,4 +63,5 @@
 - [ ] Grup 02 aday kalite ve RAM/süre ölçümü, kullanıcı yayın onayı; sonra Marmara tamamlanması.
 
 - [x] Grup 02 aday çıkarımı ve kalite kapısı; 2883 aday, 0 sert engel, hash doğrulandı.
-- [ ] Büyük il aday harita/liste ölçek testi ve ayrı yayın onayı.
+- [x] Büyük il aday harita/liste ölçek testi: İstanbul 2108 işaret, 20 kart.
+- [ ] Grup 02 için ayrı yayın onayı ve hash bağlı aktarım; gerçek telefon denemesi.

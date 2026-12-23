@@ -129,3 +129,5 @@ Tesis olanağı seçicisi: Wi-Fi, genel internet (Wi-Fi dahil), tam/sınırlı s
 **Güncel sıradaki iş:** Grup 01 QA ve Pages başarılı. Kullanıcı kalan Marmara illerinde yalnız aday toplama (10/17/22/34/39) onayladı; tek seferlik grup 02 workflow. Üretim altı il olarak kalır. Onceki ölçüme göre doğrudan bölgesel tags-filter, seçili poligonla kesme; sonuç ölçülecek. Yayın için ayrı rapor onayı gerekir.
 
 **Grup 02 sonuç:** 2883 aday, 0 sert engel; 248 mükerrer çift ve 51 ilçe inceleme uyarısı. Aday/ZIP/baz hash ve promote dry run başarılı. Bellek pik yaklaşık %60 azaldı; İstanbul 2108 kayıt olduğundan aday ölçek tarayıcı testi ayrı koşuda. Aktarım/yayın onayı bekliyor. Ayrıntı STATUS.md; mevcut 468 görünür kayıt değişmedi.
+
+**Grup 02 son devir:** İstanbul aday ölçek testi başarılı (2108 işaret, 20 kart, 360×800 viewport). [CI](https://github.com/cisey/konaklama/actions/runs/51416484223). Yayın onaylanırsa 11 il, 3352 ham/3351 görünür kayıt. Şu an altı il yayında; diğer bölge, main ve Türkiye Atlası değişmedi.
