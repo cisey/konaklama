@@ -8,6 +8,10 @@ class BridgeTests(unittest.TestCase):
         rows=[r for p in doc['parts'] for r in p['records']]
         excluded={r['id'] for f in (ROOT/'data/reviews').glob('*.json') for r in json.loads(f.read_text())['reviews']}
         excluded|={i for rows in json.loads((ROOT/'data/quality-index.json').read_text())['provinces'].values() for i,q in rows.items() if q.get('flags')}
+        quality=json.loads((ROOT/'data/quality-index.json').read_text())['provinces']
+        for f in (ROOT/'data/osm').glob('*.json'):
+            excluded|={r['id'] for r in json.loads(f.read_text())['records'] if quality[f.stem].get(r['id'],{}).get('type',r['type'])=='yurt'}
+        self.assertTrue(all(r['type']!='yurt' for r in rows))
         total=sum(p['raw_count'] for p in doc['parts'])
         self.assertEqual(doc['summary'],{'raw':total,'excluded':len(excluded),'candidates':total-len(excluded),'route_eligible':0})
         self.assertFalse(excluded&{r['source_id'] for r in rows});self.assertEqual(len({r['source_id'] for r in rows}),total-len(excluded))

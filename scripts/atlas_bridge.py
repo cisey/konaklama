@@ -47,7 +47,7 @@ def _bridge_validated(revision,docs,data_dir=ROOT/'data/osm',review_dir=ROOT/'da
         for r in d['records']:
             total+=1
             q=quality_rows.get(r['id'],{})
-            if r['id'] in reviews or q.get('flags'):
+            if r['id'] in reviews or q.get('flags') or q.get('type',r['type'])=='yurt':
                 excluded+=1;continue
             rows.append({'source_ref':['konaklama',d['province'],revision,r['id']],
                          'source_id':r['id'],'name':r['name'],'category':'konaklama','type':q.get('type',r['type']),

@@ -15,3 +15,5 @@
 - Askerî misafirhane/orduevi ve açıkça askerî hizmet bağlantısı bulunan konaklama kayıtları rehber kapsamı dışındadır. Yeni araştırma yapma; açık OSM ad/işletmeci/etiket işaretleri varsa aday üretmeden dışla, üretim JSON'una veya köprüye aktarma. Belirsiz kayıtları sivil kabulü kesinmiş gibi sunma. Bu kapsam kararı mevcut OSM kaydının doğruluğu veya hukuki statüsü hakkında iddia değildir.
 
 - Ulusal bağımsız denetim sonrası ilk giriş: [güncel bakım planı](docs/NATIONAL_MAINTENANCE.md). Onaylı ulusal snapshot kaynak dosyaları sabittir; yenilemede güvenilir dış onay zinciri ve ayrı kullanıcı/yayın onayı zorunludur; tarihsel workflow tekrar çalıştırılmaz.
+
+- Öğrenci yurtları (ham veya editoryal etkin `yurt` türü) rehberin görünür kapsamı dışındadır. Ham veriyi ve favori kimliklerini silme; liste, filtre, harita ve entegrasyon köprüsüne dahil etme. Normal kartlarda yalnız Google arama ve favori düğmesi; şüpheli ve resmî hariç kartlarda Google araması yok.

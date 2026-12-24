@@ -2,6 +2,10 @@
 
 ## Güncel devam noktası — 24.12.2026
 
+**Son kullanıcı kararı:** 24.12.2026: Kullanıcı kararıyla yurtlar (ham türü veya kalite dizininde yorumlanan `yurt`) rehberden, filtrelerden, haritadan, favori görünümünden ve aday entegrasyon köprüsünden çıkarıldı; ham OSM kimlikleri ve mevcut favori deposu silinmez. Normal kartlarda yalnız Google arama bağlantısı ve favori düğmesi; şüpheli/resmî hariç adaylara Google bağlantısı verilmez. ODbL atfı ve kaynak veri korunur. Masaüstünde sol filtre paneli, içerik sütununun üstünde yatay harita, altında iki sütun kart; mobil düzen korunur. Ham 10.274 kayıt; 105 yurt kapsam dışı (99 normal, 6 şüpheli), 10.138 normal, 30 ayrı inceleme, 1 resmî hariç. 0 rota uygun.
+
+Önceki paket (tarihsel):
+
 **Kompakt tasarım, masaüstü görünüm ve son hal paketi — 24.12.2026:** PR #2 (`nihai-denetim-guvenlik` @ `867aaa238a8001d9ccb820b2ff8a2f3c6b410bc5`) `pilot-kocaeli-sakarya` dalına fast-forward edildi ([235ac24 nihai bağımsız denetim](DOT_FINAL_AUDIT.md) onay zinciri, `release.json` SHA-256 doğrulaması ve 36 inceleme adayı korundu). Ham 10.274 OSM kimliği, 81 il, 196 ilçe uyarısı, 657 mükerrer inceleme girdisi (924 kimlik), 29 yurt yorumu, 36 ayrı şüpheli aday, 1 resmî hariç, 10.237 normal aday ve 0 rota uygun sabit kaldı. `index.html` ve `resmi-konaklama.html` üzerinde `Mobil / Masaüstü` görünüm anahtarı (`data-layout`), yapışkan sol filtre panelli masaüstü çalışma alanı, kompakt mobil satır listesi, kart-harita `focusMarker` odağı ve maks. 4 illik doğrulanmış LRU önbelleği uygulandı. Yerel kontroller geçti (57/57 Python testi, `qa_data.py`, `node --check`, `release-consistency.cjs`, `preview.py`); Actions Chromium QA ve Pages yayını push sonrası doğrulanacak. **Yeni veri çekimi, main birleştirme, polisevi/askerî araştırma yok.** Tarihsel pilot ve ulusal genişleme notları aşağıda geçmiş kanıttır.
 
 

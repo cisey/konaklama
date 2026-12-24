@@ -4,8 +4,8 @@ const { chromium } = require("playwright");
 const assert = require("node:assert/strict");
 const { performance } = require("node:perf_hooks");
 const code = process.env.SCALE_PROVINCE || "34";
-const quality = require("../data/quality-index.json").provinces[code];
-const records = require("../data/osm/" + code + ".json").records.filter(r=>!quality[r.id]?.flags?.length).map(r=>({...r,type:quality[r.id]?.type||r.type}));
+const {normal}=require("./visible-records.cjs");
+const records=normal(code);
 (async () => {
   const browser = await chromium.launch({headless:true, executablePath:process.env.CHROMIUM_PATH || undefined});
   try {
@@ -14,7 +14,7 @@ const records = require("../data/osm/" + code + ".json").records.filter(r=>!qual
     const page = await ctx.newPage(), errors = [];
     page.on("pageerror", error => errors.push(error.message));
     await page.goto("http://127.0.0.1:8000/");
-    await page.locator("#count").getByText("97 OSM kaydı",{exact:true}).waitFor();
+    await page.locator("#count").getByText(normal("41").length+" OSM kaydı",{exact:true}).waitFor();
     let start = performance.now();
     await page.selectOption("#province",code);
     await page.locator("#count").getByText(records.length+" OSM kaydı",{exact:true}).waitFor();

@@ -1,7 +1,7 @@
 const {chromium}=require('playwright');
 const assert=require('node:assert/strict');
 const base='http://127.0.0.1:8000/';
-const count=require('../data/osm/41.json').records.length-require('../data/reviews/41.json').reviews.length;
+const {normal}=require('./visible-records.cjs');const count=normal('41').length;
 (async()=>{
  const b=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_PATH||undefined});
  try{
@@ -13,16 +13,15 @@ const count=require('../data/osm/41.json').records.length-require('../data/revie
   assert.equal(await p.locator('#teacherLinks').getByRole('link',{name:'MEB öğretmenevi listesi ↗'}).getAttribute('href'),'https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx');
   assert.equal(await p.locator('#teacherLinks').getByRole('link',{name:'Bağımsız rehber ↗'}).getAttribute('href'),'https://ogretmenevine.com/sehir/kocaeli');
   await p.selectOption('#type','');assert.equal(await p.locator('#teacherLinks').isVisible(),false);
-  const serviceRecord=require('../data/osm/41.json').records.find(r=>r.osm_services?.internet_access==='wlan');
+  const serviceRecord=normal('41').find(r=>r.osm_services?.internet_access==='wlan');
   if(serviceRecord){await p.fill('#search',serviceRecord.name);const card=p.locator('.card').filter({has:p.getByRole('heading',{name:serviceRecord.name,exact:true})}).first();await card.locator('.service-label').getByText('Wi-Fi',{exact:false}).waitFor();await p.fill('#search','')}
 
   // Facilities use positive source values only, including WLAN in general internet.
-  const excludedIds=new Set(require('../data/reviews/41.json').reviews.map(r=>r.id));
-  const real41=require('../data/osm/41.json').records.filter(r=>!excludedIds.has(r.id)&&r.type!=='polisevi');
-  const all54=require('../data/osm/54.json').records;
+  const real41=normal('41').filter(r=>r.type!=='polisevi');
+  const all54=normal('54');
   const real54=all54.filter(r=>r.type!=='polisevi');
-  const wifi=r=>r.osm_services?.internet_access==='wlan';
-  const internet=r=>['yes','wlan'].includes(r.osm_services?.internet_access);
+  const wifi=r=>['wlan','wlan;wired','wired;wlan'].includes(r.osm_services?.internet_access);
+  const internet=r=>['yes','wired','wlan','wlan;wired','wired;wlan'].includes(r.osm_services?.internet_access);
   const accessible=r=>r.osm_services?.wheelchair==='yes';
   const limited=r=>r.osm_services?.wheelchair==='limited';
   const checkService=async(value,records,predicate)=>{
@@ -65,11 +64,14 @@ const count=require('../data/osm/41.json').records.length-require('../data/revie
   assert.equal(await p.locator('#map path.leaflet-interactive').count(),real41.filter(wifi).length);
   await p.selectOption('#service','');
   const map=await p.locator('#mapPanel').boundingBox(),list=await p.locator('#results').boundingBox();
-  assert.ok(map.x>list.x+list.width-1,'desktop map must be beside list');
+  assert.ok(map.y+map.height<=list.y+1,'desktop map must be above list');
+  assert.ok(Math.abs(map.width-list.width)<2,'desktop map must fill list width');
+  const first=await p.locator('.card').nth(0).boundingBox(),second=await p.locator('.card').nth(1).boundingBox();
+  assert.ok(second.x>first.x&&Math.abs(second.y-first.y)<2,'desktop list must show two columns');
   assert.equal(await p.locator('html').getAttribute('data-layout'),'desktop');
   assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'desktop must not overflow horizontally');
-  await p.locator('.card .map-pin-btn').first().click();
-  await p.locator('#map .leaflet-popup').waitFor();
+  assert.equal(await p.locator('.card .map-pin-btn').count(),0);
+  assert.equal(await p.locator('#map path.leaflet-interactive').count(),count);
   await p.setViewportSize({width:360,height:800});
   await p.waitForFunction(()=>document.documentElement.dataset.layout==='mobile');
   assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));

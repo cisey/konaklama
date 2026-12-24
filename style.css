@@ -40,8 +40,8 @@ label input[type="checkbox"]{display:inline-block;width:auto;min-height:0;margin
 .badge{display:inline-block;font-size:11px;line-height:1.25;padding:1px 6px;border-radius:5px;background:var(--card2);border:1px solid var(--line)}
 .service-label{font-size:11.5px;color:var(--muted);margin:2px 0}
 .links{display:flex;flex-wrap:wrap;gap:4px 6px;margin-top:5px;align-items:center}
-.links a,.links .map-pin-btn{display:inline-flex;align-items:center;gap:3px;min-height:26px;padding:2px 7px;border-radius:6px;border:1px solid var(--line);background:var(--card2);color:var(--accent);font-size:12px;font-weight:600;text-decoration:none;white-space:nowrap;line-height:1.2}
-.links a:hover,.links .map-pin-btn:hover{border-color:var(--accent)}
+.links a{display:inline-flex;align-items:center;gap:3px;min-height:26px;padding:2px 7px;border-radius:6px;border:1px solid var(--line);background:var(--card2);color:var(--accent);font-size:12px;font-weight:600;text-decoration:none;white-space:nowrap;line-height:1.2}
+.links a:hover{border-color:var(--accent)}
 a{color:var(--accent);overflow-wrap:anywhere}
 .empty{grid-column:1/-1;text-align:center;padding:20px 12px;font-size:13px}
 .sources{margin-top:12px;padding:10px 12px;font-size:12.5px}
@@ -91,13 +91,10 @@ html[data-layout="desktop"] .toolbar{margin:0 0 8px}
 html[data-layout="desktop"] #count{font-size:13.5px}
 html[data-layout="desktop"] #mapToggle{min-height:32px;padding:4px 10px;font-size:12.5px}
 html[data-layout="desktop"] .layout{display:flex;flex-direction:column;gap:10px}
-html[data-layout="desktop"] #results{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px}
+html[data-layout="desktop"] #results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 html[data-layout="desktop"] .card{padding:9px 11px;border-radius:9px}
-html[data-layout="desktop"] .layout.map-open{display:grid;grid-template-columns:minmax(320px,1.15fr) minmax(340px,1fr);gap:12px;align-items:start}
-html[data-layout="desktop"] .layout.map-open #results{grid-column:1;grid-row:1;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
-html[data-layout="desktop"] .layout.map-open #pagination{grid-column:1;grid-row:2}
-html[data-layout="desktop"] .layout.map-open #mapPanel{grid-column:2;grid-row:1/3;position:sticky;top:10px;padding:10px}
-html[data-layout="desktop"] .layout.map-open #map{height:calc(100dvh - 96px);min-height:420px;max-height:740px}
+html[data-layout="desktop"] #mapPanel{order:-1;padding:10px}
+html[data-layout="desktop"] #map{height:clamp(280px,32vw,420px)}
 
 /* Compact mobile layout */
 html[data-layout="mobile"] header,

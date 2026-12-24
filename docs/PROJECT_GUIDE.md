@@ -2,6 +2,10 @@
 
 ## Güncel devam noktası — 24.12.2026
 
+**Son kullanıcı kararı:** 24.12.2026: Kullanıcı kararıyla yurtlar (ham türü veya kalite dizininde yorumlanan `yurt`) rehberden, filtrelerden, haritadan, favori görünümünden ve aday entegrasyon köprüsünden çıkarıldı; ham OSM kimlikleri ve mevcut favori deposu silinmez. Normal kartlarda yalnız Google arama bağlantısı ve favori düğmesi; şüpheli/resmî hariç adaylara Google bağlantısı verilmez. ODbL atfı ve kaynak veri korunur. Masaüstünde sol filtre paneli, içerik sütununun üstünde yatay harita, altında iki sütun kart; mobil düzen korunur. Ham 10.274 kayıt; 105 yurt kapsam dışı (99 normal, 6 şüpheli), 10.138 normal, 30 ayrı inceleme, 1 resmî hariç. 0 rota uygun.
+
+Önceki paket (tarihsel):
+
 **Kompakt tasarım, masaüstü görünüm ve son hal paketi — 24.12.2026:** PR #2 (`nihai-denetim-guvenlik` @ `867aaa238a8001d9ccb820b2ff8a2f3c6b410bc5`) `pilot-kocaeli-sakarya` dalına fast-forward edildi ([235ac24 nihai bağımsız denetim](DOT_FINAL_AUDIT.md) onay zinciri, `release.json` SHA-256 doğrulaması ve 36 inceleme adayı korundu). Ham 10.274 benzersiz OSM kimliği, 81 il, 196 ilçe uyarısı, 657 mükerrer inceleme girdisi (924 kimlik), 29 yurt yorumu, 36 ayrı şüpheli aday, 1 resmî hariç, 10.237 normal aday ve 0 rota uygun sabit kaldı; veri/kaynak dosyalarına dokunulmadı. Her iki sayfaya (`index.html`, `resmi-konaklama.html`) kardeş atlaslarla uyumlu `data-layout` (`Mobil / Masaüstü`, `konaklama:layout`) görünüm anahtarı, yapışkan `236px` sol filtre panelli masaüstü çalışma düzeni, kompakt mobil bitişik liste ve kart diyeti, harita-kart `focusMarker` odağı, `no-cache` + sekme içi maks. 4 illik doğrulanmış bellek önbelleği (`release.json` hâlâ `no-store`) ve kök `.gitignore` güncellendi. Yerel doğrulama geçti (57/57 Python testi, `qa_data.py`, `node --check`, `release-consistency.cjs`, `preview.py`); Actions Chromium QA ve Pages yayını push sonrası doğrulanır. Açık kalanlar: fiziksel telefon testi, gerçek yeni bölgesel kaynak yenilemesi onayı, `main` birleştirmesi ve ayrı Türkiye Atlası PR'ı. **Yeni veri çekimi, main birleştirme, polisevi/askerî araştırma yok.** Tarihsel pilot ve ulusal genişleme notları aşağıda geçmiş kanıttır.
 
 
@@ -9,7 +13,7 @@ Bu belge, sohbet geçmişini tekrar okumadan projenin güncel durumunu anlamak, 
 
 ## 1. Amaç ve değişmez kararlar
 
-Türkiye'nin 81 ilinde ücretsiz, mobil öncelikli, güvenilir bir konaklama rehberi; rezervasyon platformu değil. Otel/motel/apart/butik, pansiyon/hostel/yurt, öğretmenevi/polisevi/misafirhane/sosyal tesis, bungalov/dağ evi, kamp/karavan vb. ayrı kategoriler. Gelecekte Türkiye Atlası Keşfet ve Yolculuk ile uyum; pilot onaylanmadan entegrasyon yok.
+Türkiye'nin 81 ilinde ücretsiz, mobil öncelikli, güvenilir bir konaklama rehberi; rezervasyon platformu değil. Otel/motel/apart/butik, pansiyon/hostel (öğrenci yurtları kapsam dışı), öğretmenevi/polisevi/misafirhane/sosyal tesis, bungalov/dağ evi, kamp/karavan vb. ayrı kategoriler. Gelecekte Türkiye Atlası Keşfet ve Yolculuk ile uyum; pilot onaylanmadan entegrasyon yok.
 
 - **Çalışma kapsamı:** Kullanıcı onaylı 81 il OSM kaynak adayları. Dal: [pilot-kocaeli-sakarya](https://github.com/cisey/konaklama/tree/pilot-kocaeli-sakarya), [PR #1](https://github.com/cisey/konaklama/pull/1). Kullanıcı onayı olmadan diğer iller çekilmez, main ile birleştirilmez, diğer atlaslar değiştirilmez.
 - **Önizleme:** [index.html](https://cisey.github.io/konaklama/index.html), [resmî kaynaklar](https://cisey.github.io/konaklama/resmi-konaklama.html). Pages pilot dalını yayınlar; onaylı ana sürüm anlamına gelmez.
