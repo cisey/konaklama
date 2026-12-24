@@ -14,7 +14,7 @@ const {normal}=require('./visible-records.cjs');const count=normal('41').length;
   assert.equal(await p.locator('#teacherLinks').getByRole('link',{name:'Bağımsız rehber ↗'}).getAttribute('href'),'https://ogretmenevine.com/sehir/kocaeli');
   await p.selectOption('#type','');assert.equal(await p.locator('#teacherLinks').isVisible(),false);
   const serviceRecord=normal('41').find(r=>r.osm_services?.internet_access==='wlan');
-  if(serviceRecord){await p.fill('#search',serviceRecord.name);const card=p.locator('.card').filter({has:p.getByRole('heading',{name:serviceRecord.name,exact:true})}).first();await card.locator('.service-label').getByText('Wi-Fi',{exact:false}).waitFor();await p.fill('#search','')}
+  if(serviceRecord){await p.fill('#search',serviceRecord.name);const card=p.locator('.card').filter({has:p.getByRole('heading',{name:serviceRecord.name,exact:true})}).first();await card.waitFor();assert.equal(await card.locator('.card-location').textContent(),serviceRecord.province+' · '+(serviceRecord.district??'İlçe bilinmiyor'));assert.equal(await card.locator('.service-label,.addr').count(),0);assert.equal(await card.getByText('Wi-Fi (OSM, teyitsiz)',{exact:false}).count(),0);await p.fill('#search','')}
 
   // Facilities use positive source values only, including WLAN in general internet.
   const real41=normal('41').filter(r=>r.type!=='polisevi');

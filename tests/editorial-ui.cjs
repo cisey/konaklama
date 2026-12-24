@@ -11,7 +11,7 @@ await p.locator('#count').getByText(normal('07').length+' OSM kaydı',{exact:tru
 await p.check('#reviewOnly');
 await p.locator('#count').getByText(reviewRows.length+' OSM kaydı',{exact:true}).waitFor();
 assert.ok(await p.locator('.card').first().getByText('teyit gerekli',{exact:false}).isVisible());
-assert.equal(await p.getByRole('link',{name:'Google Haritalar’da ara ↗'}).count(),0);
+assert.equal(await p.getByRole('link',{name:'Konum — Google Haritalar’da ara'}).count(),0);
 await p.click('#mapToggle');assert.equal(await p.locator('#map path.leaflet-interactive').count(),0);
 await p.selectOption('#province','59');
 const rec=raw('59').find(r=>r.type==='motel'&&quality['59'][r.id]?.type==='yurt');
