@@ -1,9 +1,53 @@
 <!doctype html>
-<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><meta name="theme-color" content="#f4f6f9"><title>Konaklama Atlası</title><script>try{document.documentElement.dataset.theme=JSON.parse(localStorage.getItem("konaklama:theme"))==="dark"?"dark":"light"}catch{}</script><link rel="stylesheet" href="vendor/leaflet/leaflet.css"><link rel="stylesheet" href="style.css"></head>
-<body><header><div class="brand"><span class="logo" aria-hidden="true">⌂</span><div><h1>Konaklama Atlası</h1><small id="scope">Deneme</small></div></div><button id="theme" aria-label="Temayı değiştir">☾</button></header>
-<main><nav aria-label="Görünüm"><button id="explore" aria-pressed="true">Keşfet</button><button id="favorites" aria-pressed="false">♡ Favoriler</button><button id="demo" aria-pressed="false">Örnekleri göster</button></nav>
-<section class="controls"><label>İl<select id="province" disabled></select></label><label>İlçe<select id="district"></select></label><label>Tesis türü<select id="type"></select></label><label id="starsField" hidden>Otel yıldızı (OSM)<select id="stars"><option value="">Tüm yıldızlar</option><option value="5">5 yıldız</option><option value="4">4 yıldız</option><option value="3">3 yıldız</option><option value="2">2 yıldız</option><option value="1">1 yıldız</option><option value="?">Yıldız bilgisi yok</option></select></label><label id="serviceField" hidden>Tesis olanağı (OSM)<select id="service"><option value="">Tüm olanaklar</option></select></label><label class="search">Ara<input id="search" type="search" placeholder="Tesis veya ilçe adı"></label></section>
-<label id="reviewFilter" class="muted" hidden><input id="reviewOnly" type="checkbox"> Yalnız inceleme adayları</label><div id="teacherLinks" class="teacher-links" hidden aria-label="Öğretmenevi kaynakları"></div><div id="favoriteStatus" class="storage-status" role="status" hidden></div><div id="notice" class="notice" role="status" hidden></div><div class="toolbar"><strong id="count" aria-live="polite">Yükleniyor…</strong><button id="mapToggle" aria-expanded="false">Haritayı aç</button></div>
-<div class="layout"><section id="mapPanel" hidden><div id="mapStatus" role="status" hidden><span id="mapMessage"></span> <button id="mapRetry" hidden>Yeniden dene</button></div><div id="map"></div><p class="muted">Konumlar kaynakta gösterilen yaklaşık noktadır; giriş noktası doğrulanmamıştır. © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap katkıcıları (ODbL)</a></p></section><section id="results" aria-label="Tesisler"></section><div id="pagination" class="pagination" hidden><span id="shown" class="muted" aria-live="polite"></span><button id="more" aria-controls="results">20 kayıt daha göster</button></div></div>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f4f6f9">
+<title>Konaklama Atlası</title>
+<script>(function(){try{document.documentElement.dataset.theme=JSON.parse(localStorage.getItem("konaklama:theme"))==="dark"?"dark":"light"}catch{}var key="konaklama:layout",mq=matchMedia("(min-width: 960px)"),choice="auto";try{var saved=localStorage.getItem(key);if(saved==="mobile"||saved==="desktop")choice=saved}catch{}function apply(){var mode=choice==="mobile"||choice==="desktop"?choice:mq.matches?"desktop":"mobile",changed=document.documentElement.dataset.layout!==mode;document.documentElement.dataset.layout=mode;var vp=document.querySelector('meta[name="viewport"]');if(vp)vp.content=mode==="desktop"&&choice==="desktop"&&screen.width<960?"width=1200":"width=device-width, initial-scale=1";document.querySelectorAll("[data-layout-choice]").forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.layoutChoice===mode))});if(changed)requestAnimationFrame(function(){window.dispatchEvent(new Event("resize"))})}window.applyKonaklamaLayout=apply;window.setKonaklamaLayout=function(next){if(next!=="mobile"&&next!=="desktop")return;choice=next;try{localStorage.setItem(key,choice)}catch{}apply()};document.addEventListener("DOMContentLoaded",function(){document.querySelectorAll("[data-layout-choice]").forEach(function(b){b.addEventListener("click",function(){window.setKonaklamaLayout(b.dataset.layoutChoice)})});apply()});if(mq.addEventListener)mq.addEventListener("change",function(){if(choice==="auto")apply()});else if(mq.addListener)mq.addListener(function(){if(choice==="auto")apply()});apply()})();</script>
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<div class="brand"><span class="logo" aria-hidden="true">⌂</span><div><h1>Konaklama Atlası</h1><small id="scope">81 il · Açık veri rehberi</small></div></div>
+<nav class="top-nav" aria-label="Görünüm"><button id="explore" aria-pressed="true">Keşfet</button><button id="favorites" aria-pressed="false">♡ Favoriler</button><button id="demo" aria-pressed="false">Örnekleri göster</button></nav>
+<button id="theme" aria-label="Temayı değiştir">☾</button>
+</header>
+<main class="workspace">
+<aside class="sidebar" aria-label="Filtreler">
+<section class="controls">
+<label>İl<select id="province" disabled></select></label>
+<label>İlçe<select id="district"></select></label>
+<label>Tesis türü<select id="type"></select></label>
+<label id="starsField" hidden>Otel yıldızı (OSM)<select id="stars"><option value="">Tüm yıldızlar</option><option value="5">5 yıldız</option><option value="4">4 yıldız</option><option value="3">3 yıldız</option><option value="2">2 yıldız</option><option value="1">1 yıldız</option><option value="?">Yıldız bilgisi yok</option></select></label>
+<label id="serviceField" hidden>Tesis olanağı (OSM)<select id="service"><option value="">Tüm olanaklar</option></select></label>
+<label class="search">Ara<input id="search" type="search" placeholder="Tesis veya ilçe adı"></label>
+</section>
+<label id="reviewFilter" class="review-filter muted" hidden><input id="reviewOnly" type="checkbox"> Yalnız inceleme adayları</label>
+<div id="teacherLinks" class="teacher-links" hidden aria-label="Öğretmenevi kaynakları"></div>
+</aside>
+<div class="content">
+<div id="favoriteStatus" class="storage-status" role="status" hidden></div>
+<div id="notice" class="notice" role="status" hidden></div>
+<div class="toolbar"><strong id="count" aria-live="polite">Yükleniyor…</strong><button id="mapToggle" aria-expanded="false">Haritayı aç</button></div>
+<div class="layout">
+<section id="mapPanel" hidden><div id="mapStatus" role="status" hidden><span id="mapMessage"></span> <button id="mapRetry" hidden>Yeniden dene</button></div><div id="map"></div><p class="muted">Konumlar kaynakta gösterilen yaklaşık noktadır; giriş noktası doğrulanmamıştır. © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap katkıcıları (ODbL)</a></p></section>
+<section id="results" aria-label="Tesisler"></section>
+<div id="pagination" class="pagination" hidden><span id="shown" class="muted" aria-live="polite"></span><button id="more" aria-controls="results">20 kayıt daha göster</button></div>
+</div>
 <details class="sources" id="sourceDetails"><summary>Veri bilgisi ve resmî kaynaklar</summary><p id="sourceNotice"></p><div id="reviewNotice" hidden></div><p><a href="resmi-konaklama.html">Resmî konaklama kaynakları dizini ↗</a></p><p>Kayıt olmaması, tesis bulunmadığı anlamına gelmez. Gitmeden önce konaklama ve misafir kabul koşullarını doğrulayın.</p><div id="officialLinks" class="links"></div></details>
-</main><footer><div>Konaklama Atlası · Rezervasyon yapılmaz. Google bağlantıları aramadır; eşleşme garanti edilmez.</div><div>İlçe sınırları: <a href="https://github.com/topografya/veri/tree/v2026.10.0">Topografya / OSM (ODbL)</a> · <a href="https://www.openstreetmap.org/copyright">Veri: © OpenStreetMap katkıcıları (ODbL 1.0)</a></div><nav class="project-footer-links" aria-label="Proje bağlantıları"><a href="https://cisey.github.io/">Projeler · Anasayfa</a><a href="https://cisey.github.io/turkiye-atlasi/">Türkiye Atlası</a><a href="https://github.com/cisey/konaklama">GitHub</a><a href="resmi-konaklama.html">Resmî kaynaklar</a></nav></footer><script src="vendor/leaflet/leaflet.js" defer></script><script src="app.js" defer></script></body></html>
+</div>
+</main>
+<footer>
+<div>Konaklama Atlası · Rezervasyon yapılmaz. Google bağlantıları aramadır; eşleşme garanti edilmez.</div>
+<div>İlçe sınırları: <a href="https://github.com/topografya/veri/tree/v2026.10.0">Topografya / OSM (ODbL)</a> · <a href="https://www.openstreetmap.org/copyright">Veri: © OpenStreetMap katkıcıları (ODbL 1.0)</a></div>
+<nav class="project-footer-links" aria-label="Proje bağlantıları"><a href="https://cisey.github.io/">Projeler · Anasayfa</a><a href="https://cisey.github.io/turkiye-atlasi/">Türkiye Atlası</a><a href="https://github.com/cisey/konaklama">GitHub</a><a href="resmi-konaklama.html">Resmî kaynaklar</a></nav>
+<div class="layout-switch" role="group" aria-label="Görünüm düzeni"><span>Görünüm</span><button type="button" data-layout-choice="mobile" aria-pressed="false">Mobil</button><button type="button" data-layout-choice="desktop" aria-pressed="false">Masaüstü</button></div>
+</footer>
+<script src="vendor/leaflet/leaflet.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

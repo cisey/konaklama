@@ -2,7 +2,7 @@
 
 ## Güncel devam noktası — 24.12.2026
 
-**Nihai denetim ve düzeltme paketi — 24.12.2026:** [235ac24 nihai bağımsız denetim](DOT_FINAL_AUDIT.md); son doğrulanan canlı yayın [release.json](https://cisey.github.io/konaklama/release.json) 235ac24 ve [QA 51444116950](https://github.com/cisey/konaklama/actions/runs/51444116950) (54 Python testi). Bu dalın düzeltme paketi ham 10.274 benzersiz OSM kimliğini, 81 ili, 196 ilçe uyarısını ve 657 mükerrer inceleme girdisini (924 kimlik) korur; 29 yurt yorumu, 36 ayrı şüpheli aday, 1 resmî hariç, 10.237 normal aday, 0 rota uygun. Canlıya yalnız ayrıca onay verilerek alınır. Gelecekte güvenilir dış onay zinciri ve hash bağlı yayın zorunlu; gerçek yeni kaynak snapshot'ı ve fiziksel telefon testi yapılmadı. Türkiye Atlası entegrasyonu ayrı onaylı Keşfet PR ve erişim/rota kanıtına bağlı. **Yeni veri çekimi, main birleştirme, polisevi/askerî araştırma yok.** Tarihsel pilot ve ulusal genişleme notları aşağıda geçmiş kanıttır.
+**Kompakt tasarım, masaüstü görünüm ve son hal paketi — 24.12.2026:** PR #2 (`nihai-denetim-guvenlik` @ `867aaa238a8001d9ccb820b2ff8a2f3c6b410bc5`) `pilot-kocaeli-sakarya` dalına fast-forward edildi ([235ac24 nihai bağımsız denetim](DOT_FINAL_AUDIT.md) onay zinciri, `release.json` SHA-256 doğrulaması ve 36 inceleme adayı korundu). Ham 10.274 OSM kimliği, 81 il, 196 ilçe uyarısı, 657 mükerrer inceleme girdisi (924 kimlik), 29 yurt yorumu, 36 ayrı şüpheli aday, 1 resmî hariç, 10.237 normal aday ve 0 rota uygun sabit kaldı. `index.html` ve `resmi-konaklama.html` üzerinde `Mobil / Masaüstü` görünüm anahtarı (`data-layout`), yapışkan sol filtre panelli masaüstü çalışma alanı, kompakt mobil satır listesi, kart-harita `focusMarker` odağı ve maks. 4 illik doğrulanmış LRU önbelleği uygulandı. Yerel kontroller geçti (57/57 Python testi, `qa_data.py`, `node --check`, `release-consistency.cjs`, `preview.py`); Actions Chromium QA ve Pages yayını push sonrası doğrulanacak. **Yeni veri çekimi, main birleştirme, polisevi/askerî araştırma yok.** Tarihsel pilot ve ulusal genişleme notları aşağıda geçmiş kanıttır.
 
 
 1. Kocaeli/Sakarya OSM alımı, ilçesi/konumu bilinmeyenler ve yakın isim çakışmalarını ölç; çıktı ve kaynak lisansını incele.
@@ -94,6 +94,7 @@
 - [x] 235ac24 repository Pages ayarı ve canlı release.json doğrulandı (51444116950).
 - [ ] İlk gerçek yeni kaynak snapshot'ı ayrı kullanıcı onayı; fiziksel mobil test ve Türkiye Atlası ayrı entegrasyon kararı.
 
-- [x] Nihai denetim raporu (235ac24) ve güvenilir onay zinciri, eski workflow durdurma, hash bağlı istemci ve beş ek inceleme adayı düzeltme kodları hazır.
-- [ ] Düzeltme PR CI, ayrı yayın onayı ve fiziksel telefon kabulü.
-- [ ] Gerçek bölgesel yenileme yalnız yeni kapsam/snapshot için açık onayla; Türkiye Atlası ayrı Keşfet PR, rota false.
+- [x] Nihai denetim raporu (235ac24) ve güvenilir onay zinciri, eski workflow durdurma, hash bağlı istemci ve beş ek inceleme adayı düzeltme kodları PR #2 (`867aaa2`) üzerinden `pilot-kocaeli-sakarya` dalına fast-forward edildi.
+- [x] Kompakt mobil liste, `Mobil / Masaüstü` görünüm anahtarı (`data-layout`), yapışkan sol filtre panelli masaüstü çalışma düzeni, kart-harita `focusMarker` odağı, 4 illik doğrulanmış LRU önbelleği ve yerel kontroller (57/57 Python testi, `qa_data.py`, `node --check`, `release-consistency.cjs`, `preview.py`).
+- [ ] Push sonrası Actions Chromium QA / Pages yayını doğrulaması ve fiziksel telefon kabulü.
+- [ ] Gerçek bölgesel yenileme yalnız yeni kapsam/snapshot için açık onayla; `main` birleştirmesi ve Türkiye Atlası ayrı Keşfet PR (rota false).

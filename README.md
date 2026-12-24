@@ -1,6 +1,6 @@
 # Konaklama Atlası
 
-Türkiye'nin konaklama tesislerini ücretsiz ve rezervasyonsuz keşfetme rehberi. **81 il** kapsamı. 10.274 OSM kaynak adayı ve 10.237 normal görünür aday (36 ayrı inceleme adayı; düzeltme dalındaki değer, 235ac24 canlıda 10.242). [Deneme yayını](https://cisey.github.io/konaklama/index.html) (ana dal ile birleştirilmemiştir). İşletme durumu ve konumlar fiziksel olarak doğrulanmadı. Örnek kayıtlar ayrı modda ve gerçek tesis değildir.
+Türkiye'nin konaklama tesislerini ücretsiz ve rezervasyonsuz keşfetme rehberi. **81 il** kapsamı; kompakt mobil liste ve masaüstü çalışma düzeni (`Mobil / Masaüstü` görünüm seçici). 10.274 OSM kaynak adayı ve 10.237 normal görünür aday (36 ayrı inceleme adayı, 1 resmî hariç tutma). [Deneme yayını](https://cisey.github.io/konaklama/index.html) (ana dal ile birleştirilmemiştir). İşletme durumu ve konumlar fiziksel olarak doğrulanmadı. Örnek kayıtlar ayrı modda ve gerçek tesis değildir.
 
 ## Proje rehberi — buradan devam et
 

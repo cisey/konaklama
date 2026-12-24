@@ -31,23 +31,43 @@ function fixture({host="cisey.github.io",manifest=true,locks=true,raw=province,m
  await live.run('initRelease()');
  assert.equal((await live.run('data("data/osm/07.json")')).records[0].id,id);
  assert.equal((await live.run('data("data/favorite-retirements.json")')).schema_version,1);
- assert.ok(live.calls.every(([,o])=>o.cache==="no-store"));
+ assert.equal(live.calls.find(([f])=>f==="release.json")[1].cache,"no-store");
+ assert.ok(live.calls.filter(([f])=>f!=="release.json").every(([,o])=>o.cache==="no-cache"));
+ // Repeat read of verified province reuses the in-tab LRU cache without refetching.
+ const beforeRepeat=live.calls.length;
+ assert.equal((await live.run('data("data/osm/07.json",'+JSON.stringify(sha(province))+')')).records[0].id,id);
+ assert.equal(live.calls.length,beforeRepeat);
  await assert.rejects(live.run('data("data/demo/07.json")'),/listesinde yok/);
  live.files.set(retirePath,JSON.stringify({schema_version:1,records:{[id]:{province_code:"07",replacement_id:null}}}));
  await assert.rejects(live.run('data("data/favorite-retirements.json")'),/sürümü farklı/);
- // Manifest agrees with stale review, but newer province arrives in this tab.
- live.files.set(provincePath,province+"\n");
- live.run('qualityIndex='+oldQuality);
- await live.run('load()');
- assert.equal(live.run('error&&releaseMismatch'),true);
- assert.equal(live.run('records.length'),0);
- assert.equal(live.run('reviews.size'),0);
- assert.equal(live.run('favorites.has("osm:node:1")'),true);
- assert.deepEqual(live.writes,[]);
+ // LRU cache holds at most 4 verified provinces; loading a 5th evicts the oldest.
+ const cacheTest=fixture({manifest:false});
+ const docs={};
+ for(const code of ["01","02","03","04","05"]){
+  const body=JSON.stringify({schema_version:1,dataset:"osm",province_code:code,records:[{id:"osm:node:"+Number(code),name:"İl "+code}]});
+  docs[code]=sha(body);cacheTest.files.set("data/osm/"+code+".json",body);
+  await cacheTest.run('data("data/osm/'+code+'.json",'+JSON.stringify(docs[code])+')');
+ }
+ assert.equal(cacheTest.run('verifiedCache.size'),4);
+ const callsBeforeHit=cacheTest.calls.length;
+ await cacheTest.run('data("data/osm/02.json",'+JSON.stringify(docs["02"])+')');
+ assert.equal(cacheTest.calls.length,callsBeforeHit);
+ await cacheTest.run('data("data/osm/01.json",'+JSON.stringify(docs["01"])+')');
+ assert.equal(cacheTest.calls.length,callsBeforeHit+1);
+ // Manifest agrees with stale review, but newer province arrives in this tab (fresh uncached fetch).
+ const mixed=fixture({raw:province+"\n"});
+ await mixed.run('initRelease()');
+ mixed.run('qualityIndex='+oldQuality);
+ await mixed.run('load()');
+ assert.equal(mixed.run('error&&releaseMismatch'),true);
+ assert.equal(mixed.run('records.length'),0);
+ assert.equal(mixed.run('reviews.size'),0);
+ assert.equal(mixed.run('favorites.has("osm:node:1")'),true);
+ assert.deepEqual(mixed.writes,[]);
  // Exact bytes accepted, no extra data requests.
- live.files.set(provincePath,province);
- await live.run('load()');
- assert.equal(live.run('!error&&records.length===1'),true);
+ mixed.files.set(provincePath,province);
+ await mixed.run('load()');
+ assert.equal(mixed.run('!error&&records.length===1'),true);
  // Missing release can only be a local development server.
  await assert.rejects(fixture({manifest:false}).run('initRelease()'),/yüklenemedi/);
  const local=fixture({host:"127.0.0.1",manifest:false,raw:province+" "});
@@ -64,5 +84,5 @@ function fixture({host="cisey.github.io",manifest=true,locks=true,raw=province,m
  assert.match(favorite.run('favoriteWarning'),/korunuyor/);
  await favorite.run('toggleFavorite("osm:node:1",true)');
  assert.deepEqual(favorite.writes,[]);
- console.log("Release consistency and read-only favorites checks passed");
+ console.log("Release consistency, LRU cache, and read-only favorites checks passed");
 })().catch(e=>{console.error(e);process.exitCode=1});
