@@ -12,7 +12,7 @@ function fixture({host="cisey.github.io",manifest=true,locks=true,raw=province,m
  const files=new Map([[provincePath,raw],[qualityPath,oldQuality],[retirePath,retire]]);
  if(manifest)files.set("release.json",JSON.stringify({git_revision:"a".repeat(40),sha256:{[provincePath]:sha(province),[qualityPath]:sha(oldQuality),[retirePath]:sha(retire)}}));
  const calls=[],writes=[],els=new Map();
- const cell=id=>{if(!els.has(id))els.set(id,{value:id==="province"?"07":"",checked:false,hidden:false,replaceChildren(){}});return els.get(id)};
+ const cell=id=>{if(!els.has(id))els.set(id,{value:id==="province"?"07":"",checked:false,hidden:false,replaceChildren(){},setAttribute(){}});return els.get(id)};
  const ctx=vm.createContext({window:{addEventListener(){},...(preview?{PREVIEW_DATA:{[provincePath]:JSON.parse(province)}}:{})},
    location:{hostname:host,reload(){}},navigator:locks?{locks:{request:(_,cb)=>cb()}}:{},
    localStorage:{getItem:key=>key==="konaklama:favorites"?JSON.stringify([id]):null,setItem:(k,v)=>writes.push([k,v])},
@@ -22,12 +22,17 @@ function fixture({host="cisey.github.io",manifest=true,locks=true,raw=province,m
  });
  const run=string=>vm.runInContext(string,ctx);
  run(code);
- run('render=()=>{};syncDemo=()=>{};syncServices=()=>{};renderOfficial=()=>{}');
+ run('render=()=>{};syncServices=()=>{};renderOfficial=()=>{}');
  run('provinces={"07":{districts:[],osm_available:true,review_available:false}}');
  return {run,calls,writes,files};
 }
 (async()=>{
  const live=fixture();
+ live.run('provinces["07"].demo_available=true;demo=true;syncDemo()');
+ assert.equal(live.run('!demo&&$("demo").hidden&&$("demo").disabled'),true);
+ const dev=fixture({host:"127.0.0.1"});
+ dev.run('provinces["07"].demo_available=true;syncDemo()');
+ assert.equal(dev.run('!$("demo").hidden&&!$("demo").disabled'),true);
  await live.run('initRelease()');
  assert.equal((await live.run('data("data/osm/07.json")')).records[0].id,id);
  assert.equal((await live.run('data("data/favorite-retirements.json")')).schema_version,1);

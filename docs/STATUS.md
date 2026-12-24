@@ -232,3 +232,7 @@ Kullanıcının giriş onayından sonra yönetim ekranında `Source: GitHub Acti
 ## 24.12.2026 — kompakt kart metni
 - Kart konum satırı yalnız il · ilçe; açık adres ve tesis olanakları kartlarda gösterilmez, kaynak verileri ve olanak filtreleri korunur. Google Haritalar arama bağlantısının görünen etiketi `Konum ↗`; aday/istisna güvenlik uyarıları korunur.
 - Önceki [QA ve Pages #51633915716](https://github.com/cisey/konaklama/actions/runs/51633915716) başarılı. Yerel JS sözdizimi ve release-consistency geçti. Bu paket için güncel Chromium regresyonu, QA ve yayın sonucu push sonrası doğrulanır.
+
+## 24.12.2026 — örnek düğmesi
+- Örnekleri göster kontrolü canlı site ve taşınabilir önizlemede varsayılan gizli; örnek kayıtların ayrı test modu yalnız localhost geliştirme ortamında etkin. Üretimde gerçek verilerle devam edilir.
+- Kamuya açık kaynak dosyaları, favoriler ve 81 il kapsamı değişmedi. Yerel Node regresyonu örnek düğmesinin canlıda gizli/kapalı ve localhost'ta etkin olduğunu doğruladı. Güncel QA ve Pages sonucu push sonrası doğrulanır.
