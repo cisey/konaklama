@@ -17,3 +17,5 @@
 - Ulusal bağımsız denetim sonrası ilk giriş: [güncel bakım planı](docs/NATIONAL_MAINTENANCE.md). Onaylı ulusal snapshot kaynak dosyaları sabittir; yenilemede güvenilir dış onay zinciri ve ayrı kullanıcı/yayın onayı zorunludur; tarihsel workflow tekrar çalıştırılmaz.
 
 - Öğrenci yurtları (ham veya editoryal etkin `yurt` türü) rehberin görünür kapsamı dışındadır. Ham veriyi ve favori kimliklerini silme; liste, filtre, harita ve entegrasyon köprüsüne dahil etme. Normal kartlarda yalnız Google arama ve favori düğmesi; şüpheli ve resmî hariç kartlarda Google araması yok.
+
+- Konum bağlantısı tesis adı/türü/ilçe/il ile Google Maps araması yapar; eski/teyitsiz açık adres aramaya eklenmez. Sonuç bir doğrulanmış tesis veya rota girişi değildir.

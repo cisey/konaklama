@@ -236,3 +236,8 @@ Kullanıcının giriş onayından sonra yönetim ekranında `Source: GitHub Acti
 ## 24.12.2026 — örnek düğmesi
 - Örnekleri göster kontrolü canlı site ve taşınabilir önizlemede varsayılan gizli; örnek kayıtların ayrı test modu yalnız localhost geliştirme ortamında etkin. Üretimde gerçek verilerle devam edilir.
 - Kamuya açık kaynak dosyaları, favoriler ve 81 il kapsamı değişmedi. Yerel Node regresyonu örnek düğmesinin canlıda gizli/kapalı ve localhost'ta etkin olduğunu doğruladı. Güncel QA ve Pages sonucu push sonrası doğrulanır.
+
+## 24.12.2026 — Konum bağlantısı ve Anibal geri bildirimi
+- Konum bağlantısı favori düğmesinin yanında kartın üstündedir. Google Haritalar URL sorgusu tesis adı, türü, ilçe ve il ile üretilir; teyitsiz OSM sokak/kapı numarası aramaya eklenmez. Bu bir işletme araması, doğrulanmış Google Place ID veya giriş konumu değildir. Demo, şüpheli ve resmî hariç adaylara bağlantı verilmez.
+- Kullanıcı Anibal için lokanta eşleşmesi gördü. OSM node `2379571788` (Kocaeli/Gebze, adres no 147) ile [tesisin kendi web sitesi](https://www.anibalhotel.com/) (no 127; kaynak telefon eşleşiyor) arasında adres farkı var. Sadece bağlantı stratejisi değişti; adres, koordinat veya yıldız saha teyidi yapılmadı, ham kayıt değişmedi. Google Maps [URL sözleşmesi](https://developers.google.com/maps/documentation/urls/get-started) kullanılır, API gerekmez. 10.138 normal aday ve 30 ayrı inceleme adayı korunur.
+- Önceki [QA ve Pages #51636205857](https://github.com/cisey/konaklama/actions/runs/51636205857) başarılı. Bu pakette Anibal adlı test kaydı için sorgu ve kart üstü eylem yerleşimi Chromium regresyonuna eklendi. Push sonrası QA/Pages kontrol edilir.
