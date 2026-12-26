@@ -22,7 +22,7 @@ async function toggleFavorite(id,remove){if(demo){remove?demoFavorites.delete(id
  render(favs);
 }
 window.addEventListener("storage",e=>{if(e.key===FAVORITE_KEY||e.key===null){refreshFavorites();render(favs)}});
-function applyTheme(t,persist=false){document.documentElement.dataset.theme=t;const dark=t==="dark";$("theme").textContent=dark?"☀":"☾";$("theme").title=dark?"Açık temaya geç":"Koyu temaya geç";$("theme").setAttribute("aria-label",$("theme").title);document.querySelector('meta[name="theme-color"]').content=dark?"#0b0f17":"#f4f6f9";if(persist)save("konaklama:theme",t)}
+function applyTheme(t,persist=false){document.documentElement.dataset.theme=t;const dark=t==="dark";$("theme").textContent=dark?"☀":"☾";$("theme").title=dark?"Açık temaya geç":"Koyu temaya geç";$("theme").setAttribute("aria-label",$("theme").title);document.querySelector('meta[name="theme-color"]').content=dark?"#121722":"#f4f6f9";if(persist)save("konaklama:theme",t)}
 
 let demoFavorites=new Set();
 const PAGE_SIZE=20;let visibleLimit=PAGE_SIZE;
