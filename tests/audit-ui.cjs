@@ -57,8 +57,13 @@ const {normal}=require('./visible-records.cjs');const count=normal('41').length;
   await p.locator('#count').getByText(count+' OSM kaydı',{exact:true}).waitFor();
   const footer= p.locator('footer');
   for(const [name,href] of [['Projeler · Anasayfa','https://cisey.github.io/'],['Türkiye Atlası','https://cisey.github.io/turkiye-atlasi/'],['GitHub','https://github.com/cisey/konaklama']])assert.equal(await footer.getByRole('link',{name,exact:true}).getAttribute('href'),href);
+  // Atlas design system v1: CSS surface and browser theme color must agree in both themes.
+  assert.equal(await p.locator('html').getAttribute('data-theme'),'light');
+  assert.equal(await p.evaluate(()=>getComputedStyle(document.documentElement).getPropertyValue('--bg').trim()),'#f4f6f9');
+  assert.equal(await p.locator('meta[name="theme-color"]').getAttribute('content'),'#f4f6f9');
   await p.click('#theme');assert.equal(await p.locator('html').getAttribute('data-theme'),'dark');
-  assert.equal(await p.evaluate(()=>getComputedStyle(document.documentElement).getPropertyValue('--bg').trim()),'#0b0f17');
+  assert.equal(await p.evaluate(()=>getComputedStyle(document.documentElement).getPropertyValue('--bg').trim()),'#121722');
+  assert.equal(await p.locator('meta[name="theme-color"]').getAttribute('content'),'#121722');
   await p.click('#mapToggle');await p.locator('#map path.leaflet-interactive').first().waitFor();
   await p.selectOption('#service','wifi');
   assert.equal(await p.locator('#map path.leaflet-interactive').count(),real41.filter(wifi).length);
