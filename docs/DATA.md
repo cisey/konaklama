@@ -40,3 +40,8 @@ Askerî tesisler kullanıcı kapsam kararıyla veri katmanı dışında; askerî
 
 ### Yayın ve eski favori kimlikleri
 `data/favorite-retirements.json` yalnız onaylı eski OSM ID, il kodu, opsiyonel güncel aynı-il replacement_id içerir. Adres/koordinat/telefon içermez; kayıt kaldırılması fiziksel kapanma kanıtı değildir. `data/refresh-release.json` yerel/CI onay manifestidir, Pages sitesine paketlenmez. Dış admin değişkeni tam Git revizyonunu onaylar, mevcut kaynak SHA'ları ve kararlar yeniden doğrulanır.
+
+## 26 Aralık 2026 — Denetim v2 alanları
+- Yeni OSM adaptör çıktısında opsiyonel district_assignment.osm_declared_source (addr:district, addr:city veya null); eski kayıtlarda yoksa kaynak bilinmiyor. İl adı tek başına Merkez ilçesi sayılmaz. Tarihsel adayları değiştirme.
+- quality-index method osm-name-and-audit-v2; review_hints ayrı uyarı dizisidir, flags ile aynı değildir. school_pension_hint, apart_spelling_hint ve teacher_spelling_hint isim kanıtıdır, gerçek sınıf veya erişim kanıtı değildir.
+- Aday köprü konaklama-atlas-integration-candidates-v2 duplicate_reasons ve review_hints taşır. publication_approved=false; bu aday JSON'u canlı Atlas'a yükleme. Normal üyeliği ve kimlikler sabit; gerçek kategori/erişim/konum bağımsız teyit gerektirir.

@@ -2,7 +2,7 @@
 // Real app.js functions with a minimal DOM/network fixture; no browser or network.
 const assert=require("node:assert/strict"),vm=require("node:vm"),fs=require("node:fs"),path=require("node:path");
 const {createHash,webcrypto}=require("node:crypto");
-const code=fs.readFileSync(path.join(__dirname,"../app.js"),"utf8").replace(/\binit\(\);\s*$/,"");
+const code=fs.readFileSync(path.join(__dirname,"../release.js"),"utf8")+"\n"+fs.readFileSync(path.join(__dirname,"../app.js"),"utf8").replace(/\binit\(\);\s*$/,"");
 const sha=s=>createHash("sha256").update(s).digest("hex");
 const provincePath="data/osm/07.json",qualityPath="data/quality-index.json",retirePath="data/favorite-retirements.json";
 const id="osm:node:1",province=JSON.stringify({schema_version:1,dataset:"osm",province_code:"07",records:[{id,name:"Sentetik tesis"}]});

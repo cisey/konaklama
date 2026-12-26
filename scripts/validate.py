@@ -76,7 +76,10 @@ def validate(path,kind,code,seen):
             assert r['type']!='polisevi' or not services,ident
             stars=r['hotel_stars']; assert stars is None or (type(stars) is int and 1<=stars<=5 and r['type'] in ('otel','butik','apart','tatil_koyu') and r['osm_tourism'] in ('hotel','resort')),ident
             assert r['hotel_stars_source']==('osm:stars' if stars else None),ident
-            ds=r['district_assignment']; assert set(ds)=={'status','boundary_distance_m','osm_declared_district','conflict'},ident
+            ds=r['district_assignment']; required_ds={'status','boundary_distance_m','osm_declared_district','conflict'}
+            assert required_ds<=set(ds)<=required_ds|{'osm_declared_source'},ident
+            if 'osm_declared_source' in ds:
+                assert (ds['osm_declared_source'] in ('addr:district','addr:city') if ds['osm_declared_district'] is not None else ds['osm_declared_source'] is None),ident
             assert type(r['duplicate_review']) is bool,ident
             district,status,dist=index.match(r['lat'],r['lon'])
             assert (r['district'],ds['status'],ds['boundary_distance_m'])==(district,status,dist),ident

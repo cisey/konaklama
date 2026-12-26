@@ -2,7 +2,7 @@
 import argparse,hashlib,json,subprocess
 from pathlib import Path
 
-FILES={'index.html','resmi-konaklama.html','app.js','official.js','style.css','.nojekyll',
+FILES={'index.html','resmi-konaklama.html','app.js','official.js','release.js','style.css','.nojekyll',
        'data/provinces.json','data/official-links.json','data/quality-index.json','data/favorite-retirements.json',
        'data/osm/LICENSE.txt','data/boundaries/LICENSE.txt'}
 PREFIXES=('vendor/leaflet/',)
