@@ -1,5 +1,20 @@
 # Konaklama Atlası — proje rehberi ve devam noktası
 
+## 26 Aralık 2026 — Atlas ailesi tasarım sistemi v1 (taslak)
+
+- Canlı `index.html` ve `style.css` SHA256 değerleri pilot-kocaeli-sakarya
+  tabanı `526637c` ile byte eşleşti; main/staging değil.
+- `style.css`, tema meta rengi için tek `app.js` sabiti: ortak nötr yüzey,
+  15px başlık, 12px meta, 44px kontroller; sıcak amber konaklama rengi,
+  mevcut kompakt liste, masaüstü çalışma alanı ve kaynak sınırları korunur.
+- Görsel kontrol: 360/390/1366 px Chromium açık/koyu (6/6), gerçek pilot
+  girişinde sabit kaynak hash doğrulaması + favori aç/kapat; mevcut demo
+  kartları ile ekran görüntüsü. 0 yatay taşma / sayfa hatası, kapsam 3/3
+  (UTF-8 Python), JS sözdizimi geçti. Windows CRLF checkout farkı nedeniyle
+  tarayıcı fixture'ında Git blob baytları kullanıldı, veri değişmedi.
+- `atlas-theme-v1` ayrı taslak; fiziksel cihaz/canlı yayın ve dış harita
+  servisleri yeniden doğrulanmadı. Main veya Pages değiştirilmedi.
+
 ## Güncel devam noktası — 24.12.2026
 
 **Son kullanıcı kararı:** 24.12.2026: Kullanıcı kararıyla yurtlar (ham türü veya kalite dizininde yorumlanan `yurt`) rehberden, filtrelerden, haritadan, favori görünümünden ve aday entegrasyon köprüsünden çıkarıldı; ham OSM kimlikleri ve mevcut favori deposu silinmez. Normal kartlarda yalnız Google arama bağlantısı ve favori düğmesi; şüpheli/resmî hariç adaylara Google bağlantısı verilmez. ODbL atfı ve kaynak veri korunur. Masaüstünde sol filtre paneli, içerik sütununun üstünde yatay harita, altında iki sütun kart; mobil düzen korunur. Ham 10.274 kayıt; 105 yurt kapsam dışı (99 normal, 6 şüpheli), 10.138 normal, 30 ayrı inceleme, 1 resmî hariç. 0 rota uygun.

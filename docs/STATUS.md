@@ -1,4 +1,19 @@
 # Durum — 23.12.2026
+
+## 26 Aralık 2026 — Atlas ailesi tasarım sistemi v1 (taslak)
+
+- Canlı `index.html` ve `style.css` SHA256 değerleri pilot-kocaeli-sakarya
+  tabanı `526637c` ile byte eşleşti; main/staging değil.
+- `style.css`, tema meta rengi için tek `app.js` sabiti: ortak nötr yüzey,
+  15px başlık, 12px meta, 44px kontroller; sıcak amber konaklama rengi,
+  mevcut kompakt liste, masaüstü çalışma alanı ve kaynak sınırları korunur.
+- Görsel kontrol: 360/390/1366 px Chromium açık/koyu (6/6), gerçek pilot
+  girişinde sabit kaynak hash doğrulaması + favori aç/kapat; mevcut demo
+  kartları ile ekran görüntüsü. 0 yatay taşma / sayfa hatası, kapsam 3/3
+  (UTF-8 Python), JS sözdizimi geçti. Windows CRLF checkout farkı nedeniyle
+  tarayıcı fixture'ında Git blob baytları kullanıldı, veri değişmedi.
+- `atlas-theme-v1` ayrı taslak; fiziksel cihaz/canlı yayın ve dış harita
+  servisleri yeniden doğrulanmadı. Main veya Pages değiştirilmedi.
 - İlk pilot: Kocaeli (41), Sakarya (54); güncel kapsam 81 il (aşağıdaki son duruma bak). KTB/MEB/EGM lisans incelemesi yapıldı; izin belirsiz kaynaklardan tesis verisi alınmadı.
 - İkinci [GitHub çekimi](https://github.com/cisey/konaklama/actions/runs/51295787412) başarılı: Kocaeli 100, Sakarya 70 OSM kaynak kaydı. Veri tarihi 23.12.2026 09:16:06 UTC. Toplam 170 **aday kayıt**; fiziksel teyit yok. Aday artefaktı 17645857987 indirildi, yerelde şema denetimi yapıldı ve pilot ODbL katmanına alındı; dört aynı ad/ilçe grubundaki sekiz kayıt olası tekrar olarak işaretlendi. Bunları otomatik birleştirmedik.
 - İlçe bilgisi eksik: Kocaeli 91/100, Sakarya 54/70. Koordinat mevcut: 170/170; tamamı kaynak konumu, doğrulanmadı. Adres, telefon, web sitesi, belge ve son fiziksel doğrulama alanları henüz işlenmedi (170/170 null); bunların kaynakta hiç olmadığı anlamına gelmez. Sivil kabul bilinmiyor.
