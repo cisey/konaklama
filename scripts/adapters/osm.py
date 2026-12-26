@@ -85,14 +85,18 @@ def convert(e,p,index):
     lat,lon=pos.get('lat'),pos.get('lon')
     if lat is None or lon is None:lat=lon=None
     district,status,distance=index.match(lat,lon)
-    declared,_=pick(t,['addr:district','addr:city'],clean)
-    if declared and 'Merkez' in p['districts'] and norm(declared) in (norm(p['name']),norm(p['name'])+' merkez','merkez'):declared='Merkez'
+    declared,declared_tags=pick(t,['addr:district','addr:city'],clean)
+    declared_source=declared_tags[0] if declared_tags else None
+    # addr:city equal to the province only identifies the province, not Merkez.
+    if declared_source=='addr:city' and norm(declared)==norm(p['name']):declared=None
+    if declared and declared_source=='addr:district' and 'Merkez' in p['districts'] and norm(declared) in (norm(p['name']),norm(p['name'])+' merkez','merkez'):declared='Merkez'
     declared=next((x for x in p['districts'] if declared and norm(x)==norm(declared)),None)
+    declared_source=declared_source if declared else None
     address,address_tags=address_value(t)
     phone,phone_tags=pick(t,['contact:phone','phone'],phone_value)
     website,website_tags=pick(t,['contact:website','website'],website_value)
     src={'provider':'osm','url':f"https://www.openstreetmap.org/{e['type']}/{e['id']}",'license':'ODbL-1.0'}
-    return dict(id=f"osm:{e['type']}:{e['id']}",name=t['name'],type=accommodation_type(t),osm_tourism=t['tourism'],**({'osm_student_evidence':{k:t[k] for k,v in [('amenity','student_accommodation'),('building','dormitory')] if t.get(k)==v}} if any(t.get(k)==v for k,v in [('amenity','student_accommodation'),('building','dormitory')]) else {}),hotel_stars=hotel_stars(t,accommodation_type(t)),hotel_stars_source='osm:stars' if hotel_stars(t,accommodation_type(t)) else None,province=p['name'],district=district,address=address,lat=lat,lon=lon,location_status='source_unverified' if lat is not None else 'unknown',phone=phone,website=website,certificate_type=None,certificate_status=None,civilian_access='unknown',features=dict(parking=None,accessibility=None,family=None),source=src,last_verified=None,field_sources={'address':address_tags,'phone':phone_tags,'website':website_tags},osm_services=service_tags(t) if accommodation_type(t)!='polisevi' else {},district_assignment={'status':status,'boundary_distance_m':distance,'osm_declared_district':declared,'conflict':bool(declared and district and declared!=district)})
+    return dict(id=f"osm:{e['type']}:{e['id']}",name=t['name'],type=accommodation_type(t),osm_tourism=t['tourism'],**({'osm_student_evidence':{k:t[k] for k,v in [('amenity','student_accommodation'),('building','dormitory')] if t.get(k)==v}} if any(t.get(k)==v for k,v in [('amenity','student_accommodation'),('building','dormitory')]) else {}),hotel_stars=hotel_stars(t,accommodation_type(t)),hotel_stars_source='osm:stars' if hotel_stars(t,accommodation_type(t)) else None,province=p['name'],district=district,address=address,lat=lat,lon=lon,location_status='source_unverified' if lat is not None else 'unknown',phone=phone,website=website,certificate_type=None,certificate_status=None,civilian_access='unknown',features=dict(parking=None,accessibility=None,family=None),source=src,last_verified=None,field_sources={'address':address_tags,'phone':phone_tags,'website':website_tags},osm_services=service_tags(t) if accommodation_type(t)!='polisevi' else {},district_assignment={'status':status,'boundary_distance_m':distance,'osm_declared_district':declared,'osm_declared_source':declared_source,'conflict':bool(declared and district and declared!=district)})
 def nearby_pairs(records,limit):
     # Türkiye latitude: a longitude cell of limit/80000 degrees is at least
     # limit metres wide. Adjacent cells cover all qualifying pairs.

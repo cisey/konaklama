@@ -26,3 +26,6 @@ Salt okunur referans: [Türkiye Atlası ana dalı c50fef7](https://github.com/ci
 ## Kalanlar ve yayın kapısı
 
 Türkiye Atlası aktif okuyucuya yeni tür/il kaynağı, izinli içe alım ve rota/Keşfet filtreleri; hedef atlas-data-v1 için ayrı taksonomi/kimlik/kanıt/onay; favori taşıma ve fiziksel erişim doğrulaması. Bunlar **bu pilotta yapılmadı**, kullanıcı onayından sonra ayrı PR. Polisevi özel araştırması ertelendi. Pilot dışı veri çekilmedi. Kullanıcı mobil/masaüstü görünümünü ve pilotu onaylamadan genişleme yok. Yerel Chromium çalıştırılamadı (sistem wrapper'ı gerçek binary içermiyor); tarayıcı testi GitHub Actions'ta çalışır.
+
+## Denetim v2
+Köprü aday formatı konaklama-atlas-integration-candidates-v2; 907 normal tekrar uyarısı ve isim inceleme ipuçları duplicate_reasons / review_hints alanlarında. 10.138 normal aday ve 0 rota uygunluğu korunur. V2 için aktif Atlas okuyucu uyumu, izin, gerçek erişim ve ayrı yayın kararı gerekir; üretime aktarılmadı.

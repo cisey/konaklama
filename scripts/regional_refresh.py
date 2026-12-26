@@ -31,7 +31,7 @@ def prepare(region,directory,baseline_dir=ROOT/'data/osm'):
     if len(set(sources))!=1:raise ValueError('regional snapshot mismatch')
     merged={**baseline,**candidates}
     audit=audit_documents(merged,baseline)
-    return {'format':'konaklama-regional-refresh-review-v1','region':region,
+    return {'format':'konaklama-regional-refresh-review-v2','region':region,
             'codes':sorted(codes),'source_snapshot':sources[0][0],'pbf_md5':sources[0][1],
             'baseline_sha256':{c:digest(baseline_dir/f'{c}.json') for c in sorted(baseline)},
             'candidate_sha256':{c:digest(directory/f'{c}.json') for c in sorted(candidates)},

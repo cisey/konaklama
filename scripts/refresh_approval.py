@@ -7,6 +7,7 @@ import hashlib,json,re,subprocess
 from pathlib import Path
 from validate import ROOT,P
 from audit import audit_documents
+from editorial_rules import normal_candidate
 from regions import select_region
 from manage_provinces import dump
 
@@ -41,6 +42,9 @@ def plan(region,base_revision,baseline,current,old_retirements,decisions):
     new_ids={r['id']:(c,r) for c,d in new.items() for r in d['records']}
     if any(r['type']=='polisevi' and (i not in old_ids or old_ids[i][1]!=r) for i,(c,r) in new_ids.items()):raise ValueError('police scope frozen')
     if any(r['type']=='polisevi' and i not in new_ids for i,(c,r) in old_ids.items()):raise ValueError('police scope frozen')
+    official_ids={r["id"] for c,p in P.items() if p.get("review_available") for r in json.loads((ROOT/"data/reviews"/f"{c}.json").read_text(encoding="utf-8"))["reviews"] if r["status"]=="not_lodging"}
+    def valid_target(target,code):
+        return isinstance(target,str) and target in new_ids and new_ids[target][0]==code and normal_candidate(new_ids[target][1],target in official_ids)
     expected={}
     for c,s in report['provinces'].items():
         for i in s['removed_ids']:expected[i]='removed'
@@ -57,7 +61,7 @@ def plan(region,base_revision,baseline,current,old_retirements,decisions):
             if target is not None:raise ValueError('changed ID cannot have alias')
             continue
         c,r=old_ids[i]
-        if target is not None and (not isinstance(target,str) or target not in new_ids or new_ids[target][0]!=c or new_ids[target][1]['type']=='polisevi'):
+        if target is not None and not valid_target(target,c):
             raise ValueError('replacement must be a current same-province civilian candidate')
         retired[i]={'province_code':c,'replacement_id':target}
     # Never silently resurrect or redirect an earlier retirement; explicit future
@@ -65,9 +69,9 @@ def plan(region,base_revision,baseline,current,old_retirements,decisions):
     for i,r in retired.items():
         if not ID.fullmatch(i) or set(r)!={'province_code','replacement_id'} or r['province_code'] not in P or i in new_ids:raise ValueError('retired ID conflicts with current source')
         target=r['replacement_id']
-        if target is not None and (target not in new_ids or new_ids[target][0]!=r['province_code']):raise ValueError('retirement target disappeared')
+        if target is not None and not valid_target(target,r['province_code']):raise ValueError('retirement target disappeared or is not a normal candidate')
     out={'schema_version':1,'records':retired}
-    manifest={'format':'konaklama-regional-release-v1','region':region,'base_revision':base_revision,
+    manifest={'format':'konaklama-regional-release-v2','region':region,'base_revision':base_revision,
               'baseline_sha256':{c:sha(b) for c,b in sorted(baseline.items())},
               'result_sha256':{c:sha(b) for c,b in sorted(current.items())},
               'audit_sha256':sha(canonical(report)),'decisions':decisions,'retirements_sha256':sha(canonical(out))}

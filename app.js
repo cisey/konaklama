@@ -22,63 +22,19 @@ async function toggleFavorite(id,remove){if(demo){remove?demoFavorites.delete(id
  render(favs);
 }
 window.addEventListener("storage",e=>{if(e.key===FAVORITE_KEY||e.key===null){refreshFavorites();render(favs)}});
-function applyTheme(t,persist=false){document.documentElement.dataset.theme=t;const dark=t==="dark";$("theme").textContent=dark?"☀":"☾";$("theme").title=dark?"Açık temaya geç":"Koyu temaya geç";$("theme").setAttribute("aria-label",$("theme").title);document.querySelector('meta[name="theme-color"]').content=dark?"#121722":"#f4f6f9";if(persist)save("konaklama:theme",t)}
+function applyTheme(t,persist=false){document.documentElement.dataset.theme=t;const dark=t==="dark";$("theme").textContent=dark?"☀":"☾";$("theme").title=dark?"Açık temaya geç":"Koyu temaya geç";$("theme").setAttribute("aria-label",$("theme").title);syncThemeMeta();if(persist)save("konaklama:theme",t)}
 
 let demoFavorites=new Set();
 const PAGE_SIZE=20;let visibleLimit=PAGE_SIZE;
 const currentSet=()=>demo?demoFavorites:favorites;
-// Pin the public package's hashes once per page. An open tab may not mix a
-// newer province file with its older review index/retirements. Only the
-// documented unpackaged localhost server has no release manifest.
-let releaseHashes=null;
-class ReleaseMismatch extends Error {}
-const shaPattern=/^[0-9a-f]{64}$/;
-const localDevelopment=()=>["localhost","127.0.0.1","[::1]"].includes(location.hostname);
-function parseRelease(doc){
- if(!doc||!(/^[0-9a-f]{40}$/.test(doc.git_revision||""))||!doc.sha256||typeof doc.sha256!=="object"||Array.isArray(doc.sha256)||Object.values(doc.sha256).some(x=>typeof x!=="string"||!shaPattern.test(x)))throw new ReleaseMismatch("Yayın doğrulama dosyası geçersiz");
- return doc.sha256;
-}
-async function initRelease(){
- // The generated single-file preview is an atomic, build-checked bundle.
- if(window.PREVIEW_DATA)return;
- const res=await fetch("release.json",{cache:"no-store"});
- if(res.status===404&&localDevelopment())return;
- if(!res.ok)throw new ReleaseMismatch("Yayın doğrulama dosyası yüklenemedi");
- try{releaseHashes=parseRelease(await res.json())}catch{throw new ReleaseMismatch("Yayın doğrulama dosyası geçersiz")}
-}
-const verifiedCache=new Map(),MAX_CACHED_PROVINCES=4,provinceDataPattern=/^data\/osm\/[0-9]{2}\.json$/;
-async function data(path,qualityHash){
- if(window.PREVIEW_DATA){
-  if(!Object.hasOwn(window.PREVIEW_DATA,path))throw new ReleaseMismatch("Önizleme dosyası eksik");
-  // Parsed objects are embedded together in the single-file preview; its
-  // generation checks every raw OSM file against the quality index.
-  return window.PREVIEW_DATA[path];
- }
- const releaseHash=releaseHashes?.[path];
- if(releaseHashes&&(!Object.hasOwn(releaseHashes,path)||!shaPattern.test(releaseHash)))throw new ReleaseMismatch("Yayın dosyası listesinde yok");
- if(qualityHash!==undefined&&(!shaPattern.test(qualityHash)||(releaseHash&&releaseHash!==qualityHash)))throw new ReleaseMismatch("Kaynak ve inceleme sürümü farklı");
- const expected=releaseHash||qualityHash;
- const cacheKey=expected&&provinceDataPattern.test(path)?path+"\0"+expected:null;
- if(cacheKey&&verifiedCache.has(cacheKey)){
-  const cached=verifiedCache.get(cacheKey);
-  verifiedCache.delete(cacheKey);verifiedCache.set(cacheKey,cached);
-  return cached;
- }
- const res=await fetch(path,{cache:"no-cache"});if(!res.ok){if(expected&&(res.status===404||res.status===410))throw new ReleaseMismatch("Sabit yayın dosyası artık yüklenemiyor");throw Error("HTTP "+res.status)}
- if(!expected)return res.json();
- if(!globalThis.crypto?.subtle)throw new ReleaseMismatch("Tarayıcı kaynak doğrulamasını desteklemiyor");
- const raw=await res.arrayBuffer();
- const digest=Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",raw)),v=>v.toString(16).padStart(2,"0")).join("");
- if(digest!==expected)throw new ReleaseMismatch("Kaynak ve inceleme sürümü farklı");
- const parsed=JSON.parse(new TextDecoder().decode(raw));
- if(cacheKey){verifiedCache.set(cacheKey,parsed);while(verifiedCache.size>MAX_CACHED_PROVINCES)verifiedCache.delete(verifiedCache.keys().next().value)}
- return parsed;
-}
 function googleSearch(r){const query=[[r.name,types[r.type]].filter(Boolean).join(" "),r.district,r.province,"Türkiye"].filter(Boolean).join(", ");return "https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(query)}
 function renderOfficial(code){const entries=[...(officialLinks.national??[]),...(officialLinks.provinces?.[code]??[])];$("officialLinks").replaceChildren(...entries.map(e=>link(e.label+" ↗",e.url)).filter(Boolean))}
 const hotelTypes=new Set(["otel","butik","apart","tatil_koyu"]);
 function syncStars(){const type=$("type").value,available=!demo&&!$("reviewOnly").checked&&(!type||hotelTypes.has(type))&&records.some(r=>!excluded(r)&&(!type||r.type===type)&&!suspect(r)&&r.hotel_stars);$("starsField").hidden=!available;if(!available)$("stars").value=""}
 const reviewFlags={closure_hint:"Adında kapanma/yıkılma işareti",subpoi_hint:"Giriş, otopark veya alt nokta olabilir",nonlodging_hint:"Konaklama işlevi belirsiz",camp_point_hint:"Serbest kamp noktası olabilir"};
+const hintLabels={school_pension_hint:"Okul pansiyonu adı — misafir kabulü ve konaklama niteliği teyit edilmeli",apart_spelling_hint:"Apart yazımı — türü teyit edilmeli",teacher_spelling_hint:"Öğretmenevi yazımı — türü teyit edilmeli"};
+function schoolHint(r){return !!r.quality?.review_hints?.includes("school_pension_hint")}
+function normalTarget(r){return r.type!=="polisevi"&&r.type!=="yurt"&&!excluded(r)&&!suspect(r)&&!schoolHint(r)}
 function suspect(r){return !demo&&!!r.quality?.flags?.length}
 function excluded(r){return !demo&&reviews.get(r.id)?.status==="not_lodging"}
 // Source tags are evidence, not guarantees. Unknown/no never satisfy a positive filter.
@@ -92,12 +48,12 @@ function render(updateMap=true){showFavoriteStatus();teacherReferences();syncSta
 $("sourceNotice").textContent=demo?"Örnek kayıtlar gerçek tesis değildir; konum, telefon ve rezervasyon bağlantıları yoktur.":"OSM aday kayıtları; konum, açık olma, belge ve sivil misafir kabulü doğrulanmadı. Yurtlar rehber kapsamı dışındadır. Olası tekrarlar ve inceleme adayları kaynak işaretlerine göre belirtilir; kesin teşhis değildir. "+(datasetMeta.contact_source?"İletişim bilgileri OSM kaynağından ("+datasetMeta.contact_source.snapshot.slice(0,10)+"); tesisle teyit edin.":"");
 const reviewRows=demo?[]:[...reviews.values()];$("reviewNotice").hidden=!reviewRows.length;$("reviewNotice").replaceChildren();for(const review of reviewRows){$("reviewNotice").append(node("p",review.note+" Bu kayıt konaklama listesinden ayrıldı."),link("Resmî açıklama ↗",review.source_url))}
 const retired=(!demo&&favs&&!loading&&!error)?Object.entries(retirements).filter(([id,r])=>favorites.has(id)&&r.province_code===$("province").value):[];
-if(retired.length){const box=node("section","","empty");box.append(node("p","Kaynakta artık bulunmayan favoriler ("+retired.length+")"));for(const [id,r] of retired){const line=node("div",""),target=records.find(x=>x.id===r.replacement_id);line.append(node("p",id+(target?" · Onaylı eşleşme adayı: "+target.name:" · Kaynak kaydı kaldırılmış")));const remove=node("button","Favoriden kaldır");remove.disabled=favoriteBlocked;remove.onclick=()=>toggleFavorite(id,true);line.append(remove);box.append(line)}$("results").append(box)}
+if(retired.length){const box=node("section","","empty");box.append(node("p","Kaynakta artık bulunmayan favoriler ("+retired.length+")"));for(const [id,r] of retired){const line=node("div",""),target=records.find(x=>x.id===r.replacement_id&&normalTarget(x));line.append(node("p",id+(target?" · Onaylı eşleşme adayı: "+target.name:r.replacement_id?" · Eşleşme adayı artık uygun değil; favori kimliği korunuyor":" · Kaynak kaydı kaldırılmış")));const remove=node("button","Favoriden kaldır");remove.disabled=favoriteBlocked;remove.onclick=()=>toggleFavorite(id,true);line.append(remove);box.append(line)}$("results").append(box)}
 if(!selected.length&&!retired.length){let e=node("div",loading?"Veriler yükleniyor…":error?"Bağlantıyı kontrol edin.":favs?"Bu il ve filtrede favori yok.":"Bu seçimde kayıt yok.","empty");$("results").append(e)}
-for(const r of selected.slice(0,visibleLimit)){let a=node("article","","card"),top=node("div","","top"),body=node("div","");body.append(node("div",(demo?"ÖRNEK · ":"")+(types[r.type]??"Diğer")+(r.hotel_stars?" · "+r.hotel_stars+" yıldız (OSM, teyitsiz)":""),"tag"),node("h2",r.name));let star=node("button",currentSet().has(r.id)?"♥":"♡","star");star.setAttribute("aria-label",r.name+" favori");star.setAttribute("aria-pressed",String(currentSet().has(r.id)));star.disabled=!demo&&favoriteBlocked;star.addEventListener("click",()=>toggleFavorite(r.id,currentSet().has(r.id)));const actions=node("div","","card-actions");if(!demo&&!excluded(r)&&!suspect(r))actions.append(link("Konum ↗",googleSearch(r),"Konum — Google Haritalar’da ara"));actions.append(star);top.append(body,actions);a.append(top);a.append(node("p",r.province+" · "+(r.district??"İlçe bilinmiyor"),"card-location"));const known=[];if(["public","restricted"].includes(r.civilian_access))known.push("Sivil kabul: "+({public:"Herkese açık",restricted:"Kısıtlı"}[r.civilian_access]));if(r.certificate_status&&r.certificate_status!=="unknown")known.push("Belge: "+r.certificate_status);if(known.length)a.append(node("p",known.join(" · ")));const badges=[];if(r.district_assignment?.status==="boundary_review"||r.district_assignment?.status==="outside_boundary")badges.push("İlçe: sınır incelemesi gerekli");if(r.district_assignment?.conflict)badges.push("İlçe etiketi ile sınır sonucu farklı");if(r.duplicate_review||r.quality?.duplicate_reasons?.length)badges.push("⚠ Olası aynı tesis — inceleme bekliyor");if(r.quality?.type)badges.push("Kategori OSM adı/etiketinden yorumlandı");if(suspect(r))badges.push("⚠ "+r.quality.flags.map(f=>reviewFlags[f]).join(" · ")+" — teyit gerekli");if(excluded(r))badges.push("Konaklama hizmeti yok — resmî kaynak");if(badges.length){const box=node("div","","badges");box.append(...badges.map(text=>node("span",text,"tag badge")));a.append(box)}$("results").append(a)}
+for(const r of selected.slice(0,visibleLimit)){let a=node("article","","card"),top=node("div","","top"),body=node("div","");body.append(node("div",(demo?"ÖRNEK · ":"")+(types[r.type]??"Diğer")+(r.hotel_stars?" · "+r.hotel_stars+" yıldız (OSM, teyitsiz)":""),"tag"),node("h2",r.name));let star=node("button",currentSet().has(r.id)?"♥":"♡","star");star.setAttribute("aria-label",r.name+" favori");star.setAttribute("aria-pressed",String(currentSet().has(r.id)));star.disabled=!demo&&favoriteBlocked;star.addEventListener("click",()=>toggleFavorite(r.id,currentSet().has(r.id)));const actions=node("div","","card-actions");if(!demo&&!excluded(r)&&!suspect(r)&&!schoolHint(r))actions.append(link("Konum ↗",googleSearch(r),"Konum — Google Haritalar’da ara"));actions.append(star);top.append(body,actions);a.append(top);a.append(node("p",r.province+" · "+(r.district??"İlçe bilinmiyor"),"card-location"));const known=[];if(["public","restricted"].includes(r.civilian_access))known.push("Sivil kabul: "+({public:"Herkese açık",restricted:"Kısıtlı"}[r.civilian_access]));if(r.certificate_status&&r.certificate_status!=="unknown")known.push("Belge: "+r.certificate_status);if(known.length)a.append(node("p",known.join(" · ")));const badges=[];if(r.district_assignment?.status==="boundary_review"||r.district_assignment?.status==="outside_boundary")badges.push("İlçe: sınır incelemesi gerekli");if(r.district_assignment?.conflict)badges.push("İlçe etiketi ile sınır sonucu farklı");if(r.duplicate_review||r.quality?.duplicate_reasons?.length)badges.push("⚠ Olası aynı tesis — inceleme bekliyor");if(r.quality?.type)badges.push("Kategori OSM adı/etiketinden yorumlandı");if(suspect(r))badges.push("⚠ "+r.quality.flags.map(f=>reviewFlags[f]).join(" · ")+" — teyit gerekli");for(const h of r.quality?.review_hints??[])if(hintLabels[h])badges.push("⚠ "+hintLabels[h]);if(excluded(r))badges.push("Konaklama hizmeti yok — resmî kaynak");if(badges.length){const box=node("div","","badges");box.append(...badges.map(text=>node("span",text,"tag badge")));a.append(box)}$("results").append(a)}
 const shown=Math.min(visibleLimit,selected.length),remaining=selected.length-shown;$("pagination").hidden=selected.length===0;$("shown").textContent=shown+" / "+selected.length+" kayıt gösteriliyor";$("more").hidden=remaining===0;$("more").textContent=Math.min(PAGE_SIZE,remaining)+" kayıt daha göster";
 if(updateMap&&map&&!$("mapPanel").hidden)drawMap()}
-function drawMap(){if(!map||!layer||$("mapPanel").hidden)return;map.invalidateSize();layer.clearLayers();const points=selected.filter(r=>!demo&&!excluded(r)&&!suspect(r)&&Number.isFinite(r.lat)&&Number.isFinite(r.lon));for(const r of points){let marker=L.circleMarker([r.lat,r.lon],{radius:7,color:"#b45309",fillColor:"#d97706",fillOpacity:0.78}).addTo(layer);marker.bindPopup(node("div",r.name+" — kaynak konumu, doğrulanmadı"))}if(points.length)map.fitBounds(layer.getBounds(),{padding:[25,25],maxZoom:15});else map.setView(provinces[$("province").value]?.center??[40.8,30],10)}
+function drawMap(){if(!map||!layer||$("mapPanel").hidden)return;map.invalidateSize();layer.clearLayers();const points=selected.filter(r=>!demo&&!excluded(r)&&!suspect(r)&&Number.isFinite(r.lat)&&Number.isFinite(r.lon));for(const r of points){let marker=L.circleMarker([r.lat,r.lon],{radius:7,color:"#b45309",fillColor:"#d97706",fillOpacity:0.78}).addTo(layer);marker.bindPopup(node("div",r.name+" — kaynak konumu, doğrulanmadı"+(schoolHint(r)?" · "+hintLabels.school_pension_hint:"")))}if(points.length)map.fitBounds(layer.getBounds(),{padding:[25,25],maxZoom:15});else map.setView(provinces[$("province").value]?.center??[40.8,30],10)}
 window.addEventListener("resize",()=>{if(map&&!$("mapPanel").hidden)map.invalidateSize()});
 function mapStatus(message,retry){$("mapStatus").hidden=!message;$("mapMessage").textContent=message;$("mapRetry").hidden=!retry;$("mapRetry").onclick=retry||null}
 function openMap(){if(map||mapLoading)return;mapLoading=true;mapStatus("Harita yükleniyor…");try{if(!window.L)throw Error("Leaflet unavailable");$("map").textContent="";map=L.map("map");layer=L.featureGroup().addTo(map);tileLayer=L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'});let failed=false;tileLayer.on("loading",()=>{failed=false;mapStatus("")});tileLayer.on("tileerror",()=>{failed=true;mapStatus("Harita zemini yüklenemedi. Tesis işaretçileri ve liste kullanılabilir.",()=>tileLayer.redraw())});tileLayer.on("load",()=>{if(!failed)mapStatus("")});tileLayer.addTo(map);mapStatus("");drawMap()}catch(e){console.warn("Harita:",e);if(map)try{map.remove()}catch{}map=null;layer=null;tileLayer=null;$("map").textContent="";mapStatus("Harita başlatılamadı. Listeyi kullanabilir veya yeniden deneyebilirsiniz.",()=>{if(window.L)openMap();else location.reload()})}finally{mapLoading=false}}

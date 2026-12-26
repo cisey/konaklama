@@ -24,3 +24,5 @@ Türkiye'nin konaklama tesislerini ücretsiz ve rezervasyonsuz keşfetme rehberi
 [81 il otomasyon sözleşmesi](docs/AUTOMATION.md) · Ağsız kalite raporu: `python scripts/audit.py`. GitHub Actions aday verisini yayınlamaz; mevcut baz ile karşılaştırır ve rapor artefaktı üretir.
 
 Genişleme öncesi [uyumluluk denetimi ve Türkiye Atlası entegrasyon sınırları](docs/INTEGRATION_AUDIT.md).
+
+[26 Aralık bağımsız denetim düzeltme ve açık kaynak teyitleri](docs/AUDIT_FOLLOWUP_20261226.md). Ana dal ayrı; bu çalışma pilot tabanındadır.

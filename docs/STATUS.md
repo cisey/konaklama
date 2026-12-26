@@ -1,5 +1,9 @@
 # Durum — 23.12.2026
 
+## 26 Aralık 2026 — Denetim düzeltmeleri (aday)
+
+[K01–K09 durum tablosu ve kalan gerçek kaynak teyitleri](AUDIT_FOLLOWUP_20261226.md). 81 ham il dosyası ve gerçek kayıt üyeliği değişmedi; görünürlük/alias kararları, ilçe kaynağı, resmî sayfa hash doğrulaması ve tema rengi düzeltildi. Taslak inceleme; yayın ve fiziksel kabul ayrı.
+
 ## 26 Aralık 2026 — Atlas ailesi tasarım sistemi v1 (taslak)
 
 - Canlı `index.html` ve `style.css` SHA256 değerleri pilot-kocaeli-sakarya

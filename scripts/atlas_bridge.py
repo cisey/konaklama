@@ -57,10 +57,11 @@ def _bridge_validated(revision,docs,data_dir=ROOT/'data/osm',review_dir=ROOT/'da
                          'lat':None,'lon':None,'access_points':[],'route_eligible':False,
                          'source_url':r['source']['url'],'source_license':r['source']['license'],
                          'candidate_hotel_stars':None if q.get('type') else r['hotel_stars'],'civilian_access':r['civilian_access'],
+                         'duplicate_reasons':q.get('duplicate_reasons',[]),'review_hints':q.get('review_hints',[]),
                          'certificate_status':r['certificate_status']})
         parts.append({'province_code':code,'path':f'data/osm/{code}.json','sha256':hashlib.sha256(raw).hexdigest(),
                       'review_sha256':review_sha,'raw_count':len(d['records']),'candidate_count':len(rows),'records':rows})
-    return {'format':'konaklama-atlas-integration-candidates-v1','publication_approved':False,
+    return {'format':'konaklama-atlas-integration-candidates-v2','publication_approved':False,
             'quality_index_sha256':hashlib.sha256(quality_raw).hexdigest(),'source_repository':'cisey/konaklama','source_revision':revision,'license':'ODbL-1.0',
             'attribution':'© OpenStreetMap contributors','attribution_url':'https://www.openstreetmap.org/copyright',
             'summary':{'raw':total,'excluded':excluded,'candidates':total-excluded,'route_eligible':0},

@@ -4,6 +4,7 @@ from collections import Counter, defaultdict
 from adapters.osm import norm,SERVICE_TAGS,duplicate_ids,nearby_pairs
 from validate import ROOT, P, validate, timestamp, check_directory
 from candidate_paths import outside_data
+from editorial_rules import editorial_state,review_hints
 
 MISSING=('district','address','lat','phone','website','hotel_stars','certificate_status','last_verified')
 
@@ -30,6 +31,7 @@ def audit_documents(docs, baseline=None):
     has_baseline=baseline is not None
     baseline=baseline or {}
     baseline_owner={r["id"]:c for c,d in baseline.items() for r in d["records"]}
+    official_ids={r["id"] for c,p in P.items() if p.get("review_available") for r in json.loads((ROOT/"data/reviews"/f"{c}.json").read_text(encoding="utf-8"))["reviews"] if r["status"]=="not_lodging"}
     for code,doc in sorted(docs.items()):
         records=doc['records']; previous=baseline.get(code,{}).get('records',[])
         ids={r['id'] for r in records}; old={r['id'] for r in previous}
@@ -59,15 +61,20 @@ def audit_documents(docs, baseline=None):
         mismatched=[r['id'] for r in records if bool(r.get('duplicate_review'))!=(r['id'] in expected)]
         if mismatched: raise ValueError(f'{code}: duplicate flags do not match groups: {mismatched}')
         removed=sorted(old-ids)
-        changed=[];rounding=[];field_changes=[];losses=[]
+        changed=[];rounding=[];field_changes=[];losses=[];editorial_changes=[];name_review=[]
         old_records={r['id']:r for r in previous}
         for r in records:
+            if (hints:=review_hints(r)):name_review.append({'id':r['id'],'hints':hints})
             if r['id'] in old_records:
                 old_r=old_records[r['id']]
                 fields=[k for k in ('name','type','district','lat','lon') if r.get(k)!=old_r.get(k)]
+                before=editorial_state(old_r,r['id'] in official_ids);after=editorial_state(r,r['id'] in official_ids)
+                if before!=after:
+                    editorial_changes.append({'id':r['id'],'before':before,'after':after})
+                    fields.append('editorial_state')
                 # Changes in district confidence are real review exceptions even
                 # if the rounded distance-to-border field is unchanged.
-                for k in ('status','conflict','osm_declared_district'):
+                for k in ('status','conflict','osm_declared_district','osm_declared_source'):
                     if r['district_assignment'].get(k)!=old_r['district_assignment'].get(k):fields.append('district_assignment.'+k)
                 for field in TRACKED_FIELDS:
                     if r.get(field)!=old_r.get(field):
@@ -90,6 +97,8 @@ def audit_documents(docs, baseline=None):
         stats={'records':len(records),'missing':{k:sum(r.get(k) is None for r in records) for k in MISSING},'civilian_unknown':sum(r['civilian_access']=='unknown' for r in records),'types':dict(Counter(r['type'] for r in records)),'district_assignment':dict(Counter(r['district_assignment']['status'] for r in records)),'district_review':review,'same_name_district_groups':len(groups),'same_name_district_records':len(expected),'source_snapshot':doc.get('contact_source',{}).get('snapshot'),'retrieved_at':doc['retrieved_at'],'added_ids':sorted(ids-old) if has_baseline else [],'removed_ids':removed,'identity_field_changes':changed,'coordinate_rounding_only':rounding}
         stats['service_tag_counts']={key:dict(Counter(r.get('osm_services',{}).get(key) for r in records if key in r.get('osm_services',{}))) for key in SERVICE_TAGS}
         stats['field_changes']=field_changes
+        stats['editorial_changes']=editorial_changes
+        stats['name_review_hints']=name_review
         report['provinces'][code]=stats
         if losses:report['review_required'].append({'province':code,'reason':'source_field_loss','count':len(losses)})
         if code in baseline and timestamp(source_date(doc))<timestamp(source_date(baseline[code])):
@@ -129,6 +138,8 @@ def audit_documents(docs, baseline=None):
     for url,versions in extracts.items():
         if len(versions)>1:report['review_required'].append({'reason':'inconsistent_regional_snapshot','source':url})
     report['summary']={'provinces':len(docs),'records':sum(p['records'] for p in report['provinces'].values()),'district_review':sum(len(p['district_review']) for p in report['provinces'].values()),'duplicate_pairs':len(report['duplicate_candidates']),'review_required':len(report['review_required']),'coordinate_rounding_only':sum(len(p['coordinate_rounding_only']) for p in report['provinces'].values())}
+    report['summary']['editorial_changes']=sum(len(p['editorial_changes']) for p in report['provinces'].values())
+    report['summary']['name_review_hints']=sum(len(p['name_review_hints']) for p in report['provinces'].values())
     report['summary']['source_field_changes']=sum(len(p['field_changes']) for p in report['provinces'].values())
     report['summary']['added_ids']=sum(len(p['added_ids']) for p in report['provinces'].values())
     report['summary']['removed_ids']=sum(len(p['removed_ids']) for p in report['provinces'].values())
@@ -155,6 +166,7 @@ def review_markdown(report):
     lines+=['',f"Muhtemel mükerrer inceleme girdisi: {report['summary']['duplicate_pairs']}; sert inceleme engeli: {len(report['review_required'])}.",'','## İnceleme engelleri']
     lines += [f"- {x.get('province','Bölge')}: {x['reason']}" for x in report['review_required']] or ['- Yok; insan onayı yine gereklidir.']
     lines+=['',f"Yoğun konaklama kümeleri: {len(report.get('spatial_cluster_review',[]))}. (otomatik birleştirilmez)"]
+    lines+=['',f"Etkin tür/görünürlük/kanıt değişimi: {report['summary'].get('editorial_changes',0)}; isim inceleme işareti: {report['summary'].get('name_review_hints',0)}. Kimlik bazlı öncesi/sonrası ve gerekçeler JSON raporundadır."]
     if report.get('extraction_counts') is not None:lines+=['','## Çıkarım metrikleri',*[f'- {k}: {v}' for k,v in sorted(report['extraction_counts'].items())]]
     lines+=['','## Aday dosya SHA-256']
     lines += [f'- {c}.json: `{h}`' for c,h in report.get('candidate_sha256',{}).items()]
