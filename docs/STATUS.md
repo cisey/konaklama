@@ -1,5 +1,9 @@
 # Durum — 23.12.2026
 
+## 29 Aralık 2026 — Aktif filtre etiketleri
+
+- Kullanıcı onaylı taslak: il değişmeden ilçe, tür, yıldız, hizmet, arama ve inceleme seçimi görünür ve ayrı kaldırılabilir. Sıfırla yalnız bu filtreleri sıfırlar, liste/harita mevcut çizim yolunu kullanır. Tema değişkenleri ve mobil dokunma alanı korunur; veri ve favoriler değiştirilmedi. Test: JS sözdizimi, hedefli Chromium UI smoke CI adımları.
+
 ## 26 Aralık 2026 — Denetim düzeltmeleri (aday)
 
 [K01–K09 durum tablosu ve kalan gerçek kaynak teyitleri](AUDIT_FOLLOWUP_20261226.md). 81 ham il dosyası ve gerçek kayıt üyeliği değişmedi; görünürlük/alias kararları, ilçe kaynağı, resmî sayfa hash doğrulaması ve tema rengi düzeltildi. Taslak inceleme; yayın ve fiziksel kabul ayrı.
