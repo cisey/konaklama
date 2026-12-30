@@ -7,8 +7,16 @@ const {normal}=require('./visible-records.cjs');const count=normal('41').length;
  try{
   const ctx=await b.newContext({viewport:{width:1280,height:900}});
   await ctx.route('https://tile.openstreetmap.org/**',r=>r.abort());
+  await ctx.addInitScript(()=>{if(!localStorage.getItem('tema')){localStorage.setItem('tema','light');localStorage.setItem('konaklama:theme',JSON.stringify('dark'))}});
   const p=await ctx.newPage(),q=await ctx.newPage(),errors=[];
   for(const page of [p,q]){page.on('pageerror',e=>errors.push(e.message));await page.goto(base);await page.locator('#count').getByText(count+' OSM kaydı',{exact:true}).waitFor()}
+  assert.equal(await p.locator('html').getAttribute('data-theme'),'light');
+  await p.click('#theme');await q.waitForFunction(()=>document.documentElement.dataset.theme==='dark');
+  assert.equal(await p.evaluate(()=>localStorage.getItem('tema')),'dark');
+  const official=await ctx.newPage();await official.goto(base+'resmi-konaklama.html');
+  assert.equal(await official.locator('html').getAttribute('data-theme'),'dark');
+  await official.click('#theme');await p.waitForFunction(()=>document.documentElement.dataset.theme==='light');
+  await q.waitForFunction(()=>document.documentElement.dataset.theme==='light');await official.close();
   await p.selectOption('#type','ogretmenevi');
   assert.equal(await p.locator('#teacherLinks').getByRole('link',{name:'MEB öğretmenevi listesi ↗'}).getAttribute('href'),'https://dhgm.meb.gov.tr/edestek/ogretmenevi/ogretmenevi_liste.aspx');
   assert.equal(await p.locator('#teacherLinks').getByRole('link',{name:'Bağımsız rehber ↗'}).getAttribute('href'),'https://ogretmenevine.com/sehir/kocaeli');
