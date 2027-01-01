@@ -3,7 +3,7 @@ const {chromium}=require("playwright"),assert=require("node:assert/strict"),fs=r
 const {raw,normal,quality}=require("./visible-records.cjs");
 const root=path.resolve(__dirname,".."),host="https://konaklama.test/";
 const allowed=new Map();
-for(const file of ["index.html","resmi-konaklama.html","app.js","official.js","release.js","style.css","vendor/leaflet/leaflet.css","vendor/leaflet/leaflet.js","data/provinces.json","data/official-links.json","data/quality-index.json","data/favorite-retirements.json","data/reviews/41.json","data/osm/41.json","data/osm/03.json","data/osm/59.json"])allowed.set(file,fs.readFileSync(path.join(root,file)));
+for(const file of ["legacy-index.html","resmi-konaklama.html","app.js","official.js","release.js","style.css","vendor/leaflet/leaflet.css","vendor/leaflet/leaflet.js","data/provinces.json","data/official-links.json","data/quality-index.json","data/favorite-retirements.json","data/reviews/41.json","data/osm/41.json","data/osm/03.json","data/osm/59.json"])allowed.set(file,fs.readFileSync(path.join(root,file)));
 const manifest={git_revision:"a".repeat(40),sha256:Object.fromEntries([...allowed].map(([f,b])=>[f,crypto.createHash("sha256").update(b).digest("hex")]))};
 function contentType(f){return f.endsWith(".html")?"text/html; charset=utf-8":f.endsWith(".js")?"application/javascript; charset=utf-8":f.endsWith(".css")?"text/css; charset=utf-8":f.endsWith(".json")?"application/json; charset=utf-8":"application/octet-stream"}
 (async()=>{const browser=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_PATH||undefined});try{
@@ -12,7 +12,7 @@ function contentType(f){return f.endsWith(".html")?"text/html; charset=utf-8":f.
   let poison=null,dropManifest=false,retirementFixture=null;
   await ctx.route("**/*",async route=>{
    const url=new URL(route.request().url());if(url.origin!=="https://konaklama.test")return route.abort();
-   const f=url.pathname.slice(1)||"index.html";
+   const f=url.pathname.slice(1)||"legacy-index.html";
    if(f==="release.json")return dropManifest?route.fulfill({status:404,body:""}):route.fulfill({json:{...manifest,sha256:{...manifest.sha256,...(retirementFixture?{"data/favorite-retirements.json":crypto.createHash("sha256").update(retirementFixture).digest("hex")}:{})}}});
    let b=allowed.get(f);if(!b)return route.fulfill({status:404,body:""});
    if(f==="data/favorite-retirements.json"&&retirementFixture)b=retirementFixture;
@@ -29,12 +29,12 @@ function contentType(f){return f.endsWith(".html")?"text/html; charset=utf-8":f.
   }
   for(const f of ["data/provinces.json","data/official-links.json"]){
    poison=f;
-   for(const endpoint of ["resmi-konaklama.html","index.html"]){
+   for(const endpoint of ["resmi-konaklama.html","legacy-index.html"]){
     await p.goto(host+endpoint);await p.getByText(/Yayın dosyaları.*doğrulanamadı/).first().waitFor();assert.equal(await p.locator(".card").count(),0);
    }
   }
   poison=null;dropManifest=true;await p.goto(host+"resmi-konaklama.html");await p.getByText(/Yayın dosyaları.*doğrulanamadı/).waitFor();assert.equal(await p.locator(".card").count(),0);
-  dropManifest=false;await p.goto(host+"index.html");await p.getByText(normal("41").length+" OSM kaydı",{exact:true}).waitFor();
+  dropManifest=false;await p.goto(host+"legacy-index.html");await p.getByText(normal("41").length+" OSM kaydı",{exact:true}).waitFor();
   await p.selectOption("#province","03");await p.getByText(normal("03").length+" OSM kaydı",{exact:true}).waitFor();
   const school=normal("03").find(r=>quality["03"][r.id]?.review_hints?.includes("school_pension_hint"));
   assert.ok(school);await p.fill("#search",school.name);const card=p.locator(".card").filter({has:p.getByRole("heading",{name:school.name,exact:true})}).first();await card.waitFor();

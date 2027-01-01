@@ -9,7 +9,7 @@ const {normal}=require('./visible-records.cjs');const count=normal('41').length;
   await ctx.route('https://tile.openstreetmap.org/**',r=>r.abort());
   await ctx.addInitScript(()=>{if(!localStorage.getItem('tema')){localStorage.setItem('tema','light');localStorage.setItem('konaklama:theme',JSON.stringify('dark'))}});
   const p=await ctx.newPage(),q=await ctx.newPage(),errors=[];
-  for(const page of [p,q]){page.on('pageerror',e=>errors.push(e.message));await page.goto(base);await page.locator('#count').getByText(count+' OSM kaydı',{exact:true}).waitFor()}
+  for(const page of [p,q]){page.on('pageerror',e=>errors.push(e.message));await page.goto(base+'legacy-index.html');await page.locator('#count').getByText(count+' OSM kaydı',{exact:true}).waitFor()}
   assert.equal(await p.locator('html').getAttribute('data-theme'),'light');
   await p.click('#theme');await q.waitForFunction(()=>document.documentElement.dataset.theme==='dark');
   assert.equal(await p.evaluate(()=>localStorage.getItem('tema')),'dark');

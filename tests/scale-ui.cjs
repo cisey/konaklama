@@ -13,7 +13,7 @@ const records=normal(code);
     await ctx.route("https://tile.openstreetmap.org/**", route => route.abort());
     const page = await ctx.newPage(), errors = [];
     page.on("pageerror", error => errors.push(error.message));
-    await page.goto("http://127.0.0.1:8000/");
+    await page.goto("http://127.0.0.1:8000/legacy-index.html");
     await page.locator("#count").getByText(normal("41").length+" OSM kaydı",{exact:true}).waitFor();
     let start = performance.now();
     await page.selectOption("#province",code);

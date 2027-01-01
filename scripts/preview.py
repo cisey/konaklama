@@ -1,7 +1,7 @@
 """Create a portable, standalone preview using the exact app and pilot JSON."""
 import pathlib,json,sys,base64,re,hashlib
 root=pathlib.Path(__file__).resolve().parents[1]
-html=(root/'index.html').read_text()
+html=(root/'legacy-index.html').read_text()
 # The data and app are bundled atomically; validate raw OSM bytes against
 # the exact review index before embedding the parsed objects.
 data={}

@@ -3,7 +3,7 @@ const {quality,raw,normal,flagged}=require('./visible-records.cjs');const kCount
 (async()=>{const b=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_PATH||undefined});try{
 const p=await b.newPage({viewport:{width:390,height:844}});
 await p.route('https://tile.openstreetmap.org/**',r=>r.abort());
-await p.goto('http://127.0.0.1:8000/');
+await p.goto('http://127.0.0.1:8000/legacy-index.html');
 await p.locator('#count').getByText(kCount+' OSM kaydı',{exact:true}).waitFor();
 await p.selectOption('#province','07');
 const reviewRows=flagged('07');
