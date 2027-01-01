@@ -48,7 +48,9 @@ const server=http.createServer((req,res)=>{
     assert.ok(m.titleRight<=m.provinceLeft+1&&m.titleScroll<=m.titleWidth+1,'Header overflow '+JSON.stringify(m));
     assert.ok(m.overflow<=1&&m.badges.every(([scroll,client])=>scroll<=client+1),'Card overflow '+JSON.stringify(m));
     if(width===1366)assert.equal(m.cols.split(' ').length,2);
-    assert.equal(await page.locator('.record-kind-label').first().isVisible(),false);
+    assert.equal(await page.locator('.record-kind-label').first().isVisible(),true);
+    assert.equal(await page.locator('.record-kind-label').first().innerText(),'Pansiyon');
+    if(width!==1366)assert.equal(await page.locator('.record-map').first().evaluate(x=>getComputedStyle(x,'::before').content),'"↗"');
     await page.locator('#menu-open').click();
     assert.deepEqual(await page.locator('.drawer-atlases a').evaluateAll(a=>a.map(x=>x.getAttribute('href'))),['https://cisey.github.io/turkiye-atlasi/','https://cisey.github.io/gezi/','https://cisey.github.io/yemek/','https://cisey.github.io/akaryakit-sarj/']);
     await page.locator('#menu-close').click();
