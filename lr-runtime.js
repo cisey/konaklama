@@ -1357,7 +1357,7 @@ function show(){
   if(journeyMode&&routeLines&&!onlyFavorites&&Number.isFinite(r.lat)&&Number.isFinite(r.lon)){
    const pin=el('button','Haritada göster','record-map');pin.type='button';pin.onclick=async()=>{if(!desktopJourney())journeyStreetMobileOpen=true;await revealStreet();if(!streetReady)return;const p=[r.lat,r.lon];streetMap.setView(p,Math.max(13,streetMap.getZoom()),{animate:false});streetPlaces.eachLayer(marker=>{if(marker.options.atlasRow===r)marker.openPopup()});if(innerWidth<1200)$('street-panel').scrollIntoView({block:'nearest'})};actions.append(pin);
   }
-  if(buttons.childNodes.length)actions.append(buttons);card.append(badge,info,actions);$('cards').append(card);
+  if(buttons.childNodes.length){if(privateLodging&&r.k==='konaklama')actions.prepend(buttons);else actions.append(buttons)}card.append(badge,info,actions);$('cards').append(card);
  }
  if(!f.length&&rows.length)$('cards').append(el('p',foodStop?'Uygun yemek molası yok. Yemek veya Tümü atlasını ve rota üzerindeki illeri seç.':'Eşleşen kayıt yok.'));
  $('summary').textContent=f.length.toLocaleString('tr-TR')+' / '+rows.length.toLocaleString('tr-TR')+' kayıt'+(privateLodging?' · Konumlar doğrulanmadı':'')+(!journeyMode&&!onlyFavorites&&$('quality-sort').value==='best-food'?' · En İyi 10':'')+(onlyFavorites?' · Favoriler':'')+(foodStop?' · Yemek molası' :journeyMode&&routeLines&&!onlyFavorites?' · Rota yakınında':'');$('exit-favorites').hidden=!onlyFavorites;
