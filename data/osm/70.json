@@ -1,0 +1,644 @@
+{
+  "schema_version": 1,
+  "province_code": "70",
+  "province": "Karaman",
+  "dataset": "osm",
+  "district_source": {
+    "provider": "topografya-osm",
+    "version": "v2026.10.0",
+    "license": "ODbL-1.0",
+    "url": "https://github.com/topografya/veri/blob/v2026.10.0/sinirlar/ilce/70.topo.json"
+  },
+  "retrieved_at": "2026-12-23T03:02:50Z",
+  "contact_source": {
+    "provider": "osm-france-extract",
+    "url": "https://download.openstreetmap.fr/extracts/europe/turkey/central_anatolia.osm.pbf",
+    "license": "ODbL-1.0",
+    "snapshot": "2026-12-23T03:02:50Z"
+  },
+  "extraction_source": {
+    "provider": "osm-france-extract",
+    "url": "https://download.openstreetmap.fr/extracts/europe/turkey/central_anatolia.osm.pbf",
+    "license": "ODbL-1.0",
+    "snapshot": "2026-12-23T03:02:50Z",
+    "pbf_md5": "d0c168d8febe4cfc027202ecebe9e09e",
+    "geometry": "node_or_complete_bbox_center"
+  },
+  "records": [
+    {
+      "id": "osm:node:1935208585",
+      "name": "Grand Mesut Hotel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": 5,
+      "hotel_stars_source": "osm:stars",
+      "province": "Karaman",
+      "district": "Merkez",
+      "address": null,
+      "lat": 37.1866254,
+      "lon": 33.1794837,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/1935208585",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 10493.0,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:2423152159",
+      "name": "Emirma Park Alanı",
+      "type": "kamp",
+      "osm_tourism": "camp_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Karaman",
+      "district": "Merkez",
+      "address": null,
+      "lat": 37.1576194,
+      "lon": 32.9832145,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/2423152159",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1394.1,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:6860511686",
+      "name": "Kızılay Öğrenci Yurdu",
+      "type": "yurt",
+      "osm_tourism": "hostel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Karaman",
+      "district": "Merkez",
+      "address": null,
+      "lat": 37.1867322,
+      "lon": 33.2284075,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/6860511686",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 14561.0,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:6860515887",
+      "name": "Hamidiye kız yurdu",
+      "type": "hostel",
+      "osm_tourism": "hostel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Karaman",
+      "district": "Merkez",
+      "address": null,
+      "lat": 37.1871624,
+      "lon": 33.22982,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/6860515887",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 14667.1,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:6937243785",
+      "name": "Cedit Öğrenci Yurdu",
+      "type": "yurt",
+      "osm_tourism": "guest_house",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Karaman",
+      "district": "Merkez",
+      "address": null,
+      "lat": 37.1868163,
+      "lon": 33.2271938,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/6937243785",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 14455.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:7883373737",
+      "name": "Karaman Kent Otel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Karaman",
+      "district": "Merkez",
+      "address": null,
+      "lat": 37.1845751,
+      "lon": 33.2192857,
+      "location_status": "source_unverified",
+      "phone": "+903382124949",
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/7883373737",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [
+          "phone"
+        ],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 13865.1,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:7883401443",
+      "name": "Aydoğdu Otel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Karaman",
+      "district": "Merkez",
+      "address": null,
+      "lat": 37.1826798,
+      "lon": 33.2208846,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/7883401443",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 14068.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:9961088743",
+      "name": "GRAND KARAMAN OTEL &SUPA",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Karaman",
+      "district": "Merkez",
+      "address": null,
+      "lat": 37.1870371,
+      "lon": 33.1788158,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/9961088743",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 10420.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:101356437",
+      "name": "Selcuklu Hotel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Karaman",
+      "district": "Ermenek",
+      "address": "Keleşoğlu Cad., 37",
+      "lat": 36.6282093,
+      "lon": 32.9042534,
+      "location_status": "source_unverified",
+      "phone": "+903387164080",
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/101356437",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [
+          "addr:street",
+          "addr:housenumber"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 10713.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:1187667456",
+      "name": "Konerkon Otel Plaza",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Karaman",
+      "district": "Ermenek",
+      "address": null,
+      "lat": 36.6392108,
+      "lon": 32.8883894,
+      "location_status": "source_unverified",
+      "phone": "+903324040137",
+      "website": "https://www.konerkonhotel.com/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1187667456",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 10719.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:1302825912",
+      "name": "Demosan Hotel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Karaman",
+      "district": "Merkez",
+      "address": null,
+      "lat": 37.1767039,
+      "lon": 33.2259046,
+      "location_status": "source_unverified",
+      "phone": "+903382137000",
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1302825912",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [
+          "phone"
+        ],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 14717.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:309899657",
+      "name": "Osmanlı Prestij Otel (***)",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Karaman",
+      "district": "Merkez",
+      "address": null,
+      "lat": 37.158261,
+      "lon": 33.2587466,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/309899657",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 18196.1,
+        "osm_declared_district": "Merkez",
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:386119420",
+      "name": "Uygulama Oteli",
+      "type": "pansiyon",
+      "osm_tourism": "guest_house",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Karaman",
+      "district": "Merkez",
+      "address": null,
+      "lat": 37.1797827,
+      "lon": 33.2462657,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/386119420",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 16303.8,
+        "osm_declared_district": "Merkez",
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:386168214",
+      "name": "Öğretmenevi",
+      "type": "ogretmenevi",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Karaman",
+      "district": "Merkez",
+      "address": null,
+      "lat": 37.1860719,
+      "lon": 33.2193455,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/386168214",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 13817.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    }
+  ]
+}

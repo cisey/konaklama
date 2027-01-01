@@ -1,0 +1,743 @@
+{
+  "schema_version": 1,
+  "province_code": "30",
+  "province": "Hakkâri",
+  "dataset": "osm",
+  "district_source": {
+    "provider": "topografya-osm",
+    "version": "v2026.10.0",
+    "license": "ODbL-1.0",
+    "url": "https://github.com/topografya/veri/blob/v2026.10.0/sinirlar/ilce/30.topo.json"
+  },
+  "retrieved_at": "2026-12-23T03:02:50Z",
+  "contact_source": {
+    "provider": "osm-france-extract",
+    "url": "https://download.openstreetmap.fr/extracts/europe/turkey/eastern_anatolia.osm.pbf",
+    "license": "ODbL-1.0",
+    "snapshot": "2026-12-23T03:02:50Z"
+  },
+  "extraction_source": {
+    "provider": "osm-france-extract",
+    "url": "https://download.openstreetmap.fr/extracts/europe/turkey/eastern_anatolia.osm.pbf",
+    "license": "ODbL-1.0",
+    "snapshot": "2026-12-23T03:02:50Z",
+    "pbf_md5": "dc86f07ea21639ffc1e05904f37426be",
+    "geometry": "node_or_complete_bbox_center"
+  },
+  "records": [
+    {
+      "id": "osm:node:10810641499",
+      "name": "Avazem",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Hakkâri",
+      "district": "Yüksekova",
+      "address": null,
+      "lat": 37.5720043,
+      "lon": 44.2842671,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/10810641499",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 18585.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:11780296356",
+      "name": "Dilekli Kampı",
+      "type": "kamp",
+      "osm_tourism": "camp_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Hakkâri",
+      "district": "Yüksekova",
+      "address": null,
+      "lat": 37.5357908,
+      "lon": 44.2472881,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/11780296356",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 17468.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:14133559501",
+      "name": "Hakkâri Camping",
+      "type": "kamp",
+      "osm_tourism": "camp_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Hakkâri",
+      "district": "Merkez",
+      "address": null,
+      "lat": 37.5640308,
+      "lon": 43.7160121,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/14133559501",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 18537.7,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:4808321324",
+      "name": "Hotel Oslo",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Hakkâri",
+      "district": "Yüksekova",
+      "address": "Cengiz Topel Caddesi, 30300",
+      "lat": 37.5712361,
+      "lon": 44.2829992,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/4808321324",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [
+          "addr:street",
+          "addr:postcode"
+        ],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 18627.1,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": true
+    },
+    {
+      "id": "osm:node:4809108425",
+      "name": "Otel Esen",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Hakkâri",
+      "district": "Yüksekova",
+      "address": "Cengiz Topel Caddesi",
+      "lat": 37.5709966,
+      "lon": 44.2833402,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/4809108425",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [
+          "addr:street"
+        ],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 18662.1,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:4809108426",
+      "name": "Zafer Otel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Hakkâri",
+      "district": "Yüksekova",
+      "address": "Cengiz Topel Caddesi, 30300",
+      "lat": 37.5718797,
+      "lon": 44.2817354,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/4809108426",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [
+          "addr:street",
+          "addr:postcode"
+        ],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 18522.7,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:4809108523",
+      "name": "Otel Ova",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Hakkâri",
+      "district": "Yüksekova",
+      "address": "Cengiz Topel Caddesi",
+      "lat": 37.5700406,
+      "lon": 44.2840522,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/4809108523",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [
+          "addr:street"
+        ],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 18782.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:4857136621",
+      "name": "Hotel 2000",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Hakkâri",
+      "district": "Yüksekova",
+      "address": "Cengiz Topel Caddesi, 30300",
+      "lat": 37.5712731,
+      "lon": 44.2825274,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/4857136621",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [
+          "addr:street",
+          "addr:postcode"
+        ],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 18609.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:4888628423",
+      "name": "Otel Arslan",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Hakkâri",
+      "district": "Yüksekova",
+      "address": "Cengiz Topel Caddesi, 30300",
+      "lat": 37.5709717,
+      "lon": 44.2833146,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/4888628423",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [
+          "addr:street",
+          "addr:postcode"
+        ],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 18664.0,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:6605419197",
+      "name": "abdullah kocali",
+      "type": "karavan",
+      "osm_tourism": "caravan_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Hakkâri",
+      "district": "Yüksekova",
+      "address": null,
+      "lat": 37.4806467,
+      "lon": 44.3023733,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/6605419197",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 10322.8,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:1071596603",
+      "name": "Şen Otel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Hakkâri",
+      "district": "Merkez",
+      "address": "Gazi",
+      "lat": 37.5784918,
+      "lon": 43.7340866,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1071596603",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood"
+        ],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {
+        "internet_access": "yes"
+      },
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 16317.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:1208983591",
+      "name": "DoubleTree by Hilton Yüksekova",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Hakkâri",
+      "district": "Yüksekova",
+      "address": null,
+      "lat": 37.5661638,
+      "lon": 44.2609319,
+      "location_status": "source_unverified",
+      "phone": "+904382165555",
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1208983591",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [
+          "phone"
+        ],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 18609.9,
+        "osm_declared_district": "Yüksekova",
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:273541313",
+      "name": "Vali Orhan Isin Hoteli",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Hakkâri",
+      "district": "Şemdinli",
+      "address": null,
+      "lat": 37.3058592,
+      "lon": 44.5747967,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/273541313",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 11479.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:430617700",
+      "name": "Yüksekova Öğretmen Evi",
+      "type": "ogretmenevi",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Hakkâri",
+      "district": "Yüksekova",
+      "address": null,
+      "lat": 37.570675,
+      "lon": 44.2814137,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/430617700",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 18639.0,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:431256264",
+      "name": "Hotel Oslo",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Hakkâri",
+      "district": "Yüksekova",
+      "address": "Yeşildere, Cengiz Topel Caddesi, 30300",
+      "lat": 37.5712819,
+      "lon": 44.2832619,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/431256264",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:postcode"
+        ],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 18630.1,
+        "osm_declared_district": "Yüksekova",
+        "conflict": false
+      },
+      "duplicate_review": true
+    },
+    {
+      "id": "osm:way:491424956",
+      "name": "Hotel Grand Yılmaz",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Hakkâri",
+      "district": "Yüksekova",
+      "address": null,
+      "lat": 37.569582,
+      "lon": 44.2852106,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/491424956",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 18865.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    }
+  ]
+}

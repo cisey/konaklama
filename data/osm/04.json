@@ -1,0 +1,1132 @@
+{
+  "schema_version": 1,
+  "province_code": "04",
+  "province": "Ağrı",
+  "dataset": "osm",
+  "district_source": {
+    "provider": "topografya-osm",
+    "version": "v2026.10.0",
+    "license": "ODbL-1.0",
+    "url": "https://github.com/topografya/veri/blob/v2026.10.0/sinirlar/ilce/04.topo.json"
+  },
+  "retrieved_at": "2026-12-23T03:02:50Z",
+  "contact_source": {
+    "provider": "osm-france-extract",
+    "url": "https://download.openstreetmap.fr/extracts/europe/turkey/eastern_anatolia.osm.pbf",
+    "license": "ODbL-1.0",
+    "snapshot": "2026-12-23T03:02:50Z"
+  },
+  "extraction_source": {
+    "provider": "osm-france-extract",
+    "url": "https://download.openstreetmap.fr/extracts/europe/turkey/eastern_anatolia.osm.pbf",
+    "license": "ODbL-1.0",
+    "snapshot": "2026-12-23T03:02:50Z",
+    "pbf_md5": "dc86f07ea21639ffc1e05904f37426be",
+    "geometry": "node_or_complete_bbox_center"
+  },
+  "records": [
+    {
+      "id": "osm:node:10233385709",
+      "name": "Tutak Kıvılcım Apart & Otel",
+      "type": "apart",
+      "osm_tourism": "apartment",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Ağrı",
+      "district": "Tutak",
+      "address": null,
+      "lat": 39.5412159,
+      "lon": 42.766072,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/10233385709",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 13689.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:10233385712",
+      "name": "Sadıkoğlu apart otel",
+      "type": "apart",
+      "osm_tourism": "apartment",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Ağrı",
+      "district": "Tutak",
+      "address": null,
+      "lat": 39.5410393,
+      "lon": 42.7673806,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/10233385712",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 13575.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:14078811202",
+      "name": "Ararat Travel Agency Camp",
+      "type": "kamp",
+      "osm_tourism": "camp_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Ağrı",
+      "district": "Doğubayazıt",
+      "address": null,
+      "lat": 39.6797949,
+      "lon": 44.2628727,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/14078811202",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1294.1,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:14125360742",
+      "name": "Dogus Hotel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Ağrı",
+      "district": "Doğubayazıt",
+      "address": "Belediye Cad., 100",
+      "lat": 39.5450403,
+      "lon": 44.0844833,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": "https://www.dogushotel.net",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/14125360742",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [
+          "addr:street",
+          "addr:housenumber"
+        ],
+        "phone": [],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_services": {
+        "internet_access": "wlan"
+      },
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 14715.2,
+        "osm_declared_district": "Doğubayazıt",
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:2993910409",
+      "name": "Sim-er Hotel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Ağrı",
+      "district": "Doğubayazıt",
+      "address": null,
+      "lat": 39.5567489,
+      "lon": 44.1372283,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/2993910409",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 16355.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:3026986400",
+      "name": "Şahin Otel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": 3,
+      "hotel_stars_source": "osm:stars",
+      "province": "Ağrı",
+      "district": "Merkez",
+      "address": "KAĞIZMAN CAD NO:32/D, 04100",
+      "lat": 39.7219843,
+      "lon": 43.0510371,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/3026986400",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 7241.6,
+        "osm_declared_district": "Merkez",
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:3767403514",
+      "name": "Tehran Boutique",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Ağrı",
+      "district": "Doğubayazıt",
+      "address": null,
+      "lat": 39.5459952,
+      "lon": 44.0811502,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/3767403514",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 14801.8,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:3784821016",
+      "name": "Noah camping",
+      "type": "karavan",
+      "osm_tourism": "caravan_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Ağrı",
+      "district": "Doğubayazıt",
+      "address": null,
+      "lat": 39.5206608,
+      "lon": 44.1261351,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/3784821016",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {
+        "internet_access": "wlan"
+      },
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 12254.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:3800957226",
+      "name": "Büyük Ağrı Oteli",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Ağrı",
+      "district": "Merkez",
+      "address": null,
+      "lat": 39.7192016,
+      "lon": 43.0514374,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/3800957226",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 6941.1,
+        "osm_declared_district": "Merkez",
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:4179579789",
+      "name": "Hotel Acar",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Ağrı",
+      "district": "Merkez",
+      "address": null,
+      "lat": 39.7192542,
+      "lon": 43.0509822,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/4179579789",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 6941.7,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:4349336589",
+      "name": "Yayla Palas",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Ağrı",
+      "district": "Doğubayazıt",
+      "address": null,
+      "lat": 39.5465256,
+      "lon": 44.0822951,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/4349336589",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 14866.1,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:4359713299",
+      "name": "derya",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Ağrı",
+      "district": "Doğubayazıt",
+      "address": "Kale Sk.",
+      "lat": 39.5473468,
+      "lon": 44.0800814,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/4359713299",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [
+          "addr:street"
+        ],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {
+        "internet_access": "wlan"
+      },
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 14946.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:4590664089",
+      "name": "Öğretmen evi",
+      "type": "ogretmenevi",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Ağrı",
+      "district": "Eleşkirt",
+      "address": null,
+      "lat": 39.7987509,
+      "lon": 42.6803552,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/4590664089",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {
+        "internet_access": "wlan"
+      },
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 12279.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:4882933299",
+      "name": "Lalezar Camping",
+      "type": "kamp",
+      "osm_tourism": "camp_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Ağrı",
+      "district": "Doğubayazıt",
+      "address": null,
+      "lat": 39.5298196,
+      "lon": 44.108478,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/4882933299",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 13046.1,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:4990212921",
+      "name": "Ishak Paşa hotel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Ağrı",
+      "district": "Doğubayazıt",
+      "address": null,
+      "lat": 39.5470219,
+      "lon": 44.0811722,
+      "location_status": "source_unverified",
+      "phone": "+904723127036",
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/4990212921",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [
+          "phone"
+        ],
+        "website": []
+      },
+      "osm_services": {
+        "internet_access": "wlan"
+      },
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 14915.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:5217716423",
+      "name": "Otel Dogan",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Ağrı",
+      "district": "Diyadin",
+      "address": null,
+      "lat": 39.5397916,
+      "lon": 43.6729372,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/5217716423",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {
+        "internet_access": "wlan"
+      },
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 7578.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:6067987388",
+      "name": "Hotel Ararat",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Ağrı",
+      "district": "Doğubayazıt",
+      "address": null,
+      "lat": 39.5445868,
+      "lon": 44.084046,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/6067987388",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 14662.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:6620968341",
+      "name": "Ogretmengvi",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Ağrı",
+      "district": "Tutak",
+      "address": null,
+      "lat": 39.5389012,
+      "lon": 42.7718714,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/6620968341",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 13156.8,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:6634963857",
+      "name": "Ertur Hotel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Ağrı",
+      "district": "Doğubayazıt",
+      "address": null,
+      "lat": 39.5519733,
+      "lon": 44.0608984,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/6634963857",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 15467.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:7010470507",
+      "name": "Ağrı Öğretmenevi",
+      "type": "ogretmenevi",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Ağrı",
+      "district": "Merkez",
+      "address": null,
+      "lat": 39.7195885,
+      "lon": 43.0505293,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/7010470507",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 6973.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:8329475744",
+      "name": "Hüseyin Kampı",
+      "type": "kamp",
+      "osm_tourism": "camp_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Ağrı",
+      "district": "Doğubayazıt",
+      "address": null,
+      "lat": 39.679797,
+      "lon": 44.2601201,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/8329475744",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1440.1,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:841907550",
+      "name": "Basecamp",
+      "type": "kamp",
+      "osm_tourism": "camp_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Ağrı",
+      "district": "Doğubayazıt",
+      "address": null,
+      "lat": 39.6798297,
+      "lon": 44.266692,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/841907550",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 1088.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:9537095529",
+      "name": "Murat Camping & Restaurant",
+      "type": "kamp",
+      "osm_tourism": "camp_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Ağrı",
+      "district": "Doğubayazıt",
+      "address": null,
+      "lat": 39.5165031,
+      "lon": 44.1249104,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/9537095529",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 11782.8,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:9923879718",
+      "name": "ARK hostel",
+      "type": "hostel",
+      "osm_tourism": "hostel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Ağrı",
+      "district": "Doğubayazıt",
+      "address": null,
+      "lat": 39.5379059,
+      "lon": 44.0991695,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": "http://thearkhostel.com",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/9923879718",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_services": {
+        "internet_access": "wlan"
+      },
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 13904.1,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:1191309628",
+      "name": "Zeki Guide's Camp 1",
+      "type": "kamp",
+      "osm_tourism": "camp_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Ağrı",
+      "district": "Doğubayazıt",
+      "address": null,
+      "lat": 39.6762191,
+      "lon": 44.2772253,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/1191309628",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 842.5,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    }
+  ]
+}

@@ -1,0 +1,966 @@
+{
+  "schema_version": 1,
+  "province_code": "02",
+  "province": "Adıyaman",
+  "dataset": "osm",
+  "district_source": {
+    "provider": "topografya-osm",
+    "version": "v2026.10.0",
+    "license": "ODbL-1.0",
+    "url": "https://github.com/topografya/veri/blob/v2026.10.0/sinirlar/ilce/02.topo.json"
+  },
+  "retrieved_at": "2026-12-21T02:51:21Z",
+  "contact_source": {
+    "provider": "osm-france-extract",
+    "url": "https://download.openstreetmap.fr/extracts/europe/turkey/southeastern_anatolia.osm.pbf",
+    "license": "ODbL-1.0",
+    "snapshot": "2026-12-21T02:51:21Z"
+  },
+  "extraction_source": {
+    "provider": "osm-france-extract",
+    "url": "https://download.openstreetmap.fr/extracts/europe/turkey/southeastern_anatolia.osm.pbf",
+    "license": "ODbL-1.0",
+    "snapshot": "2026-12-21T02:51:21Z",
+    "pbf_md5": "b101df6d17dd7f103b7ba5968fd0386c",
+    "geometry": "node_or_complete_bbox_center"
+  },
+  "records": [
+    {
+      "id": "osm:node:10235759509",
+      "name": "Nemrut Dağı işik",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Adıyaman",
+      "district": "Kâhta",
+      "address": "Nemrut dağı yolu",
+      "lat": 37.9297814,
+      "lon": 38.7852411,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/10235759509",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [
+          "addr:street"
+        ],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {
+        "internet_access": "wlan"
+      },
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 672.2,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:12182161588",
+      "name": "Dort darf man nicht mehr übernachten!!",
+      "type": "kamp",
+      "osm_tourism": "camp_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Adıyaman",
+      "district": "Kâhta",
+      "address": null,
+      "lat": 37.9766446,
+      "lon": 38.7381371,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/12182161588",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 614.8,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:12812262701",
+      "name": "White star",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Adıyaman",
+      "district": "Merkez",
+      "address": null,
+      "lat": 37.7632984,
+      "lon": 38.3016825,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/12812262701",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 16641.0,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:14232447723",
+      "name": "Işik Pansion",
+      "type": "pansiyon",
+      "osm_tourism": "guest_house",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Adıyaman",
+      "district": "Kâhta",
+      "address": null,
+      "lat": 37.9282203,
+      "lon": 38.7886359,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/14232447723",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 585.6,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:3114874777",
+      "name": "Kervanserai Hotel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Adıyaman",
+      "district": "Kâhta",
+      "address": null,
+      "lat": 37.9399085,
+      "lon": 38.760572,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/3114874777",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 2114.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:3254418465",
+      "name": "Camping Damlacık",
+      "type": "kamp",
+      "osm_tourism": "camp_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Adıyaman",
+      "district": "Kâhta",
+      "address": null,
+      "lat": 37.9171837,
+      "lon": 38.6549609,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/3254418465",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 3906.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:3956270554",
+      "name": "Yolaç Otel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Adıyaman",
+      "district": "Merkez",
+      "address": "Harıkçı Cad.",
+      "lat": 37.7601249,
+      "lon": 38.2796365,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/3956270554",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [
+          "addr:street"
+        ],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 18305.3,
+        "osm_declared_district": "Merkez",
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:4788502522",
+      "name": "Bozdoğan Otel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Adıyaman",
+      "district": "Merkez",
+      "address": null,
+      "lat": 37.7583914,
+      "lon": 38.2570121,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/4788502522",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 16353.7,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:4788502523",
+      "name": "Tuğra Otel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Adıyaman",
+      "district": "Merkez",
+      "address": null,
+      "lat": 37.7653124,
+      "lon": 38.2791939,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/4788502523",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 18198.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:5251570321",
+      "name": "Serhat ***",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Adıyaman",
+      "district": "Gölbaşı",
+      "address": null,
+      "lat": 37.7849207,
+      "lon": 37.6446009,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/5251570321",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 4382.0,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:6411063593",
+      "name": "Otel Karadut",
+      "type": "kamp",
+      "osm_tourism": "camp_site",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Adıyaman",
+      "district": "Kâhta",
+      "address": null,
+      "lat": 37.9309502,
+      "lon": 38.7820587,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/6411063593",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 810.6,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:6548526978",
+      "name": "Hilton Garden Inn Adiyaman",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": 4,
+      "hotel_stars_source": "osm:stars",
+      "province": "Adıyaman",
+      "district": "Merkez",
+      "address": "20155. Sokak, 02200",
+      "lat": 37.7665488,
+      "lon": 38.3059412,
+      "location_status": "source_unverified",
+      "phone": "+904162191000",
+      "website": "https://www.hilton.com/en/hotels/adfgigi-hilton-garden-inn-adiyaman/",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/6548526978",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [
+          "addr:street",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_services": {
+        "internet_access": "yes"
+      },
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 16140.4,
+        "osm_declared_district": "Merkez",
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:node:9886708583",
+      "name": "Ramada By Wyndham Adıyaman",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Adıyaman",
+      "district": "Merkez",
+      "address": "Altınşehir Mahallesi, 3035 sokak, 9, 02240",
+      "lat": 37.7386428,
+      "lon": 38.2276063,
+      "location_status": "source_unverified",
+      "phone": "+904162020102",
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/node/9886708583",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [
+          "addr:neighbourhood",
+          "addr:street",
+          "addr:housenumber",
+          "addr:postcode"
+        ],
+        "phone": [
+          "phone"
+        ],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 13493.3,
+        "osm_declared_district": "Merkez",
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:295922750",
+      "name": "Öğretmen Evi",
+      "type": "ogretmenevi",
+      "osm_tourism": "guest_house",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Adıyaman",
+      "district": "Merkez",
+      "address": null,
+      "lat": 37.762845,
+      "lon": 38.2794138,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/295922750",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 18248.4,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:297111244",
+      "name": "Samos Otel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": 3,
+      "hotel_stars_source": "osm:stars",
+      "province": "Adıyaman",
+      "district": "Merkez",
+      "address": null,
+      "lat": 37.762815,
+      "lon": 38.291566,
+      "location_status": "source_unverified",
+      "phone": "+904162147373",
+      "website": "http://hotelsamos.com.tr",
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/297111244",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [
+          "phone"
+        ],
+        "website": [
+          "website"
+        ]
+      },
+      "osm_services": {
+        "internet_access": "yes"
+      },
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 17453.9,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:323012801",
+      "name": "Güney Palas Otel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Adıyaman",
+      "district": "Gölbaşı",
+      "address": null,
+      "lat": 37.7842177,
+      "lon": 37.6436109,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/323012801",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 4386.2,
+        "osm_declared_district": "Gölbaşı",
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:392401030",
+      "name": "Ünal Otel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Adıyaman",
+      "district": "Merkez",
+      "address": null,
+      "lat": 37.7600926,
+      "lon": 38.2786481,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/392401030",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 18219.4,
+        "osm_declared_district": "Merkez",
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:392405611",
+      "name": "Beyazsaray Otel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Adıyaman",
+      "district": "Merkez",
+      "address": null,
+      "lat": 37.7626037,
+      "lon": 38.2964579,
+      "location_status": "source_unverified",
+      "phone": "+904162250439",
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/392405611",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [
+          "phone"
+        ],
+        "website": []
+      },
+      "osm_services": {
+        "internet_access": "yes"
+      },
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 17082.8,
+        "osm_declared_district": "Merkez",
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:470318801",
+      "name": "Kahta Öğretmenevi",
+      "type": "ogretmenevi",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Adıyaman",
+      "district": "Kâhta",
+      "address": null,
+      "lat": 37.7904878,
+      "lon": 38.6142495,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/470318801",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 9694.3,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:512130815",
+      "name": "Otel Antiochos",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Adıyaman",
+      "district": "Merkez",
+      "address": null,
+      "lat": 37.7633368,
+      "lon": 38.3009036,
+      "location_status": "source_unverified",
+      "phone": "+904162250282",
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/512130815",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [
+          "phone"
+        ],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 16699.3,
+        "osm_declared_district": "Merkez",
+        "conflict": false
+      },
+      "duplicate_review": false
+    },
+    {
+      "id": "osm:way:558784649",
+      "name": "Dedeoğlu Hotel",
+      "type": "otel",
+      "osm_tourism": "hotel",
+      "hotel_stars": null,
+      "hotel_stars_source": null,
+      "province": "Adıyaman",
+      "district": "Merkez",
+      "address": null,
+      "lat": 37.7407546,
+      "lon": 38.2282939,
+      "location_status": "source_unverified",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "osm",
+        "url": "https://www.openstreetmap.org/way/558784649",
+        "license": "ODbL-1.0"
+      },
+      "last_verified": null,
+      "field_sources": {
+        "address": [],
+        "phone": [],
+        "website": []
+      },
+      "osm_services": {},
+      "district_assignment": {
+        "status": "polygon_match",
+        "boundary_distance_m": 13620.0,
+        "osm_declared_district": null,
+        "conflict": false
+      },
+      "duplicate_review": false
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+preview.html
+candidates/
+node_modules/
+konaklama-pilot.html

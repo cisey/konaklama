@@ -1,0 +1,12 @@
+{
+  "province_code": "41",
+  "reviews": [
+    {
+      "id": "osm:node:7793720936",
+      "status": "not_lodging",
+      "note": "Kocaeli İl Emniyet Müdürlüğü, ilde konaklama hizmeti sunan polisevi bulunmadığını bildiriyor.",
+      "source_url": "https://kocaeli.pol.tr/kocaeli-polisevi",
+      "reviewed_at": "2026-12-23"
+    }
+  ]
+}

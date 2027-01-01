@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "province_code": "54",
+  "province": "Sakarya",
+  "dataset": "demo",
+  "retrieved_at": null,
+  "records": [
+    {
+      "id": "demo:54:1",
+      "name": "Örnek Göl Bungalovu",
+      "type": "bungalov",
+      "province": "Sakarya",
+      "district": "Sapanca",
+      "address": null,
+      "lat": null,
+      "lon": null,
+      "location_status": "unknown",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "demo",
+        "url": null,
+        "license": null
+      },
+      "last_verified": null
+    },
+    {
+      "id": "demo:54:2",
+      "name": "Örnek Pansiyon",
+      "type": "pansiyon",
+      "province": "Sakarya",
+      "district": "Karasu",
+      "address": null,
+      "lat": null,
+      "lon": null,
+      "location_status": "unknown",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "demo",
+        "url": null,
+        "license": null
+      },
+      "last_verified": null
+    },
+    {
+      "id": "demo:54:3",
+      "name": "Örnek Kamu Misafirhanesi",
+      "type": "misafirhane",
+      "province": "Sakarya",
+      "district": "Adapazarı",
+      "address": null,
+      "lat": null,
+      "lon": null,
+      "location_status": "unknown",
+      "phone": null,
+      "website": null,
+      "certificate_type": null,
+      "certificate_status": null,
+      "civilian_access": "unknown",
+      "features": {
+        "parking": null,
+        "accessibility": null,
+        "family": null
+      },
+      "source": {
+        "provider": "demo",
+        "url": null,
+        "license": null
+      },
+      "last_verified": null
+    }
+  ]
+}
