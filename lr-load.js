@@ -12,6 +12,6 @@
   if(doc?.format!=='lr-lodging-public-v1'||!doc.docs||Object.keys(doc.docs).length!==81||!Object.entries(doc.docs).every(([name,text])=>/^konaklama-[0-9]{2}\.json$/.test(name)&&typeof text==='string'))throw Error('format');
   window.__lrPrivateDocs=Object.freeze(doc.docs);
   document.getElementById('province')?.replaceChildren();
-  const script=document.createElement('script');script.src='./lr-runtime.js';script.onload=ready;script.onerror=()=>{showError('Uygulama y\u00fcklenemedi. Sayfay\u0131 yenile.')};document.head.append(script);
+  const script=document.createElement('script');script.src='./lr-runtime.js?v=20270101-menu-cache-v12';script.onload=ready;script.onerror=()=>{showError('Uygulama y\u00fcklenemedi. Sayfay\u0131 yenile.')};document.head.append(script);
  })().catch(()=>{showError('Konaklama verisi y\u00fcklenemedi. Sayfay\u0131 yenile.')});
 })();
