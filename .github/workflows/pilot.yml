@@ -73,7 +73,7 @@ jobs:
           path: |
             candidates/qa/quality-report.json
             candidates/qa/quality-review.md
-      - run: node --check release.js && node --check app.js && node --check official.js
+      - run: node --check release.js && node --check app.js && node --check official.js && node --check lr-load.js && node --check lr-runtime.js
       - run: node tests/release-consistency.cjs
       - uses: actions/upload-artifact@v4
         with:
@@ -101,6 +101,7 @@ jobs:
           node tests/audit-ui.cjs
           node tests/editorial-ui.cjs
           node tests/audit-followup-ui.cjs
+          node tests/lr-public-ui.cjs
       - name: Package only tested public files
         if: github.event_name == 'push' && github.ref == 'refs/heads/main' && vars.KONAKLAMA_PAGES_ACTIONS_ENABLED == 'true'
         run: python3 scripts/package_pages.py "$GITHUB_SHA" /tmp/konaklama-pages
