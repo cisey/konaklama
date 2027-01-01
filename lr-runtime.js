@@ -1406,10 +1406,12 @@ function showAbout(open){
 }
 if(hostedMode||(personalMode&&location.protocol==='https:'&&location.hostname==='cisey.github.io')){
  const installButton=$('install-app'),installNote=$('install-note');
- let installPrompt=null;
- window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e;installButton.hidden=false});
+ let installPrompt=typeof window.__lrTakeInstallPrompt==='function'?window.__lrTakeInstallPrompt():null;
+ delete window.__lrTakeInstallPrompt;
+ const standalone=matchMedia('(display-mode: standalone)').matches;
+ window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e;if(!standalone){installButton.hidden=false;installNote.hidden=true}});
  window.addEventListener('appinstalled',()=>{installPrompt=null;installButton.hidden=true;installNote.hidden=true});
- if(!matchMedia('(display-mode: standalone)').matches){installButton.hidden=false;installButton.onclick=async()=>{if(!installPrompt){installNote.hidden=false;installNote.textContent='Chrome menüsünden Ana ekrana ekle veya Uygulamayı yükle seçeneğini kullan.';return}const prompt=installPrompt;installPrompt=null;try{await prompt.prompt();const result=await prompt.userChoice;if(result.outcome==='accepted')installButton.hidden=true}catch{installNote.hidden=false;installNote.textContent='Chrome menüsünden yüklemeyi deneyebilirsin.'}}}
+ if(!standalone){installButton.hidden=false;installButton.onclick=async()=>{if(!installPrompt){installNote.hidden=false;installNote.textContent='Chrome menüsünden Ana ekrana ekle veya Uygulamayı yükle seçeneğini kullan.';return}const prompt=installPrompt;installPrompt=null;try{await prompt.prompt();const result=await prompt.userChoice;if(result.outcome==='accepted')installButton.hidden=true}catch{installNote.hidden=false;installNote.textContent='Chrome menüsünden yüklemeyi deneyebilirsin.'}}}
  if(hostedMode&&'serviceWorker' in navigator){
   const button=$('app-update'),note=$('app-update-note');button.hidden=false;note.hidden=false;let registration=null,initialController=navigator.serviceWorker.controller,refreshAvailable=false;
   const notify=message=>{note.textContent=message};
