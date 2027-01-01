@@ -4,7 +4,7 @@ from pathlib import Path
 
 FILES={'index.html','resmi-konaklama.html','app.js','official.js','release.js','style.css','.nojekyll',
        'data/provinces.json','data/official-links.json','data/quality-index.json','data/favorite-retirements.json',
-       'data/osm/LICENSE.txt','data/boundaries/LICENSE.txt','lr-entry.js','lr-atlas.html','lr-runtime.js','lr-unlock.js','lr-private.bin','lr-manifest.webmanifest','lr-atlas-icon.svg'}
+       'data/osm/LICENSE.txt','data/boundaries/LICENSE.txt','lr-entry.js','lr-atlas.html','lr-runtime.js','lr-load.js','lr-data.json','lr-manifest.webmanifest','lr-atlas-icon.svg'}
 PREFIXES=('vendor/leaflet/','lr-vendor/')
 def allowed(path):
     import re
