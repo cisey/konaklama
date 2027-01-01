@@ -1404,13 +1404,13 @@ function showAbout(open){
  if(open){$('about-title').focus({preventScroll:true});window.scrollTo(0,0)}
  else{$('menu-open').focus({preventScroll:true});window.scrollTo(0,aboutScroll)}
 }
-if(hostedMode){
+if(hostedMode||(personalMode&&location.protocol==='https:'&&location.hostname==='cisey.github.io')){
  const installButton=$('install-app'),installNote=$('install-note');
  let installPrompt=null;
  window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e;installButton.hidden=false});
  window.addEventListener('appinstalled',()=>{installPrompt=null;installButton.hidden=true;installNote.hidden=true});
  if(!matchMedia('(display-mode: standalone)').matches){installButton.hidden=false;installButton.onclick=async()=>{if(!installPrompt){installNote.hidden=false;installNote.textContent='Chrome menüsünden Ana ekrana ekle veya Uygulamayı yükle seçeneğini kullan.';return}const prompt=installPrompt;installPrompt=null;try{await prompt.prompt();const result=await prompt.userChoice;if(result.outcome==='accepted')installButton.hidden=true}catch{installNote.hidden=false;installNote.textContent='Chrome menüsünden yüklemeyi deneyebilirsin.'}}}
- if('serviceWorker' in navigator){
+ if(hostedMode&&'serviceWorker' in navigator){
   const button=$('app-update'),note=$('app-update-note');button.hidden=false;note.hidden=false;let registration=null,initialController=navigator.serviceWorker.controller,refreshAvailable=false;
   const notify=message=>{note.textContent=message};
   navigator.serviceWorker.addEventListener('controllerchange',()=>{if(initialController){refreshAvailable=true;button.textContent='Yeni sürümü aç';notify('Yeni uygulama sürümü hazır. Kayıtlı yolculuk ve favoriler korunur.')}initialController=navigator.serviceWorker.controller});
@@ -1465,7 +1465,6 @@ if(!localMode){
   }catch(err){if(epoch===routeEpoch&&version===routeFileVersion){const message=String(err.message)+(routeLines?' Önceki rota korunuyor.':'');$('route-file-note').hidden=false;$('route-file-note').textContent=message;$('route-status').hidden=false;$('route-status').textContent=message}}
  };
  $('street-toggle').onclick=openStreet;$('pick-start').onclick=()=>chooseStreetPoint('start');$('pick-end').onclick=()=>chooseStreetPoint('end');
- $('share-app').onclick=async e=>{if(!navigator.share)return;e.preventDefault();try{await navigator.share({title:'Konaklama Atlası',text:'Konaklama Atlası uygulamasını tarayıcıda aç.',url:$('share-app').href})}catch(err){if(err.name!=='AbortError'){const n=$('share-note');n.hidden=false;n.textContent='Paylaşım açılamadı. Bağlantıya uzun basarak kopyalayabilirsin.'}}};
  $('route-choice').onchange=()=>selectRouteAlternative(Number($('route-choice').value));$('route-cities').onclick=suggestCities;$('route-city-apply').onclick=applyCities;$('route-sort').onchange=()=>{page=0;$('route-radius').disabled=$('route-sort').value==='food-stop';updateRoute();show()};$('route-build').onclick=()=>buildRoute();$('advanced-route-build').onclick=()=>{showAbout(false);setJourneyMode(true);buildRoute(true)};$('route-start').oninput=$('route-end').oninput=()=>{invalidateRoute();$('route-status').textContent='Rota uçları değişti. Yeni rota oluştur.'};
  $('jump-route-results').onclick=()=>{if(document.documentElement.dataset.layout==='mobile')$('route-tools').open=false;requestAnimationFrame(()=>($('journey-ai-export').hidden?$('journey-filters'):$('journey-ai-export')).scrollIntoView({block:'start',behavior:'smooth'}))};$('route-radius').onchange=$('route-district-mode').onchange=()=>{page=0;updateRoute();show()};$('route-clear').onclick=clearActiveTrip;$('trip-recalculate').onclick=recalculateTrip;$('trip-stop-order').onclick=()=>{tripStops.sort((a,b)=>(a.along??Infinity)-(b.along??Infinity));show()};$('trip-stop-clear').onclick=()=>{if(confirm('Seçili tüm duraklar kaldırılsın mı?')){tripStops=[];show()}};
  $('prev').onclick=()=>{page--;show();$('summary').scrollIntoView({block:'start'})};$('next').onclick=()=>{page++;show();$('summary').scrollIntoView({block:'start'})};initJourneyExport();clear();initTrips();$('jump-explore').setAttribute('aria-pressed',String(!journeyMode));if(!journeyMode&&!active&&!request)load();
