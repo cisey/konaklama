@@ -60,6 +60,10 @@ const server=http.createServer((req,res)=>{
      await page.locator('#jump-favorites').click();
      await page.locator('#fav-panel').waitFor();
      assert.ok((await page.locator('#jump-favorites').innerText()).includes('(1)'));
+     await Promise.all([page.waitForNavigation({waitUntil:'domcontentloaded'}),page.locator('#atlas-home').click()]);
+     await page.locator('#cards .record-card').first().waitFor();
+     assert.equal(page.url(),base);
+     assert.ok((await page.locator('#jump-favorites').innerText()).includes('(1)'));
     }
     assert.deepEqual(errors,[]);
     console.log('Active LR UI passed:',width,theme);
