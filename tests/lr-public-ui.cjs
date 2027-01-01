@@ -49,7 +49,11 @@ const server=http.createServer((req,res)=>{
     assert.ok(m.overflow<=1&&m.badges.every(([scroll,client])=>scroll<=client+1),'Card overflow '+JSON.stringify(m));
     if(width===1366)assert.equal(m.cols.split(' ').length,2);
     assert.equal(await page.locator('.record-kind-label').first().isVisible(),true);
-    assert.equal(await page.locator('.record-kind-label').first().innerText(),'Pansiyon');
+    assert.equal(await page.locator('#quality-sort').inputValue(),'reviews');
+    const expectedTop=await page.evaluate(()=>[...rows].sort((a,b)=>(b.reviews??-1)-(a.reviews??-1))[0]);
+    assert.equal(await page.locator('.record-kind-label').first().innerText(),expectedTop.cat);
+    assert.equal(await page.locator('#cards .record-card h2').first().innerText(),expectedTop.name);
+    assert.ok(await page.evaluate(()=>streetResults.every((r,i,a)=>i===0||(a[i-1].reviews??-1)>=(r.reviews??-1))),'default reviews descending');
     if(width!==1366)assert.equal(await page.locator('.record-map').first().evaluate(x=>getComputedStyle(x,'::before').content),'"↗"');
     await page.locator('#menu-open').click();
     assert.deepEqual(await page.locator('.drawer-atlases a').evaluateAll(a=>a.map(x=>x.getAttribute('href'))),['https://cisey.github.io/turkiye-atlasi/','https://cisey.github.io/gezi/','https://cisey.github.io/yemek/','https://cisey.github.io/akaryakit-sarj/']);
