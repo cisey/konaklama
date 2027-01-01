@@ -1,3 +1,7 @@
+## 1 Ocak 2027 - oval başlık adayı
+
+- Kullanıcı bütün Atlas sayfalarında 12px oval başlık istedi. Mevcut normal ve alternatif Konaklama girişleri ile eski/resmî sayfaların ortak CSS başlığında 1px tema kenarlığı; mobil ana girişte 8px kenar boşluğu, masaüstünde mevcut 24px hizası. Veri, gezinme, tema ve favoriler değişmedi. Yerel Chromium 320/390/1366 ana giriş ve eş girişte açık/koyu 12/12, başlık bağlantısı ve menü çalıştı; CI ve canlı dağıtımı ayrı doğrulanır.
+
 ## 1 Ocak 2027 — aktif yayın ve ana dal kararı
 
 - Canlı adres: https://cisey.github.io/konaklama/

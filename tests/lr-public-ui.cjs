@@ -40,6 +40,8 @@ const server=http.createServer((req,res)=>{
     release();
     await page.locator('#cards .record-card').first().waitFor();
     assert.equal(await page.locator('#lr-start-note').isVisible(),false);
+    assert.equal(await page.locator('.brand-header').evaluate(e=>getComputedStyle(e).borderRadius),'12px');
+    assert.equal(await page.locator('.brand-header').evaluate(e=>[getComputedStyle(e).borderTopWidth,getComputedStyle(e).borderRightWidth,getComputedStyle(e).borderBottomWidth,getComputedStyle(e).borderLeftWidth].join(',')),'1px,1px,1px,1px');
     assert.equal(await page.locator('#cards .record-card').count(),Math.min(40,gaziantep));
     const m=await page.evaluate(()=>{
      const h=document.querySelector('.brand-header h1'),p=document.querySelector('.header-province');

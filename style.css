@@ -151,3 +151,8 @@ html[data-layout="mobile"] #results{border-radius:12px}
 .active-filters .filter-chip,.active-filters .filter-clear{min-height:44px;max-width:100%;overflow-wrap:anywhere;border-radius:22px;font-size:12px;padding:6px 10px;text-align:left}
 .active-filters .filter-chip{border-color:var(--accent);background:var(--soft);color:var(--accent)}
 .active-filters .filter-clear{color:var(--muted);background:var(--card)}
+
+/* Existing legacy and official-source headers keep their own controls in the same rounded frame. */
+html[data-layout] header{border:1px solid var(--line);border-radius:12px;background:var(--card)}
+html[data-layout="mobile"] header{width:calc(100% - 16px)}
+html[data-layout="desktop"] header{width:calc(100% - 32px)}
