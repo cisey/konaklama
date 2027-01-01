@@ -4,8 +4,8 @@ from pathlib import Path
 
 FILES={'index.html','resmi-konaklama.html','app.js','official.js','release.js','style.css','.nojekyll',
        'data/provinces.json','data/official-links.json','data/quality-index.json','data/favorite-retirements.json',
-       'data/osm/LICENSE.txt','data/boundaries/LICENSE.txt'}
-PREFIXES=('vendor/leaflet/',)
+       'data/osm/LICENSE.txt','data/boundaries/LICENSE.txt','lr-entry.js','lr-atlas.html','lr-runtime.js','lr-unlock.js','lr-private.bin','lr-manifest.webmanifest','lr-atlas-icon.svg'}
+PREFIXES=('vendor/leaflet/','lr-vendor/')
 def allowed(path):
     import re
     return path in FILES or any(path.startswith(x) for x in PREFIXES) or bool(re.fullmatch(r'data/(osm|demo|reviews)/[0-9]{2}\.json',path))
