@@ -1352,12 +1352,12 @@ function show(){
    actions.append(a);
   if(r.mapTarget.kind==='coordinate')info.append(el('span','Yalnız koordinat','coordinate-label'));
   }else info.append(el('p','Konum belirsiz','record-meta'));
-  if(pinnedLoad&&r.ref){const has=isSaved(r,saved),b=el('button',has?'♥':'♡','record-fav');b.type='button';b.setAttribute('aria-pressed',String(has));b.setAttribute('aria-label',(has?'Favoriden çıkar: ':'Favoriye ekle: ')+r.name);b.title=has?'Favoriden çıkar':'Favoriye ekle';b.onclick=()=>toggleFavorite(r,has);buttons.append(b)}
+  if(pinnedLoad&&r.ref){const has=isSaved(r,saved),b=el('button',has?'★':'☆','record-fav');b.type='button';b.setAttribute('aria-pressed',String(has));b.setAttribute('aria-label',(has?'Favoriden çıkar: ':'Favoriye ekle: ')+r.name);b.title=has?'Favoriden çıkar':'Favoriye ekle';b.onclick=()=>toggleFavorite(r,has);buttons.append(b)}
   if(journeyMode&&routeLines&&!onlyFavorites&&routePointEligible(r)){const added=tripStopIndex(r)>=0,b=el('button',added?'✓':'+','record-fav trip-add');b.type='button';b.setAttribute('aria-pressed',String(added));b.setAttribute('aria-label',(added?'Duraktan çıkar: ':'Durak ekle: ')+r.name);b.title=added?'Duraktan çıkar':'Durak ekle';b.onclick=()=>toggleTripStop(r);buttons.prepend(b)}
   if(journeyMode&&routeLines&&!onlyFavorites&&Number.isFinite(r.lat)&&Number.isFinite(r.lon)){
    const pin=el('button','Haritada göster','record-map');pin.type='button';pin.onclick=async()=>{if(!desktopJourney())journeyStreetMobileOpen=true;await revealStreet();if(!streetReady)return;const p=[r.lat,r.lon];streetMap.setView(p,Math.max(13,streetMap.getZoom()),{animate:false});streetPlaces.eachLayer(marker=>{if(marker.options.atlasRow===r)marker.openPopup()});if(innerWidth<1200)$('street-panel').scrollIntoView({block:'nearest'})};actions.append(pin);
   }
-  if(buttons.childNodes.length)actions.append(buttons);card.append(badge,info,actions);$('cards').append(card);
+  if(buttons.childNodes.length){if(privateLodging&&r.k==='konaklama')actions.prepend(buttons);else actions.append(buttons)}card.append(badge,info,actions);$('cards').append(card);
  }
  if(!f.length&&rows.length)$('cards').append(el('p',foodStop?'Uygun yemek molası yok. Yemek veya Tümü atlasını ve rota üzerindeki illeri seç.':'Eşleşen kayıt yok.'));
  $('summary').textContent=f.length.toLocaleString('tr-TR')+' / '+rows.length.toLocaleString('tr-TR')+' kayıt'+(privateLodging?' · Konumlar doğrulanmadı':'')+(!journeyMode&&!onlyFavorites&&$('quality-sort').value==='best-food'?' · En İyi 10':'')+(onlyFavorites?' · Favoriler':'')+(foodStop?' · Yemek molası' :journeyMode&&routeLines&&!onlyFavorites?' · Rota yakınında':'');$('exit-favorites').hidden=!onlyFavorites;
