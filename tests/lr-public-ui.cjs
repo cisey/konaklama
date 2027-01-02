@@ -43,6 +43,17 @@ const server=http.createServer((req,res)=>{
     assert.equal(await page.locator('.brand-header').evaluate(e=>getComputedStyle(e).borderRadius),'12px');
     assert.equal(await page.locator('.brand-header').evaluate(e=>[getComputedStyle(e).borderTopWidth,getComputedStyle(e).borderRightWidth,getComputedStyle(e).borderBottomWidth,getComputedStyle(e).borderLeftWidth].join(',')),'1px,1px,1px,1px');
     assert.equal(await page.locator('#cards .record-card').count(),Math.min(40,gaziantep));
+    const colors=await page.locator('#province').evaluate(e=>{
+     const style=getComputedStyle(e), token=document.createElement('span');document.body.append(token);
+     const resolve=(property,name)=>{token.style[property]='var('+name+')';return getComputedStyle(token)[property]};
+     const expected={background:resolve('backgroundColor','--card2'),border:resolve('borderTopColor','--line'),text:resolve('color','--ink')};token.remove();
+     return {actual:{background:style.backgroundColor,border:style.borderTopColor,text:style.color},expected};
+    });
+    assert.deepEqual(colors.actual,colors.expected,'Header city control must use neutral theme tokens');
+    await page.locator('#province').focus();
+    assert.equal(await page.locator('#province').evaluate(e=>getComputedStyle(e).outlineStyle),'solid');
+    await page.locator('#province').blur();
+    console.log('Neutral province colors and focus passed:',width,theme,JSON.stringify(colors.actual));
     const m=await page.evaluate(()=>{
      const h=document.querySelector('.brand-header h1'),p=document.querySelector('.header-province');
      return {titleRight:h.getBoundingClientRect().right,provinceLeft:p.getBoundingClientRect().left,titleScroll:h.scrollWidth,titleWidth:h.clientWidth,overflow:document.documentElement.scrollWidth-innerWidth,cols:getComputedStyle(document.querySelector('#cards')).gridTemplateColumns,badges:[...document.querySelectorAll('.record-badge')].map(x=>[x.scrollWidth,x.clientWidth])};

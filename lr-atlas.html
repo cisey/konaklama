@@ -173,11 +173,9 @@ html[data-layout=mobile] #route-tools .controls>label>input,html[data-layout=mob
 
 
 /* Shared neutral province selector: independent of category colors. */
-:root{--province-bg:#32363d;--province-border:#777c84}
-html[data-tema=light]{--province-bg:#e9e7df;--province-border:#96938a}
 .header-province{position:relative;color:var(--ink)}
 .brand-header .province-pin{position:absolute;left:9px;top:50%;transform:translateY(-50%);width:16px;height:16px;pointer-events:none;color:var(--ink)}
-.header-province #province{width:100%;min-height:42px;padding:5px 5px 5px 30px;border:1px solid var(--province-border);border-radius:8px;background:var(--province-bg);color:var(--ink);font-weight:750;font-size:.88rem;text-overflow:ellipsis;cursor:pointer}
+.header-province #province{width:100%;min-height:42px;padding:5px 5px 5px 30px;border:1px solid var(--line);border-radius:8px;background:var(--card2);color:var(--ink);font-weight:750;font-size:.88rem;text-overflow:ellipsis;cursor:pointer}
 html[data-layout=mobile] .header-province{flex:0 1 148px;max-width:43%}
 html[data-layout=desktop] .header-province{flex:0 1 210px;max-width:36%}
 html[data-layout=desktop] .header-province #province{font-size:.96rem}
