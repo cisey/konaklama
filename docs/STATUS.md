@@ -279,3 +279,6 @@ Kullanıcının giriş onayından sonra yönetim ekranında `Source: GitHub Acti
 
 ## 30.12.2026 — Atlas ailesi tema tercihi
 - Ana ve resmî sayfa, diğer Atlasların mevcut düz metin tema anahtarını kullanır; eski JSON tema tercihi yalnız ortak değer yoksa taşınır. Açık sekme ve geri dönüş eşitlenir. Kaynak verileri, yayın katmanı, favoriler ve tarama çıktıları değişmez. Tema düğmeleri ve yayın testleri ayrı doğrulanır.
+
+## 02.01.2027 — Üst şehir seçicisi tema uyumu
+- Aktif Local Radar sayfalarında şehir seçicisinin krem/gri özel renkleri kaldırıldı; mevcut card2/line/ink tema değişkenleri kullanılıyor. Geometri, odak, veri, arama ve favori davranışları aynı. 320/360/390/1366 px açık/koyu tema renk ve odak regresyonu eklendi; CI/Pages doğrulaması yayın sonrası kaydedilir.
